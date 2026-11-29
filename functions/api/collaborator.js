@@ -1,5 +1,6 @@
 import {requireMailConfig,sendMail} from '../../lib/resend-mail.js';
 import {pendingApplicationNotice,validApplicationClient} from '../../lib/application-notices.js';
+import {isPublicFormOrigin} from '../../lib/public-form-origin.js';
 const reply=(body,status=200)=>Response.json(body,{status,headers:{'Cache-Control':'no-store'}});
 const duplicate='您已申请提交，请勿重复提交';
 
@@ -40,7 +41,7 @@ export async function onRequest({request,env}){
    return reply({submitted:state==='pending',state,generation,notice});
   }
   if(request.method!=='POST')return reply({error:'方法不支持'},405);
-  if(request.headers.get('Origin')!==url.origin)return reply({error:'来源无效'},403);
+  if(!isPublicFormOrigin(request,env))return reply({error:'来源无效'},403);
   if(Number(request.headers.get('Content-Length'))>4096)return reply({error:'内容过长'},413);
   const raw=await request.text();
   if(raw.length>4096)return reply({error:'内容过长'},413);

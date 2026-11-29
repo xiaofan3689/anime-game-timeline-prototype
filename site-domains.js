@@ -16,9 +16,6 @@
  if (window.self !== window.top) return;
  if (onPublicSite) {
   document.querySelector('.top-actions .admin-link').href = opsOrigin + '/collaborator/';
-  document.getElementById('apply-collaborator').onclick = () => {
-   location.assign(opsOrigin + '/#open-application');
-  };
  }
  if (location.origin === opsOrigin) {
   document.addEventListener('DOMContentLoaded', () => {
