@@ -1,3 +1,4 @@
+
 name: Sync game events
 
 on:
@@ -12,9 +13,9 @@ on:
       - 'scripts/**'
       - 'data/manual.json'
       - '.github/workflows/sync.yml'
-
-schedule:
-  - cron: '30 4,12,20 * * *'
+  schedule:
+  # 每 8 小时同步一次（UTC 04:30、12:30、20:30）
+    - cron: '30 4,12,20 * * *'
 
 permissions:
   contents: write
@@ -203,7 +204,6 @@ jobs:
           if ! gh pr merge "$PR_NUMBER" \
             --repo "$GH_REPO" \
             --merge \
-            --admin \
             --match-head-commit "$head"; then
 
             echo "::group::Merge failure diagnostics"
