@@ -204,6 +204,7 @@ jobs:
           if ! gh pr merge "$PR_NUMBER" \
             --repo "$GH_REPO" \
             --merge \
+            --admin \
             --match-head-commit "$head"; then
 
             echo "::group::Merge failure diagnostics"
