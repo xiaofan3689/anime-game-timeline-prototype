@@ -1,11 +1,12 @@
 import {accountKey,stateOf} from '../../lib/email-session.js';
 import {hash} from '../../lib/email-reminders.js';
 import {requireMailConfig,sendMail} from '../../lib/resend-mail.js';
+import {isPublicFormOrigin} from '../../lib/public-form-origin.js';
 const json=(body,status=200)=>Response.json(body,{status,headers:{'Cache-Control':'no-store'}});
 const list=(x,max)=>Array.isArray(x)&&x.length<=max&&x.every(v=>typeof v==='string'&&v.length>0&&v.length<=160);
 export async function onRequest({request,env}){
  if(request.method!=='POST')return json({error:'方法不支持'},405);
- if(request.headers.get('Origin')!==new URL(request.url).origin)return json({error:'来源无效'},403);
+ if(!isPublicFormOrigin(request,env))return json({error:'来源无效'},403);
  if(!env.APPLICATION_DB)return json({error:'邮件提醒数据库尚未配置'},503);
  try{
  const raw=await request.text();if(raw.length>100000)return json({error:'请求过大'},413);const b=JSON.parse(raw);

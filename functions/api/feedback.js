@@ -1,9 +1,10 @@
 import {sendMail} from '../../lib/resend-mail.js';
+import {isPublicFormOrigin} from '../../lib/public-form-origin.js';
 const json=(body,status=200)=>Response.json(body,{status,headers:{'Cache-Control':'no-store'}});
 const categories=['现有功能使用','未有功能需求','优化建议','其他'];
 export async function onRequest({request,env}){
  if(request.method!=='POST')return json({error:'方法不支持'},405);
- if(request.headers.get('Origin')!==new URL(request.url).origin)return json({error:'来源无效'},403);
+ if(!isPublicFormOrigin(request,env))return json({error:'来源无效'},403);
  if(!env.APPLICATION_DB)return json({error:'反馈数据库未配置，请联系管理员'},503);
  try{
   const raw=await request.text();if(raw.length>16000)return json({error:'内容过长'},413);const b=JSON.parse(raw);
