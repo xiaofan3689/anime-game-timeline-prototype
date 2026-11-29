@@ -1390,7 +1390,7 @@
       "checkinTarget": 1,
       "activityUrl": "",
       "disabled": false,
-      "featured": true,
+      "featured": false,
       "id": "6e5b1c4a-2cbd-426d-aedc-0e7c367ca5c1",
       "gameId": "shuilingmiao",
       "title": "时之铃【一测】",
@@ -1465,6 +1465,23 @@
       "category": "活动",
       "startAt": "2026-11-28T00:35:00+08:00",
       "endAt": "2026-12-01T01:34:00+08:00",
+      "imageUrl": "",
+      "sourceUrl": ""
+    },
+    {
+      "hidden": false,
+      "recurring": false,
+      "dailyCheckin": false,
+      "checkinTarget": 1,
+      "activityUrl": "",
+      "disabled": false,
+      "featured": false,
+      "id": "c7c59123-e48b-4fa3-83a0-f92fcc19844b",
+      "gameId": "shuilingmiao",
+      "title": "test1",
+      "category": "活动",
+      "startAt": "2026-11-30T00:54:00+08:00",
+      "endAt": "2026-12-01T00:54:00+08:00",
       "imageUrl": "",
       "sourceUrl": ""
     }
