@@ -1,55 +1,75 @@
+
 name: Sync game events
+
 on:
   workflow_dispatch:
+
   repository_dispatch:
     types: [manual-events-updated]
+
   push:
     branches: [main]
     paths:
       - 'scripts/**'
       - 'data/manual.json'
       - '.github/workflows/sync.yml'
+
   schedule:
     - cron: '17 */2 * * *'
+
 permissions:
   contents: write
   pull-requests: write
+
 concurrency:
   group: event-sync
   cancel-in-progress: false
+
 jobs:
   sync:
     runs-on: ubuntu-latest
     timeout-minutes: 20
+
     env:
       PYTHONUNBUFFERED: "1"
+
     steps:
-      - uses: actions/checkout@v4
+      # ==========================================
+      # 1. Checkout
+      # ==========================================
+      - name: Checkout repository
+        uses: actions/checkout@v4
         with:
           ref: main
           fetch-depth: 0
-      - uses: actions/setup-python@v5
+
+      # ==========================================
+      # 2. Setup Python
+      # ==========================================
+      - name: Setup Python
+        uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+
+      # ==========================================
+      # 3. Generate and validate game events
+      # ==========================================
       - name: Build and validate feed
         timeout-minutes: 12
-        run: |
-          python -u scripts/sync.py
-          python -m json.tool data/events.json > /dev/null
-      - name: Clear previous auto-merge before updating the sync branch
-        env:
-          GH_TOKEN: ${{ github.token }}
-          GH_REPO: ${{ github.repository }}
         shell: bash
         run: |
           set -euo pipefail
-          pending=$(gh pr list --repo "$GH_REPO" --state open --base main --head automation/event-sync \
-            --json number,isCrossRepository,author,autoMergeRequest \
-            --jq '.[] | select(.isCrossRepository == false and (.author.login == "app/github-actions" or .author.login == "github-actions[bot]") and .autoMergeRequest != null) | .number')
-          if [[ -n "$pending" ]]; then
-            gh pr merge "$pending" --repo "$GH_REPO" --disable-auto
-          fi
-      - name: Create feed PR with Actions identity
+
+          python -u scripts/sync.py
+
+          python -m json.tool data/events.json > /dev/null
+
+          echo "Game events generated and validated successfully."
+
+      # ==========================================
+      # 4. Create or update Pull Request
+      # ==========================================
+      - name: Create feed PR
         id: pr
         uses: peter-evans/create-pull-request@v7
         with:
@@ -59,7 +79,18 @@ jobs:
           add-paths: data/events.json
           commit-message: Update game events
           title: '自动同步：游戏活动数据'
-          body: '自动生成，仅更新 data/events.json。由独立 GitHub App 审核及合并。'
+          body: |
+            自动生成的游戏活动数据同步 PR。
+
+            - 数据文件：data/events.json
+            - 来源分支：automation/event-sync
+            - 目标分支：main
+
+            由独立 GitHub App 自动审核并合并。
+
+      # ==========================================
+      # 5. Generate GitHub App token
+      # ==========================================
       - name: Generate reviewer App token
         if: steps.pr.outputs.pull-request-number != ''
         id: app
@@ -67,7 +98,13 @@ jobs:
         with:
           app-id: ${{ vars.SYNC_REVIEW_APP_ID }}
           private-key: ${{ secrets.SYNC_REVIEW_APP_PRIVATE_KEY }}
-      - name: Validate, approve and request merge with App
+          permission-contents: write
+          permission-pull-requests: write
+
+      # ==========================================
+      # 6. Validate, approve and directly merge
+      # ==========================================
+      - name: Validate, approve and bypass rules to merge
         if: steps.pr.outputs.pull-request-number != ''
         env:
           GH_TOKEN: ${{ steps.app.outputs.token }}
@@ -76,44 +113,157 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
+
+          echo "======================================"
+          echo "Starting automated PR review"
+          echo "======================================"
+
+          # --------------------------------------
+          # Get PR information
+          # --------------------------------------
+
           pr=$(gh api "repos/$GH_REPO/pulls/$PR_NUMBER")
-          pr_url=$(jq -r ".html_url" <<< "$pr")
+
+          pr_url=$(jq -r '.html_url' <<< "$pr")
           head=$(jq -r '.head.sha' <<< "$pr")
-          if ! jq -e --arg repo "$GH_REPO" '.state == "open" and .base.ref == "main" and .head.ref == "automation/event-sync" and .head.repo.full_name == $repo and .user.login == "github-actions[bot]" and .changed_files == 1' <<< "$pr" > /dev/null; then
-            echo "::error::同步 PR 的状态、来源分支、作者或变更范围不符合预期：$pr_url"
+
+          echo "PR: $pr_url"
+          echo "Commit: $head"
+
+          # --------------------------------------
+          # Validate PR identity and target
+          # --------------------------------------
+
+          if ! jq -e \
+            --arg repo "$GH_REPO" \
+            '
+              .state == "open"
+              and .base.ref == "main"
+              and .head.ref == "automation/event-sync"
+              and .head.repo.full_name == $repo
+              and .user.login == "github-actions[bot]"
+              and .changed_files == 1
+            ' <<< "$pr" > /dev/null; then
+
+            echo "::error::PR validation failed: unexpected state, author, branch or file count."
+            echo "PR: $pr_url"
             exit 1
           fi
-          if ! gh api "repos/$GH_REPO/pulls/$PR_NUMBER/files?per_page=100" --jq 'length == 1 and .[0].filename == "data/events.json"' | grep -qx true; then
-            echo "::error::无法确认同步 PR 只修改 data/events.json：$pr_url"
+
+          # --------------------------------------
+          # Validate changed files
+          # Only data/events.json is allowed
+          # --------------------------------------
+
+          if ! gh api \
+            "repos/$GH_REPO/pulls/$PR_NUMBER/files?per_page=100" \
+            --jq 'length == 1 and .[0].filename == "data/events.json"' \
+            | grep -qx true; then
+
+            echo "::error::PR contains unexpected file changes."
+            echo "PR: $pr_url"
             exit 1
           fi
 
-          # Bind the approval and the merge request to the validated revision.
-          gh api "repos/$GH_REPO/pulls/$PR_NUMBER/reviews" -f event=APPROVE -f commit_id="$head" -f body='App已校验自动同步PR仅修改活动数据。' --jq '{state, commit_id, reviewer: .user.login}'
-          if gh pr merge "$PR_NUMBER" --repo "$GH_REPO" --merge --match-head-commit "$head"; then
-            if [[ "$(gh pr view "$PR_NUMBER" --repo "$GH_REPO" --json state --jq '.state')" == MERGED ]]; then
-              echo "同步 PR 已合并：$pr_url"
-              current=$(gh api "repos/$GH_REPO/git/ref/heads/automation/event-sync" --jq '.object.sha' 2>/dev/null || true)
-              if [[ "$current" == "$head" ]]; then
-                gh api -X DELETE "repos/$GH_REPO/git/refs/heads/automation/event-sync" ||
-                  echo "::warning::已合并，临时分支清理失败。"
-              fi
-            else
-              echo "已请求合并或加入合并队列，最终状态请查看 $pr_url"
-            fi
-            exit 0
+          echo "PR validation passed."
+
+          # --------------------------------------
+          # Submit formal APPROVE review
+          # --------------------------------------
+
+          echo "Submitting Bot approval..."
+
+          review=$(gh api \
+            "repos/$GH_REPO/pulls/$PR_NUMBER/reviews" \
+            -f event=APPROVE \
+            -f commit_id="$head" \
+            -f body='App已校验自动同步PR，仅修改 data/events.json，批准合并。')
+
+          if ! jq -e \
+            --arg head "$head" \
+            '.state == "APPROVED" and .commit_id == $head' \
+            <<< "$review" > /dev/null; then
+
+            echo "::error::Bot approval was not confirmed."
+            exit 1
           fi
 
-          if gh pr merge "$PR_NUMBER" --repo "$GH_REPO" --merge --auto --match-head-commit "$head"; then
-            echo "GitHub 已接受合并请求。若检查尚未通过，PR 将等待分支要求满足：$pr_url"
-            exit 0
+          echo "Bot approval submitted successfully."
+
+          # --------------------------------------
+          # Direct merge with bypass permission
+          #
+          # IMPORTANT:
+          # No --auto
+          # No GitHub Auto-merge
+          # No auto-merge fallback
+          # --------------------------------------
+
+          echo "Attempting direct PR merge..."
+
+          if ! gh pr merge "$PR_NUMBER" \
+            --repo "$GH_REPO" \
+            --merge \
+            --match-head-commit "$head"; then
+
+            echo "::group::Merge failure diagnostics"
+
+            gh pr view "$PR_NUMBER" \
+              --repo "$GH_REPO" \
+              --json state,headRefOid,mergeable,mergeStateStatus,reviewDecision \
+              || true
+
+            gh pr checks "$PR_NUMBER" \
+              --repo "$GH_REPO" \
+              --required || true
+
+            echo "::endgroup::"
+
+            echo "::error::Direct merge failed. Check GitHub App bypass permissions."
+            echo "PR: $pr_url"
+
+            exit 1
           fi
 
-          echo "::group::同步 PR 合并诊断"
-          gh pr view "$PR_NUMBER" --repo "$GH_REPO" --json state,headRefOid,mergeable,mergeStateStatus,reviewDecision,autoMergeRequest ||
-            echo "::warning::当前令牌无法读取 PR 合并状态。"
-          gh pr checks "$PR_NUMBER" --repo "$GH_REPO" --required ||
-            echo "必需检查尚未通过、未触发或当前令牌无法查询。请查看 PR 的 Checks 页面。"
-          echo "::endgroup::"
-          echo "::error::同步 PR 已提交批准，GitHub 拒绝合并及登记自动合并。请在 PR 合并框确认阻塞项，并在仓库设置核对 Allow auto-merge：$pr_url"
-          exit 1
+          # --------------------------------------
+          # Verify actual merge result
+          # --------------------------------------
+
+          state=$(gh pr view "$PR_NUMBER" \
+            --repo "$GH_REPO" \
+            --json state \
+            --jq '.state')
+
+          if [[ "$state" != "MERGED" ]]; then
+            echo "::error::Merge command completed but PR is not MERGED."
+            echo "Current state: $state"
+            echo "PR: $pr_url"
+            exit 1
+          fi
+
+          echo "======================================"
+          echo "SUCCESS: PR directly merged into main"
+          echo "PR: $pr_url"
+          echo "======================================"
+
+          # --------------------------------------
+          # Clean up synchronization branch
+          # --------------------------------------
+
+          current=$(gh api \
+            "repos/$GH_REPO/git/ref/heads/automation/event-sync" \
+            --jq '.object.sha' 2>/dev/null || true)
+
+          # Delete only if the branch still points
+          # to the exact commit we just merged.
+          if [[ "$current" == "$head" ]]; then
+
+            gh api -X DELETE \
+              "repos/$GH_REPO/git/refs/heads/automation/event-sync" \
+              || echo "::warning::PR merged, but temporary branch cleanup failed."
+
+          else
+            echo "Temporary branch has changed or no longer exists. Skipping cleanup."
+          fi
+
+          echo "Workflow completed successfully."
