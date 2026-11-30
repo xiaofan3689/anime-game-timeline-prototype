@@ -6,6 +6,9 @@
   let quoteData = { characters: [] };
   let quoteLoadStarted = false;
   let state = readState();
+  const snapshotKey = STORAGE_KEY + ':snapshot';
+  let snapshot;
+  try { snapshot = JSON.parse(localStorage.getItem(snapshotKey)); } catch {}
 
   function readState() {
     try {
@@ -19,7 +22,7 @@
     const date = new Date(value); if (!Number.isFinite(date.getTime())) return '时间待补充';
     return new Intl.DateTimeFormat('zh-CN', { timeZone: Intl.DateTimeFormat().resolvedOptions().timeZone || 'Asia/Shanghai', ...(withDate ? { month: 'numeric', day: 'numeric' } : {}), hour: '2-digit', minute: '2-digit', hour12: false }).format(date);
   }
-  function copy(text, button) {
+  function copyCodes(text, button) {
     const done = () => { const original = button.textContent; button.textContent = '已复制'; setTimeout(() => { button.textContent = original; }, 1400); };
     if (navigator.clipboard?.writeText) navigator.clipboard.writeText(text).then(done).catch(() => fallbackCopy(text, done)); else fallbackCopy(text, done);
   }
@@ -38,7 +41,15 @@
     const timeZone = Intl.DateTimeFormat().resolvedOptions().timeZone || 'Asia/Shanghai';
     const freshDate = DailyIntelDossier.dateKey(new Date(), timeZone);
     if (state.date !== freshDate) { state = { ...state, date: freshDate, attempt: 0 }; saveState(); }
-    const dossier = DailyIntelDossier.collect(S.feed, S.selected, quoteData, { now: new Date(), timeZone, characterAttempt: state.attempt });
+    const scope = JSON.stringify([freshDate, timeZone, [...S.selected].sort()]);
+    if (!snapshot || snapshot.scope !== scope) {
+      const data = DailyIntelDossier.collect(S.feed, S.selected, {}, { timeZone });
+      snapshot = {scope, data};
+      try { localStorage.setItem(snapshotKey, JSON.stringify(snapshot)); } catch {}
+    }
+    const pool = DailyIntelDossier.verifiedCharacters(quoteData, S.selected);
+    const dossier = {...snapshot.data, characterCount: pool.length,
+      character: DailyIntelDossier.chooseCharacter(pool, scope, state.attempt)};
     const games = new Map(S.feed.games.map(game => [game.id, game]));
     const header = el('div', 'intel-heading');
     const copy = el('div', 'intel-heading-copy');
@@ -55,7 +66,7 @@
 
     const codeSection = el('section', 'intel-card intel-codes'); codeSection.append(el('h3', '', '即将失效兑换码'));
     const labels = [['today', '今天失效'], ['threeDays', '未来 3 天'], ['sevenDays', '未来 7 天']]; let hasCodes = false;
-    for (const [key, label] of labels) { const items = dossier.codes[key]; if (!items.length) continue; hasCodes = true; const bucket = el('div', 'intel-code-bucket'); bucket.append(el('h4', '', label)); for (const item of items) { const row = el('div', 'intel-code-row'); const codes = item.codes.join('\n'); row.append(el('strong', '', item.game.name), el('code', '', item.codes.join(' · ')), el('small', '', `失效：${formatAt(item.expiresAt)}`), actionButton('复制兑换码', () => copy(codes, row.querySelector('button')))); bucket.append(row); } codeSection.append(bucket); }
+    for (const [key, label] of labels) { const items = dossier.codes[key].filter(item => Date.parse(item.expiresAt) > Date.now()); if (!items.length) continue; hasCodes = true; const bucket = el('div', 'intel-code-bucket'); bucket.append(el('h4', '', label)); for (const item of items) { const row = el('div', 'intel-code-row'); const codes = item.codes.join('\n'); row.append(el('strong', '', item.game.name), el('code', '', item.codes.join(' · ')), el('small', '', `失效：${formatAt(item.expiresAt)}`), actionButton('复制兑换码', () => Date.parse(item.expiresAt) > Date.now() ? copyCodes(codes, row.querySelector('button')) : render())); bucket.append(row); } codeSection.append(bucket); }
     if (!hasCodes) codeSection.append(el('p', 'intel-empty', '未来 7 天内没有已记录且尚未失效的兑换码。'));
     root.append(codeSection);
 
@@ -64,7 +75,8 @@
     if (character) {
       const key = quoteKey(character), favorited = state.favorites.includes(key), body = el('blockquote', 'intel-quote', `“${character.quote}”`), meta = el('p', 'intel-character-meta', `${character.name} · ${games.get(character.gameId)?.name || character.gameId} · ${character.quoteType}`), source = el('a', 'intel-source', `来源：${character.sourceName} ↗`); source.href = character.sourceUrl; source.target = '_blank'; source.rel = 'noopener noreferrer';
       const actions = el('div', 'intel-actions'); actions.append(actionButton('换一位角色', () => { state.attempt++; saveState(); render(); }), actionButton(favorited ? '已收藏' : '收藏', () => { state.favorites = favorited ? state.favorites.filter(item => item !== key) : [...state.favorites, key]; saveState(); render(); }, favorited ? 'is-active' : ''), actionButton('查看历史', showHistory));
-      characterSection.append(body, meta, source, actions, historyDetails()); remember(character, games);
+      actions.firstChild.disabled = pool.length < 2;
+      remember(character, games); characterSection.append(body, meta, source, actions, historyDetails());
     } else {
       characterSection.append(el('p', 'intel-empty', dossier.characterCount ? '当前可验证角色资料与所选游戏不匹配。' : '所选游戏尚未录入带可核对来源的角色台词，因此不会显示或编造台词。'), historyDetails());
     }
@@ -89,5 +101,7 @@
   }
   window.addEventListener('timeline-preferences-changed', render);
   window.addEventListener('timeline-feed-updated', () => { loadQuotes(); render(); });
+  loadQuotes();
   render();
+  setInterval(() => { if (state.date !== DailyIntelDossier.dateKey(new Date())) render(); }, 30000);
 })();

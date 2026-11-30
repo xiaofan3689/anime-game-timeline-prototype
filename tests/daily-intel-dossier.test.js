@@ -62,5 +62,46 @@ test('homepage includes the dossier and loadable quote data without inventing qu
   assert.match(html, /id="daily-intel-dossier"/);
   assert.match(html, /daily-intel-dossier\.js/);
   assert.match(client, /character-quotes\.json/);
-  assert.deepEqual(JSON.parse(data).characters, []);
+  assert.ok(dossier.verifiedCharacters(JSON.parse(data), ['ak']).length >= 2);
+  const scripts = [...html.matchAll(/<script src="([^"]+)/g)].map(match => match[1].split('?')[0]);
+  assert.ok(scripts.includes('/lib/daily-intel-dossier.js'));
+  assert.ok(scripts.indexOf('/lib/daily-intel-dossier.js') < scripts.indexOf('/daily-intel-dossier.js'));
+});
+test('homepage scripts restore the dossier, copy a live code and redraw only the character', async () => {
+  const html = await readFile(new URL('../index.html', import.meta.url), 'utf8');
+  const paths = [...html.matchAll(/src="\/(.*?)\?[^"]*"/g)].map(m => m[1]).filter(p => /^(lib\/)?daily-intel-dossier\.js$/.test(p));
+  class Element {
+    children = [];
+    append(...nodes) { this.children.push(...nodes); }
+    replaceChildren() { this.children = []; }
+    get firstChild() { return this.children[0]; }
+    all() { return [this, ...this.children.flatMap(node => node.all())]; }
+    querySelector(tag) { return this.all().find(node => node.tag === tag); }
+  }
+  const root = new Element(), values = new Map(), events = {};
+  const now = Date.now(), expiry = new Date(now + 600000).toISOString();
+  const game = {id:'ak', name:'明日方舟', version:'原始版本', codesExpireAt:expiry, previewCodes:['LIVE']};
+  const catalog = JSON.parse(await readFile(new URL('../data/character-quotes.json', import.meta.url)));
+  let copied;
+  const context = vm.createContext({Date, Intl, Set, document:{
+    getElementById: () => root, createElement: tag => Object.assign(new Element(), {tag})
+  }, S:{feed:{games:[game],events:[]},selected:new Set(['ak'])},
+  localStorage:{getItem:k=>values.get(k),setItem:(k,v)=>values.set(k,v)},
+  navigator:{clipboard:{writeText: async value => { copied=value; }}},
+  fetch:async()=>({ok:true,json:async()=>catalog}), setInterval(){},setTimeout(){},
+  addEventListener:(key,fn)=>{events[key]=fn;}});
+  context.window=context;
+  for (const path of paths) vm.runInContext(await readFile(new URL('../'+path, import.meta.url),'utf8'),context);
+  await new Promise(resolve=>setImmediate(resolve));
+  const button = label => root.all().find(node=>node.textContent===label);
+  button('复制兑换码').onclick();
+  assert.equal(copied,'LIVE');
+  const quote = root.querySelector('blockquote').textContent;
+  game.version='修改后的版本';
+  button('换一位角色').onclick();
+  assert.notEqual(root.querySelector('blockquote').textContent,quote);
+  assert.ok(button('原始版本'));
+  assert.equal(button('修改后的版本'),undefined);
+  button('收藏').onclick();
+  assert.ok(button('已收藏'));
 });
