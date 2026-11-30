@@ -7,20 +7,25 @@ BASE = "https://gebc.lee-sikaha.cloudns.ch/"
 def key(game, title):
     return game, re.sub(r"[\W_]+", "", title).casefold()
 
-def collect(get_json, iso, event_id, valid_event, games, events, sources, previous, now):
+def collect(get_json, iso, event_id, valid_event, games, events, sources, previous, now, get_metadata_json=None):
+    fetch_json = get_metadata_json or get_json
     def fetch(route):
         try:
-            body = get_json(BASE + route)
+            response = fetch_json(BASE + route)
+            if isinstance(response, tuple) and len(response) == 2:
+                body, upstream_updated_at = response
+            else:
+                body, upstream_updated_at = response, None
             rows = body.get("data")
             if not isinstance(rows, list):
                 raise ValueError("unsupported response schema")
-            return route, rows, None
+            return route, rows, upstream_updated_at, None
         except Exception as exc:
-            return route, None, str(exc)
+            return route, None, None, str(exc)
     seen = {key(e["gameId"], e["title"]) for e in events}
     with ThreadPoolExecutor(max_workers=4) as pool:
         results = list(pool.map(fetch, ROUTES))
-    for route, rows, error in results:
+    for route, rows, upstream_updated_at, error in results:
         game, name = ROUTES[route]
         added = 0
         if error:
@@ -45,7 +50,8 @@ def collect(get_json, iso, event_id, valid_event, games, events, sources, previo
             added += 1
         if added and game not in games:
             games[game] = {"id":game,"name":name,"iconUrl":None,"version":None,"versionName":None,"bannerUrl":None}
-        sources.append({"gameId":game,"sourceName":"game-schedule","url":BASE+route,"status":"stale" if error else "ok","fetchedAt":None if error else now,"eventCount":added,"error":error})
+        old_source = next((source for source in previous.get("sources", []) if source.get("gameId") == game and source.get("sourceName") == "game-schedule" and source.get("url") == BASE+route), {})
+        sources.append({"gameId":game,"sourceName":"game-schedule","url":BASE+route,"status":"stale" if error else "ok","fetchedAt":old_source.get("fetchedAt") if error else now,"upstreamUpdatedAt":old_source.get("upstreamUpdatedAt") if error else upstream_updated_at,"eventCount":added,"error":error})
     endpoint = "https://api.ennead.cc/mihoyo/honkai/news/events?lang=zh-cn"
     try:
         news = get_json(endpoint)

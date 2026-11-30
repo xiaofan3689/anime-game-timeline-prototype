@@ -1,0 +1,13 @@
+.game-guide{margin-bottom:4px}
+.game-health{position:sticky;left:0;z-index:2;display:flex;align-items:flex-start;gap:8px;width:min(440px,94vw);margin:0 0 10px;padding:9px 11px;background:#1a1f2c;border:1px solid #353d50;border-radius:9px;color:#dce2ef;font-size:11px;line-height:1.55;box-shadow:0 3px 12px #080a1080}
+.health-badge{flex:none;padding:3px 7px;border-radius:999px;background:#343b4b;color:#edf0f8;font-size:10px}
+.health-badge[data-health="healthy"]{background:#183d35;color:#9cf0ca}
+.health-badge[data-health="review"]{background:#493b20;color:#ffdc8d}
+.health-badge[data-health="sync-error"]{background:#512b33;color:#ffb2ba}
+.health-badge[data-health="manual"]{background:#342c50;color:#d4c4ff}
+.game-health-details{display:grid;gap:3px;min-width:0}
+.game-health-details>span{overflow-wrap:anywhere}
+.game-health-sources{display:flex;flex-wrap:wrap;gap:5px 12px}
+.game-health a{color:#b9a9ff;text-decoration:underline;text-underline-offset:2px}
+.game-health a:focus-visible,.game-guide:focus-visible{outline:2px solid #fff;outline-offset:2px}
+@media(max-width:600px){.game-health{width:min(440px,94vw);font-size:10px;padding:8px}.health-badge{font-size:10px}}

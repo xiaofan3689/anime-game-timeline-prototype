@@ -7,9 +7,11 @@ import tempfile
 import time
 import signal
 import sys
+import threading
 if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(line_buffering=True)
 from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
 from pathlib import Path
 from urllib.request import Request, urlopen
 
@@ -77,18 +79,36 @@ def valid_event(item):
     return item
 
 
-def get_json(url):
+def get_json(url, with_metadata=False):
     started = time.monotonic()
     print(f"FETCH START {url}", flush=True)
     def deadline(signum, frame):
         raise TimeoutError("request exceeded 30 second total deadline")
-    bounded = hasattr(signal, "SIGALRM")
+    bounded = hasattr(signal, "SIGALRM") and threading.current_thread() is threading.main_thread()
     old_handler = signal.signal(signal.SIGALRM, deadline) if bounded else None
     if bounded:
         signal.alarm(30)
     req = Request(url, headers={"User-Agent": "AnimeEventsPrototype/0.1 (+https://github.com/)", "Accept": "application/json"})
-    with urlopen(req, timeout=18) as response:
-        return json.load(response)
+    try:
+        with urlopen(req, timeout=18) as response:
+            body = json.load(response)
+            if not with_metadata:
+                return body
+            last_modified = response.headers.get("Last-Modified")
+            try:
+                parsed = parsedate_to_datetime(last_modified) if last_modified else None
+                upstream_updated_at = parsed.astimezone(timezone.utc).isoformat(timespec="seconds") if parsed and parsed.tzinfo else None
+            except (TypeError, ValueError):
+                upstream_updated_at = None
+            return body, upstream_updated_at
+    finally:
+        if bounded:
+            signal.alarm(0)
+            signal.signal(signal.SIGALRM, old_handler)
+
+
+def get_json_with_metadata(url):
+    return get_json(url, with_metadata=True)
 
 
 def load_previous():
@@ -135,7 +155,7 @@ def main():
     for game_id, name in GAMES.items():
         url = BASE + game_id + ".json"
         try:
-            feed = get_json(url)
+            feed, upstream_updated_at = get_json(url, with_metadata=True)
             if not isinstance(feed.get("activities"), list):
                 raise ValueError("上游数据缺少 activities 列表")
             games[game_id].update({"version": feed.get("version"), "versionName": feed.get("versionName"), "bannerUrl": feed.get("cover") or None})
@@ -156,20 +176,22 @@ def main():
                     count += 1
                 except (KeyError, TypeError, ValueError) as exc:
                     print(f"SKIP {game_id}: {exc}")
-            sources.append({"gameId": game_id, "url": url, "fetchedAt": now, "status": "ok", "eventCount": count})
+            sources.append({"gameId": game_id, "url": url, "fetchedAt": now, "upstreamUpdatedAt": upstream_updated_at, "status": "ok", "eventCount": count})
             success += 1
             print(f"OK {name}: {count} events")
         except Exception as exc:
             kept = [e for e in previous_events if e.get("gameId") == game_id and e.get("sourceType") == "community"]
             events.extend(kept)
             old = previous_sources.get(game_id, {})
-            sources.append({"gameId": game_id, "url": url, "fetchedAt": old.get("fetchedAt"), "status": "stale", "eventCount": len(kept)})
+            sources.append({"gameId": game_id, "url": url, "fetchedAt": old.get("fetchedAt"), "upstreamUpdatedAt": old.get("upstreamUpdatedAt"), "status": "stale", "eventCount": len(kept), "error": str(exc)})
             print(f"STALE {name}: {exc}")
-    honkai_news = collect(get_json, iso, event_id, valid_event, games, events, sources, previous, now)
+    honkai_news = collect(get_json, iso, event_id, valid_event, games, events, sources, previous, now, get_json_with_metadata)
     for game in manual.get("games", []):
         if not all(isinstance(game.get(k), str) and game[k].strip() for k in ("id", "name")):
             raise ValueError("人工游戏需要非空 id、name")
         manual_game = {k: game.get(k) for k in ("id", "name", "iconUrl", "version", "versionName", "bannerUrl", "versionNoticeAt", "nextVersionAt", "nextVersionEstimated", "previewBannerUrl", "previewUrl", "previewAt", "codesExpireAt", "previewCodes", "previousVersionAt", "updateReferenceAt", "preDownloadAt", "officialUrl", "previewRecapUrl", "syncWithSra")}
+        if game["id"] not in GAMES:
+            manual_game["dataMaintenance"] = "manual"
         if game.get("syncWithSra") is True and game["id"] in games:
             # Keep administrator attributes, but restore SRA-maintained version fields.
             manual_game.update({k: games[game["id"]].get(k) for k in ("version", "versionName", "bannerUrl")})
