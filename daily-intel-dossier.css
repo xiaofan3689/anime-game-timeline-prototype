@@ -23,3 +23,30 @@
 .public-ui .intel-history summary{cursor:pointer}
 @media(max-width:700px){.public-ui .intel-button{min-height:44px}}
 .public-ui .intel-quote{white-space:pre-line}
+.call-layout {
+  --rank-ink: #cdd5df;
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  align-items: center;
+  overflow: hidden;
+  border: 1px solid var(--rank-ink);
+  border-radius: 14px;
+  background: radial-gradient(ellipse at 78% 50%, #44364d, #171526 72%);
+}
+.call-layout.rank-S { --rank-ink: #ffe3a1; }
+.call-layout.rank-A { --rank-ink: #d6b6ff; }
+.call-layout.rank-B { --rank-ink: #9cdcff; }
+.call-info { padding: clamp(1rem, 3vw, 2.5rem); }
+.call-rank { color: var(--rank-ink); font-weight: 800; }
+.call-name { margin: .3em 0; font-size: clamp(1.5rem, 3vw, 2.7rem); }
+.call-art { margin: 0; display: grid; justify-items: center; padding: .75rem; }
+.call-art img { width: 100%; height: clamp(220px, 32vw, 390px); object-fit: contain; }
+@media (max-width: 640px) {
+  .call-layout { grid-template-columns: 1fr; }
+  .call-art { grid-row: 1; }
+  .call-art img { height: 220px; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .call-art img { animation: reveal-character .35s ease-out; }
+  @keyframes reveal-character { from { opacity: .3; transform: translateY(7px); } }
+}

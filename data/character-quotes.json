@@ -10,7 +10,10 @@
       "quoteType": "任命助理",
       "sourceName": "国服游戏文本 · char_002_amiya_CN_001",
       "sourceUrl": "https://github.com/Kengxxiao/ArknightsGameData/blob/master/zh_CN/gamedata/excel/charword_table.json",
-      "verifiedAt": "2026-12-01"
+      "verifiedAt": "2026-12-01",
+      "rank": "A",
+      "artSource": "https://raw.githubusercontent.com/Aceship/Arknight-Images/main/characters/char_002_amiya_1.png",
+      "imageUrl": "/assets/character-calls/amiya.webp"
     },
     {
       "id": "exusiai",
@@ -20,7 +23,10 @@
       "quoteType": "任命助理",
       "sourceName": "国服游戏文本 · char_103_angel_CN_001",
       "sourceUrl": "https://github.com/Kengxxiao/ArknightsGameData/blob/master/zh_CN/gamedata/excel/charword_table.json",
-      "verifiedAt": "2026-12-01"
+      "verifiedAt": "2026-12-01",
+      "rank": "S",
+      "artSource": "https://raw.githubusercontent.com/Aceship/Arknight-Images/main/characters/char_103_angel_1.png",
+      "imageUrl": "/assets/character-calls/exusiai.webp"
     },
     {
       "id": "amber",
@@ -30,7 +36,10 @@
       "quoteType": "元素战技·其二",
       "sourceName": "genshin-db · 简中语音",
       "sourceUrl": "https://github.com/theBowja/genshin-db/blob/main/src/data/ChineseSimplified/voiceovers/amber.json",
-      "verifiedAt": "2026-12-01"
+      "verifiedAt": "2026-12-01",
+      "rank": "C",
+      "artSource": "https://raw.githubusercontent.com/genshindev/api/mistress/assets/images/characters/amber/gacha-splash",
+      "imageUrl": "/assets/character-calls/amber.webp"
     },
     {
       "id": "kaeya",
@@ -40,7 +49,10 @@
       "quoteType": "元素战技·其二",
       "sourceName": "genshin-db · 简中语音",
       "sourceUrl": "https://github.com/theBowja/genshin-db/blob/main/src/data/ChineseSimplified/voiceovers/kaeya.json",
-      "verifiedAt": "2026-12-01"
+      "verifiedAt": "2026-12-01",
+      "rank": "C",
+      "artSource": "https://raw.githubusercontent.com/genshindev/api/mistress/assets/images/characters/kaeya/gacha-splash",
+      "imageUrl": "/assets/character-calls/kaeya.webp"
     },
     {
       "id": "zhongli",
@@ -50,7 +62,10 @@
       "quoteType": "元素战技·其一",
       "sourceName": "genshin-db · 简中语音",
       "sourceUrl": "https://github.com/theBowja/genshin-db/blob/main/src/data/ChineseSimplified/voiceovers/zhongli.json",
-      "verifiedAt": "2026-12-01"
+      "verifiedAt": "2026-12-01",
+      "rank": "S",
+      "artSource": "https://raw.githubusercontent.com/genshindev/api/mistress/assets/images/characters/zhongli/gacha-splash",
+      "imageUrl": "/assets/character-calls/zhongli.webp"
     },
     {
       "id": "klee",
@@ -60,7 +75,10 @@
       "quoteType": "元素战技·其一",
       "sourceName": "genshin-db · 简中语音",
       "sourceUrl": "https://github.com/theBowja/genshin-db/blob/main/src/data/ChineseSimplified/voiceovers/klee.json",
-      "verifiedAt": "2026-12-01"
+      "verifiedAt": "2026-12-01",
+      "rank": "A",
+      "artSource": "https://raw.githubusercontent.com/genshindev/api/mistress/assets/images/characters/klee/gacha-splash",
+      "imageUrl": "/assets/character-calls/klee.webp"
     },
     {
       "id": "aru",
@@ -70,7 +88,10 @@
       "quoteType": "招募",
       "sourceName": "SchaleDB · 中文角色资料",
       "sourceUrl": "https://schaledb.com/student/aru",
-      "verifiedAt": "2026-12-01"
+      "verifiedAt": "2026-12-01",
+      "rank": "B",
+      "artSource": "https://schaledb.com/images/student/portrait/10000.webp",
+      "imageUrl": "/assets/character-calls/aru.webp"
     },
     {
       "id": "eimi",
@@ -80,7 +101,10 @@
       "quoteType": "招募",
       "sourceName": "SchaleDB · 中文角色资料",
       "sourceUrl": "https://schaledb.com/student/eimi",
-      "verifiedAt": "2026-12-01"
+      "verifiedAt": "2026-12-01",
+      "rank": "C",
+      "artSource": "https://schaledb.com/images/student/portrait/10001.webp",
+      "imageUrl": "/assets/character-calls/eimi.webp"
     },
     {
       "id": "haruna",
@@ -90,7 +114,10 @@
       "quoteType": "招募",
       "sourceName": "SchaleDB · 中文角色资料",
       "sourceUrl": "https://schaledb.com/student/haruna",
-      "verifiedAt": "2026-12-01"
+      "verifiedAt": "2026-12-01",
+      "rank": "B",
+      "artSource": "https://schaledb.com/images/student/portrait/10002.webp",
+      "imageUrl": "/assets/character-calls/haruna.webp"
     },
     {
       "id": "venti",
@@ -100,7 +127,10 @@
       "quoteType": "元素爆发·其一",
       "sourceName": "genshin-db · 简中语音",
       "sourceUrl": "https://github.com/theBowja/genshin-db/blob/main/src/data/ChineseSimplified/voiceovers/venti.json",
-      "verifiedAt": "2026-12-01"
+      "verifiedAt": "2026-12-01",
+      "rank": "A",
+      "artSource": "https://raw.githubusercontent.com/genshindev/api/mistress/assets/images/characters/venti/gacha-splash",
+      "imageUrl": "/assets/character-calls/venti.webp"
     },
     {
       "id": "hutao",
@@ -110,7 +140,10 @@
       "quoteType": "元素爆发·其一",
       "sourceName": "genshin-db · 简中语音",
       "sourceUrl": "https://github.com/theBowja/genshin-db/blob/main/src/data/ChineseSimplified/voiceovers/hutao.json",
-      "verifiedAt": "2026-12-01"
+      "verifiedAt": "2026-12-01",
+      "rank": "B",
+      "artSource": "https://raw.githubusercontent.com/genshindev/api/mistress/assets/images/characters/hu-tao/gacha-splash",
+      "imageUrl": "/assets/character-calls/hutao.webp"
     },
     {
       "id": "nahida",
@@ -120,7 +153,10 @@
       "quoteType": "元素爆发·其一",
       "sourceName": "genshin-db · 简中语音",
       "sourceUrl": "https://github.com/theBowja/genshin-db/blob/main/src/data/ChineseSimplified/voiceovers/nahida.json",
-      "verifiedAt": "2026-12-01"
+      "verifiedAt": "2026-12-01",
+      "rank": "A",
+      "artSource": "https://raw.githubusercontent.com/genshindev/api/mistress/assets/images/characters/nahida/portrait",
+      "imageUrl": "/assets/character-calls/nahida.webp"
     },
     {
       "id": "furina",
@@ -130,7 +166,10 @@
       "quoteType": "元素爆发·其一",
       "sourceName": "genshin-db · 简中语音",
       "sourceUrl": "https://github.com/theBowja/genshin-db/blob/main/src/data/ChineseSimplified/voiceovers/furina.json",
-      "verifiedAt": "2026-12-01"
+      "verifiedAt": "2026-12-01",
+      "rank": "S",
+      "artSource": "https://raw.githubusercontent.com/genshindev/api/mistress/assets/images/characters/furina/gacha-splash",
+      "imageUrl": "/assets/character-calls/furina.webp"
     },
     {
       "id": "xiao",
@@ -140,7 +179,10 @@
       "quoteType": "元素爆发·其一",
       "sourceName": "genshin-db · 简中语音",
       "sourceUrl": "https://github.com/theBowja/genshin-db/blob/main/src/data/ChineseSimplified/voiceovers/xiao.json",
-      "verifiedAt": "2026-12-01"
+      "verifiedAt": "2026-12-01",
+      "rank": "A",
+      "artSource": "https://raw.githubusercontent.com/genshindev/api/mistress/assets/images/characters/xiao/gacha-splash",
+      "imageUrl": "/assets/character-calls/xiao.webp"
     },
     {
       "id": "ganyu",
@@ -150,7 +192,10 @@
       "quoteType": "元素爆发·其一",
       "sourceName": "genshin-db · 简中语音",
       "sourceUrl": "https://github.com/theBowja/genshin-db/blob/main/src/data/ChineseSimplified/voiceovers/ganyu.json",
-      "verifiedAt": "2026-12-01"
+      "verifiedAt": "2026-12-01",
+      "rank": "B",
+      "artSource": "https://raw.githubusercontent.com/genshindev/api/mistress/assets/images/characters/ganyu/gacha-splash",
+      "imageUrl": "/assets/character-calls/ganyu.webp"
     },
     {
       "id": "qiqi",
@@ -160,7 +205,10 @@
       "quoteType": "元素爆发·其一",
       "sourceName": "genshin-db · 简中语音",
       "sourceUrl": "https://github.com/theBowja/genshin-db/blob/main/src/data/ChineseSimplified/voiceovers/qiqi.json",
-      "verifiedAt": "2026-12-01"
+      "verifiedAt": "2026-12-01",
+      "rank": "B",
+      "artSource": "https://raw.githubusercontent.com/genshindev/api/mistress/assets/images/characters/qiqi/gacha-splash",
+      "imageUrl": "/assets/character-calls/qiqi.webp"
     },
     {
       "id": "hifumi",
@@ -170,7 +218,10 @@
       "quoteType": "招募",
       "sourceName": "SchaleDB · 中文角色资料",
       "sourceUrl": "https://schaledb.com/student/hifumi",
-      "verifiedAt": "2026-12-01"
+      "verifiedAt": "2026-12-01",
+      "rank": "C",
+      "artSource": "https://schaledb.com/images/student/portrait/10003.webp",
+      "imageUrl": "/assets/character-calls/hifumi.webp"
     },
     {
       "id": "hina",
@@ -180,7 +231,10 @@
       "quoteType": "招募",
       "sourceName": "SchaleDB · 中文角色资料",
       "sourceUrl": "https://schaledb.com/student/hina",
-      "verifiedAt": "2026-12-01"
+      "verifiedAt": "2026-12-01",
+      "rank": "S",
+      "artSource": "https://schaledb.com/images/student/portrait/10004.webp",
+      "imageUrl": "/assets/character-calls/hina.webp"
     },
     {
       "id": "hoshino",
@@ -190,7 +244,10 @@
       "quoteType": "招募",
       "sourceName": "SchaleDB · 中文角色资料",
       "sourceUrl": "https://schaledb.com/student/hoshino",
-      "verifiedAt": "2026-12-01"
+      "verifiedAt": "2026-12-01",
+      "rank": "A",
+      "artSource": "https://schaledb.com/images/student/portrait/10005.webp",
+      "imageUrl": "/assets/character-calls/hoshino.webp"
     },
     {
       "id": "iori",
@@ -200,7 +257,10 @@
       "quoteType": "招募",
       "sourceName": "SchaleDB · 中文角色资料",
       "sourceUrl": "https://schaledb.com/student/iori",
-      "verifiedAt": "2026-12-01"
+      "verifiedAt": "2026-12-01",
+      "rank": "B",
+      "artSource": "https://schaledb.com/images/student/portrait/10006.webp",
+      "imageUrl": "/assets/character-calls/iori.webp"
     },
     {
       "id": "maki",
@@ -210,7 +270,10 @@
       "quoteType": "招募",
       "sourceName": "SchaleDB · 中文角色资料",
       "sourceUrl": "https://schaledb.com/student/maki",
-      "verifiedAt": "2026-12-01"
+      "verifiedAt": "2026-12-01",
+      "rank": "C",
+      "artSource": "https://schaledb.com/images/student/portrait/10007.webp",
+      "imageUrl": "/assets/character-calls/maki.webp"
     }
   ]
 }

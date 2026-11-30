@@ -1,6 +1,6 @@
 const byId = id => document.getElementById(id);
 const form = byId('quote-form'), entry = byId('entry'), controls = byId('controls');
-const fields = ['gameId','id','name','quote','quoteType','sourceUrl','sourceName'];
+const fields = ['gameId','id','name','quote','quoteType','sourceUrl','sourceName','rank','imageUrl','artSource'];
 const api = '/api/admin/character-quotes';
 let sha, rows = [], games = [], dirty = false, selected = '';
 const notice = message => { byId('status').textContent = message; };
@@ -9,7 +9,7 @@ function edit() {
   selected = entry.value;
   const row = selected === '' ? null : rows[Number(selected)];
   form.reset();
-  if (row) for (const field of fields) form.elements[field].value = row[field];
+  if (row) for (const field of fields) form.elements[field].value = row[field] ?? (field === 'rank' ? 'C' : '');
   form.elements.gameId.disabled = !!row;
   form.elements.id.readOnly = !!row;
   byId('remove').disabled = !row;

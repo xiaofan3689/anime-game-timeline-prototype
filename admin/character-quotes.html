@@ -8,6 +8,9 @@
 <label>所属游戏<select name="gameId" required></select></label>
 <label>角色 ID<input name="id" required maxlength="80" pattern="[a-zA-Z0-9_\-]+" placeholder="例如 klee"></label>
 <label>角色名<input name="name" required maxlength="80"></label>
+<label>收藏等级<select name="rank"><option>C</option><option>B</option><option>A</option><option>S</option></select></label>
+<label>立绘地址<input name="imageUrl" placeholder="/assets/character-calls/… 或 HTTPS"></label>
+<label>立绘出处<input name="artSource" type="url"></label>
 <label>台词场景<input name="quoteType" required maxlength="80" placeholder="例如 元素战技·其一"></label>
 <label>台词原文<textarea name="quote" required maxlength="280" rows="3"></textarea></label>
 <label>来源名称<input name="sourceName" required maxlength="200"></label>

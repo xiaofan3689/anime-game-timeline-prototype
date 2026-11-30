@@ -9,7 +9,7 @@
   function readState() {
     try {
       const value = JSON.parse(localStorage.getItem(STORAGE_KEY));
-      return value && typeof value === 'object' ? { date: value.date || '', attempt: Number(value.attempt) || 0, favorites: Array.isArray(value.favorites) ? value.favorites.slice(0, 100) : [], history: Array.isArray(value.history) ? value.history.slice(0, 30) : [] } : { date: '', attempt: 0, favorites: [], history: [] };
+      return value && typeof value === 'object' ? { draw: value.draw, date: value.date || '', attempt: Number(value.attempt) || 0, favorites: Array.isArray(value.favorites) ? value.favorites.slice(0, 100) : [], history: Array.isArray(value.history) ? value.history.slice(0, 30) : [] } : { date: '', attempt: 0, favorites: [], history: [] };
     } catch { return { date: '', attempt: 0, favorites: [], history: [] }; }
   }
   function saveState() { try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch {} }
@@ -30,15 +30,41 @@
     if (state.date !== freshDate) { state = { ...state, date: freshDate, attempt: 0 }; saveState(); }
     const scope = JSON.stringify([freshDate, timeZone, [...S.selected].sort()]);
     const pool = DailyIntelDossier.verifiedCharacters(quoteData, S.selected);
-    const character = DailyIntelDossier.chooseCharacter(pool, scope, state.attempt);
+    const character = state.draw?.scope === scope && pool.find(card => quoteKey(card) === state.draw.key);
+    function drawCard() {
+      const card = DailyIntelDossier.chooseCharacter(pool);
+      if (!card) return;
+      state.draw = {scope, key:quoteKey(card)};
+      saveState();
+      render();
+    }
     const games = new Map(S.feed.games.map(game => [game.id, game]));
     root.append(el('h2', '', '角色来电'), el('p', 'intel-subtitle', freshDate));
     const characterSection = el('div', 'intel-character');
+    if (pool.length) {
+      const odds = el('details','intel-history');
+      odds.append(el('summary','','抽取规则'), el('p','','本站收藏等级权重：S 5、A 15、B 30、C 50。仅在已选游戏中抽取，缺少的等级不参与，同级角色等概率，可重复抽取。'));
+      root.append(odds);
+    }
     if (character) {
       const key = quoteKey(character), favorited = state.favorites.includes(key), body = el('blockquote', 'intel-quote', `“${character.quote}”`), meta = el('p', 'intel-character-meta', `${character.name} · ${games.get(character.gameId)?.name || character.gameId} · ${character.quoteType}`), source = el('a', 'intel-source', `来源：${character.sourceName} ↗`); source.href = character.sourceUrl; source.target = '_blank'; source.rel = 'noopener noreferrer';
-      const actions = el('div', 'intel-actions'); actions.append(actionButton('换一位角色', () => { state.attempt++; saveState(); render(); }), actionButton(favorited ? '已收藏' : '收藏', () => { state.favorites = favorited ? state.favorites.filter(item => item !== key) : [...state.favorites, key]; saveState(); render(); }, favorited ? 'is-active' : ''), actionButton('查看历史', showHistory));
-      actions.firstChild.disabled = pool.length < 2;
-      remember(character, games); characterSection.append(body, meta, source, actions, historyDetails());
+      const actions = el('div', 'intel-actions'); actions.append(actionButton('再抽一次', drawCard), actionButton(favorited ? '已收藏' : '收藏', () => { state.favorites = favorited ? state.favorites.filter(item => item !== key) : [...state.favorites, key]; saveState(); render(); }, favorited ? 'is-active' : ''), actionButton('查看历史', showHistory));
+      const layout = el('div','call-layout rank-' + (character.rank || 'C'));
+      const info = el('div','call-info'), art = el('figure','call-art');
+      info.append(el('strong','call-rank',(character.rank || 'C')+' 级'),el('h3','call-name',character.name),body,meta,source,actions);
+      if (character.imageUrl) {
+        const image = el('img'); image.alt = character.name+'立绘'; image.src = character.imageUrl;
+        image.onerror = () => art.replaceChildren(el('p','','立绘暂时无法显示'));
+        art.append(image);
+        if (DailyIntelDossier.safeSourceUrl(character.artSource)) {
+          const credit = el('a','intel-source','立绘出处 ↗'); credit.href = character.artSource;
+          credit.target = '_blank'; credit.rel = 'noopener noreferrer'; art.append(credit);
+        }
+      }
+      layout.append(info,art);
+      remember(character, games); characterSection.append(layout, historyDetails());
+    } else if (pool.length) {
+      characterSection.append(actionButton("抽取角色", drawCard), historyDetails());
     } else {
       characterSection.append(el('p', 'intel-empty', S.selected.size ? '已选游戏暂缺角色台词。' : '选择你在玩的游戏，即可接听角色来电。'), historyDetails());
     }

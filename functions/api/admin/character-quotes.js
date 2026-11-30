@@ -21,6 +21,13 @@ export function updateCatalog(data, input, games, today) {
     if (input.original && (row.id !== input.original.id || row.gameId !== input.original.gameId)) throw fail('编辑时需保留游戏和角色 ID');
     if (!URL.canParse(row.sourceUrl) || new URL(row.sourceUrl).protocol !== 'https:') throw fail('请填写有效的 HTTPS 来源');
     if (rows.some((other, i) => i !== index && other.id === row.id && other.gameId === row.gameId)) throw fail('这个游戏中已有该角色 ID');
+    for (const field of ['rank','imageUrl','artSource']) {
+      row[field] = input.row[field] ?? rows[index]?.[field] ?? (field === 'rank' ? 'C' : '');
+    }
+    if (!['S','A','B','C'].includes(row.rank)) throw fail('收藏等级无效');
+    const https = value => typeof value === 'string' && value.length <= 1500 && URL.canParse(value) && new URL(value).protocol === 'https:';
+    if (row.imageUrl && !/^\/assets\/character-calls\/[\w-]+\.webp$/.test(row.imageUrl) && !https(row.imageUrl)) throw fail('立绘地址无效');
+    if ((row.artSource || row.imageUrl) && !https(row.artSource)) throw fail('请填写 HTTPS 立绘出处');
     row.verifiedAt = today;
     if (index < 0) rows.push(row);
     else rows[index] = row;

@@ -7,14 +7,12 @@ const module = { exports: {} };
 vm.runInNewContext(await readFile(new URL('../lib/daily-intel-dossier.js', import.meta.url), 'utf8'), { module, Intl, Date, Map, Set, Object, Number, String, Math });
 const dossier = module.exports;
 
-test('daily character choice is stable for the same date and can rotate by attempt', () => {
-  const choices = [
-    { id: 'one', gameId: 'a', name: '一', quote: '甲', quoteType: '台词', sourceName: '官方', sourceUrl: 'https://example.com/1' },
-    { id: 'two', gameId: 'a', name: '二', quote: '乙', quoteType: '台词', sourceName: '官方', sourceUrl: 'https://example.com/2' }
-  ];
-  const first = dossier.chooseCharacter(choices, '2026-11-30:a', 0);
-  assert.equal(dossier.chooseCharacter(choices, '2026-11-30:a', 0).id, first.id);
-  assert.notEqual(dossier.chooseCharacter(choices, '2026-11-30:a', 1).id, first.id);
+test('weighted draw skips empty ranks and respects boundaries', () => {
+  const cards = ['S','A','B','C'].map(rank=>({rank}));
+  for (const [roll,rank] of [[0,'S'],[.05,'A'],[.2,'B'],[.5,'C']])
+    assert.equal(dossier.chooseCharacter(cards,()=>roll).rank,rank);
+  assert.equal(dossier.chooseCharacter([cards[0]],()=>.99).rank,'S');
+  assert.equal(dossier.chooseCharacter([]),null);
 });
 
 test('homepage includes the dossier and loadable quote data without inventing quote content', async () => {
@@ -59,10 +57,12 @@ test('homepage scripts show only character calls for selected games', async () =
   const button = label => root.all().find(node=>node.textContent===label);
   for (const removed of ['版本更新情报','新活动发现','即将失效兑换码','复制兑换码']) assert.equal(button(removed),undefined);
   assert.ok(button('角色来电'));
+  button('抽取角色').onclick();
+  assert.ok(root.querySelector('img').src);
   const quote = root.querySelector('blockquote').textContent;
   game.version='修改后的版本';
-  button('换一位角色').onclick();
-  assert.notEqual(root.querySelector('blockquote').textContent,quote);
+  button('再抽一次').onclick();
+  assert.ok(root.querySelector('blockquote').textContent);
   assert.equal(button('原始版本'),undefined);
   assert.equal(button('修改后的版本'),undefined);
   button('收藏').onclick();
@@ -70,6 +70,7 @@ test('homepage scripts show only character calls for selected games', async () =
   for (const id of ['ys','ba-cn']) {
     context.S.selected = new Set([id]);
     events['timeline-preferences-changed']();
+    button('抽取角色').onclick();
     assert.ok(catalog.characters.some(c => c.gameId === id && root.querySelector('blockquote').textContent.includes(c.quote)));
   }
 });
