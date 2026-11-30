@@ -40,7 +40,7 @@ export async function onRequest({request,env}){
  if(!list(b.games,100)||!list(b.completed,2000)||!list(b.followed||[],2000))return json({error:'游戏、关注或完成状态无效'},400);
  const validPrefs=x=>x&&typeof x==='object'&&!Array.isArray(x)&&JSON.stringify(x).length<=20000;
  if(['sync','confirm'].includes(b.action)&&(!validPrefs(b.timelinePreferences||{})||!validPrefs(b.reminderPreferences||{})))return json({error:'个人中心偏好设置无效'},400);
- if(['sync','confirm'].includes(b.action))for(const [gameId,pref] of Object.entries(b.reminderPreferences||{}))if(gameId.length>100||!pref||typeof pref!=='object'||typeof pref.enabled!=='boolean'||![6,12,24,48,72,168].includes(Number(pref.hours)))return json({error:'游戏提醒规则无效，请更新页面'},400);
+ if(['sync','confirm'].includes(b.action))for(const [gameId,pref] of Object.entries(b.reminderPreferences||{}))if(gameId.length>100||!pref||typeof pref!=='object'||typeof pref.enabled!=='boolean'||![6,12,24,48,72,168].includes(Number(pref.hours))||pref.channels&&(!['email','browser'].every(k=>pref.channels[k]===undefined||typeof pref.channels[k]==='boolean'))||pref.types&&(!['start','end','codes','stream','update'].every(k=>pref.types[k]===undefined||typeof pref.types[k]==='boolean')))return json({error:'游戏提醒规则无效，请更新页面'},400);
  if(b.action==='confirm'){
   if(!row.pending_email||row.code_expires<now||row.attempts>=5)return json({error:'验证码过期或次数已用完，请重新获取'},400);
   const attempt=await db.prepare('UPDATE email_subscriptions SET attempts=attempts+1 WHERE token_hash=? AND attempts<5 AND code_expires>=? RETURNING attempts').bind(verifyKey,now).first();

@@ -183,7 +183,7 @@ window.updateActivityDialog=()=>{
  if(!activeActivity)return;const e=activeActivity;activityDialog.replaceChildren();
  const close=n("button","activity-close","关闭"),title=n("h2","",e.title),game=S.feed?.games.find(g=>g.id===e.gameId),actions=n("div","activity-actions");close.type="button";close.onclick=()=>activityDialog.close();
  activityDialog.append(close,title,n("p","",game?.name||e.gameId),n("p","",`${fmt.format(new Date(e.startAt))} — ${fmt.format(new Date(e.endAt))}`));
- const banner=url(e.imageUrl||game?.bannerUrl);if(banner){const img=document.createElement("img");img.src=banner;img.alt=e.title;img.onerror=()=>img.remove();activityDialog.append(img)}
+ const banner=url(e.imageUrl||game?.bannerUrl);if(banner){const img=document.createElement("img");img.src=banner;img.alt=e.title;img.onerror=()=>{const fallback=n("div","image-fallback",`${e.title} · 图片暂不可用`);img.replaceWith(fallback)};activityDialog.append(img)}
  const star=n("button","",progress[e.id]?.star?"★ 取消关注":"☆ 关注"),done=n("button","",window.activityDone(e.id,e)?"恢复未完成":"标记完成");star.type=done.type="button";star.onclick=()=>smartUpdate(e.id,"star",!progress[e.id]?.star);done.onclick=()=>smartUpdate(e.id,"done",!window.activityDone(e.id,e));actions.append(star);if(!e.recurring||window.activityDone(e.id,e))actions.append(done);if(e.recurring)activityDialog.append(n("p","",e.dailyCheckin?"循环活动 · 签到达标后自动完成":"循环活动"));if(e.dailyCheckin)actions.append(checkinButton(e));const home=activityHome(e);if(home)actions.append(home);activityDialog.append(actions);
  if (completedAction?.id === e.id && progress[e.id]?.done) {
   const notice = n("div","completion-notice completion-notice-inline");
