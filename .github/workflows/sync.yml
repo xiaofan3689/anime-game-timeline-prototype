@@ -13,8 +13,9 @@ on:
       - 'scripts/**'
       - 'data/manual.json'
       - '.github/workflows/sync.yml'
+
   schedule:
-  # 每 8 小时同步一次（UTC 04:30、12:30、20:30）
+    # 每天 UTC 04:30、12:30、20:30
     - cron: '30 4,12,20 * * *'
 
 permissions:
