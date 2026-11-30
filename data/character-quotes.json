@@ -21,6 +21,196 @@
       "sourceName": "国服游戏文本 · char_103_angel_CN_001",
       "sourceUrl": "https://github.com/Kengxxiao/ArknightsGameData/blob/master/zh_CN/gamedata/excel/charword_table.json",
       "verifiedAt": "2026-12-01"
+    },
+    {
+      "id": "amber",
+      "name": "安柏",
+      "gameId": "ys",
+      "quote": "兔兔伯爵，出击！",
+      "quoteType": "元素战技·其二",
+      "sourceName": "genshin-db · 简中语音",
+      "sourceUrl": "https://github.com/theBowja/genshin-db/blob/main/src/data/ChineseSimplified/voiceovers/amber.json",
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "id": "kaeya",
+      "name": "凯亚",
+      "gameId": "ys",
+      "quote": "冻结吧！",
+      "quoteType": "元素战技·其二",
+      "sourceName": "genshin-db · 简中语音",
+      "sourceUrl": "https://github.com/theBowja/genshin-db/blob/main/src/data/ChineseSimplified/voiceovers/kaeya.json",
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "id": "zhongli",
+      "name": "钟离",
+      "gameId": "ys",
+      "quote": "壁立千仞。",
+      "quoteType": "元素战技·其一",
+      "sourceName": "genshin-db · 简中语音",
+      "sourceUrl": "https://github.com/theBowja/genshin-db/blob/main/src/data/ChineseSimplified/voiceovers/zhongli.json",
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "id": "klee",
+      "name": "可莉",
+      "gameId": "ys",
+      "quote": "蹦蹦炸弹！",
+      "quoteType": "元素战技·其一",
+      "sourceName": "genshin-db · 简中语音",
+      "sourceUrl": "https://github.com/theBowja/genshin-db/blob/main/src/data/ChineseSimplified/voiceovers/klee.json",
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "id": "aru",
+      "name": "阿露",
+      "gameId": "ba-cn",
+      "quote": "呼呼呼，明智的选择\n老师",
+      "quoteType": "招募",
+      "sourceName": "SchaleDB · 中文角色资料",
+      "sourceUrl": "https://schaledb.com/student/aru",
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "id": "eimi",
+      "name": "艾米",
+      "gameId": "ba-cn",
+      "quote": "有没有更高效的战斗方法呢……？",
+      "quoteType": "招募",
+      "sourceName": "SchaleDB · 中文角色资料",
+      "sourceUrl": "https://schaledb.com/student/eimi",
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "id": "haruna",
+      "name": "晴奈",
+      "gameId": "ba-cn",
+      "quote": "要与我一同启程前往，美食的世界吗？",
+      "quoteType": "招募",
+      "sourceName": "SchaleDB · 中文角色资料",
+      "sourceUrl": "https://schaledb.com/student/haruna",
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "id": "venti",
+      "name": "温迪",
+      "gameId": "ys",
+      "quote": "别想逃开喔？",
+      "quoteType": "元素爆发·其一",
+      "sourceName": "genshin-db · 简中语音",
+      "sourceUrl": "https://github.com/theBowja/genshin-db/blob/main/src/data/ChineseSimplified/voiceovers/venti.json",
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "id": "hutao",
+      "name": "胡桃",
+      "gameId": "ys",
+      "quote": "吃饱喝饱，一路走好！",
+      "quoteType": "元素爆发·其一",
+      "sourceName": "genshin-db · 简中语音",
+      "sourceUrl": "https://github.com/theBowja/genshin-db/blob/main/src/data/ChineseSimplified/voiceovers/hutao.json",
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "id": "nahida",
+      "name": "纳西妲",
+      "gameId": "ys",
+      "quote": "来我家做客吧~",
+      "quoteType": "元素爆发·其一",
+      "sourceName": "genshin-db · 简中语音",
+      "sourceUrl": "https://github.com/theBowja/genshin-db/blob/main/src/data/ChineseSimplified/voiceovers/nahida.json",
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "id": "furina",
+      "name": "芙宁娜",
+      "gameId": "ys",
+      "quote": "让世界热闹起来吧。",
+      "quoteType": "元素爆发·其一",
+      "sourceName": "genshin-db · 简中语音",
+      "sourceUrl": "https://github.com/theBowja/genshin-db/blob/main/src/data/ChineseSimplified/voiceovers/furina.json",
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "id": "xiao",
+      "name": "魈",
+      "gameId": "ys",
+      "quote": "就此消失。",
+      "quoteType": "元素爆发·其一",
+      "sourceName": "genshin-db · 简中语音",
+      "sourceUrl": "https://github.com/theBowja/genshin-db/blob/main/src/data/ChineseSimplified/voiceovers/xiao.json",
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "id": "ganyu",
+      "name": "甘雨",
+      "gameId": "ys",
+      "quote": "风雪的缩影。",
+      "quoteType": "元素爆发·其一",
+      "sourceName": "genshin-db · 简中语音",
+      "sourceUrl": "https://github.com/theBowja/genshin-db/blob/main/src/data/ChineseSimplified/voiceovers/ganyu.json",
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "id": "qiqi",
+      "name": "七七",
+      "gameId": "ys",
+      "quote": "听诏，宣此诰命。",
+      "quoteType": "元素爆发·其一",
+      "sourceName": "genshin-db · 简中语音",
+      "sourceUrl": "https://github.com/theBowja/genshin-db/blob/main/src/data/ChineseSimplified/voiceovers/qiqi.json",
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "id": "hifumi",
+      "name": "日富美",
+      "gameId": "ba-cn",
+      "quote": "从今往后要和老师一起……\n我会努力的！",
+      "quoteType": "招募",
+      "sourceName": "SchaleDB · 中文角色资料",
+      "sourceUrl": "https://schaledb.com/student/hifumi",
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "id": "hina",
+      "name": "日奈",
+      "gameId": "ba-cn",
+      "quote": "麻烦是麻烦，该做的事还是要做\n毕竟那是我的义务",
+      "quoteType": "招募",
+      "sourceName": "SchaleDB · 中文角色资料",
+      "sourceUrl": "https://schaledb.com/student/hina",
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "id": "hoshino",
+      "name": "星野",
+      "gameId": "ba-cn",
+      "quote": "虽然完全没睡上午觉，\n哎，这也是没办法的事",
+      "quoteType": "招募",
+      "sourceName": "SchaleDB · 中文角色资料",
+      "sourceUrl": "https://schaledb.com/student/hoshino",
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "id": "iori",
+      "name": "伊织",
+      "gameId": "ba-cn",
+      "quote": "违反校规的家伙绝不轻饶！",
+      "quoteType": "招募",
+      "sourceName": "SchaleDB · 中文角色资料",
+      "sourceUrl": "https://schaledb.com/student/iori",
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "id": "maki",
+      "name": "真纪",
+      "gameId": "ba-cn",
+      "quote": "我体内的艺术之魂在呐喊！",
+      "quoteType": "招募",
+      "sourceName": "SchaleDB · 中文角色资料",
+      "sourceUrl": "https://schaledb.com/student/maki",
+      "verifiedAt": "2026-12-01"
     }
   ]
 }
