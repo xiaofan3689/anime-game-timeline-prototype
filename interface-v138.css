@@ -132,3 +132,161 @@ body ::selection { background: #bfa4f0; color: #21172f; }
 @media (prefers-reduced-motion: reduce) {
   .completion-play .completion-seal::before, .completion-play .completion-seal::after { animation: none; }
 }
+
+/* ==========================================
+   Completion Toast V139
+   修复完成提示栏文字竖排及移动端布局
+   ========================================== */
+
+.public-ui .completion-notice:not([hidden]) {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) auto auto !important;
+  grid-template-rows: auto !important;
+  align-items: center;
+  justify-items: stretch;
+  gap: 10px 12px;
+
+  box-sizing: border-box;
+  width: min(34rem, calc(100vw - 2rem));
+  max-width: calc(100vw - 2rem);
+  min-width: 0;
+
+  padding: 14px 16px;
+  color: var(--workspace-ink);
+  background: #302345;
+  border: 1px solid #aa89db;
+  border-radius: 14px;
+  box-shadow: 0 10px 35px #09061166;
+
+  overflow-wrap: anywhere;
+}
+
+/* 完成消息：占据第一列，不再进入窄小的图标列 */
+.public-ui .completion-notice > span:first-child {
+  grid-column: 1 !important;
+  grid-row: 1 !important;
+
+  display: block;
+  min-width: 0;
+  width: auto;
+  max-width: 100%;
+
+  flex: initial !important;
+  margin: 0;
+  color: #f3edff;
+  font-size: 14px;
+  font-weight: 650;
+  line-height: 1.65;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  word-break: normal;
+}
+
+/* 撤销按钮 */
+.public-ui .completion-notice > button:first-of-type {
+  grid-column: 2 !important;
+  grid-row: 1 !important;
+  justify-self: end;
+
+  flex: 0 0 auto;
+  min-width: 64px;
+  min-height: 42px;
+  padding: 8px 14px;
+
+  color: #fff;
+  background: #65518b;
+  border: 1px solid #a18ac7;
+  border-radius: 9px;
+
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* 关闭按钮 */
+.public-ui .completion-notice > button:last-child {
+  grid-column: 3 !important;
+  grid-row: 1 !important;
+  justify-self: end;
+
+  flex: 0 0 auto;
+  min-height: 42px;
+  padding: 8px 14px;
+
+  color: #eee7fa;
+  background: #292238;
+  border: 1px solid #75658f;
+  border-radius: 9px;
+
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* 按钮交互 */
+.public-ui .completion-notice > button:hover {
+  filter: brightness(1.15);
+}
+
+.public-ui .completion-notice > button:active {
+  transform: scale(.97);
+}
+
+.public-ui .completion-notice > button:focus-visible {
+  outline: 2px solid #d8bdff;
+  outline-offset: 3px;
+}
+
+/* 手机：文字独占第一行，操作按钮放在第二行 */
+@media (max-width: 520px) {
+  .public-ui .completion-notice:not([hidden]) {
+    grid-template-columns: minmax(0, 1fr) auto !important;
+    grid-template-rows: auto auto !important;
+    gap: 10px 8px;
+    padding: 12px;
+    border-radius: 12px;
+  }
+
+  .public-ui .completion-notice > span:first-child {
+    grid-column: 1 / -1 !important;
+    grid-row: 1 !important;
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  .public-ui .completion-notice > button:first-of-type {
+    grid-column: 1 !important;
+    grid-row: 2 !important;
+    justify-self: start;
+  }
+
+  .public-ui .completion-notice > button:last-child {
+    grid-column: 2 !important;
+    grid-row: 2 !important;
+    justify-self: end;
+  }
+}
+
+/* 超窄屏：按钮允许适当缩小 */
+@media (max-width: 360px) {
+  .public-ui .completion-notice:not([hidden]) {
+    padding: 10px;
+    gap: 8px;
+  }
+
+  .public-ui .completion-notice > button {
+    min-width: 0;
+    min-height: 40px;
+    padding: 7px 10px;
+    font-size: 12px;
+  }
+}
+
+/* 对话框内的完成提示不使用固定定位 */
+.public-ui .completion-notice-inline {
+  position: static;
+  width: 100%;
+  max-width: 100%;
+  margin-block-start: 12px;
+  box-shadow: none;
+}
