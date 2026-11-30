@@ -23,7 +23,7 @@ let completedAction = null;
 let sortingHelpOpen = false;
 
 function showCompletionNotice(root, activity) {
- const announcement = n("span","","已完成：" + activity.title);
+ const announcement = n("span","completion-title","已完成：" + activity.title);
  announcement.setAttribute("role","status");
  const undo = n("button","","撤销");
  const dismiss = n("button","","关闭提示");
