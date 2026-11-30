@@ -80,3 +80,22 @@
     font-size: .73rem;
   }
 }
+.public-ui .today-dynamics{margin:1rem 0;padding:1rem 1.1rem;border:1px solid #bba0e533;border-radius:16px;background:linear-gradient(135deg,#211d34ee,#171b2bee);box-shadow:0 16px 42px #05071133;scroll-margin-top:1rem}
+.public-ui .today-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:1rem}
+.public-ui .today-heading-copy h2{margin:.08rem 0;font-size:1.35rem;color:var(--ui-text,#f4efff)}
+.public-ui .today-eyebrow{margin:0;color:#cdb7ff;font-size:.72rem;font-weight:750;letter-spacing:.12em;text-transform:uppercase}
+.public-ui .today-zone,.public-ui .today-data-time{margin:.35rem 0;color:var(--ui-muted,#bdb3d2);font-size:.78rem;line-height:1.5}
+.public-ui .today-filter{min-height:42px;max-width:190px;padding:.45rem .7rem;border:1px solid #c6a8ef55;border-radius:9px;background:#171a2a;color:var(--ui-text,#f4efff)}
+.public-ui .today-groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.65rem}
+.public-ui .today-group{min-width:0;padding:.7rem;border:1px solid #bba0e522;border-radius:12px;background:#10152288}
+.public-ui .today-group h3{display:flex;justify-content:space-between;align-items:center;gap:.5rem;margin:0 0 .45rem;font-size:.91rem;color:var(--ui-text,#f4efff)}
+.public-ui .today-count{display:grid;place-items:center;min-width:1.45rem;height:1.45rem;border-radius:99px;background:#a879e322;color:#dcc6ff;font-size:.75rem}
+.public-ui .today-list{display:grid;gap:.4rem}
+.public-ui .today-item{display:flex;justify-content:space-between;align-items:center;gap:.65rem;padding:.55rem .6rem;border-radius:9px;background:#ffffff08}
+.public-ui .today-item-copy{display:grid;min-width:0;gap:.16rem}
+.public-ui .today-item-title{overflow-wrap:anywhere;color:#f4efff;font-size:.84rem}
+.public-ui .today-game,.public-ui .today-item-date,.public-ui .today-empty{margin:0;color:var(--ui-muted,#bdb3d2);font-size:.73rem;line-height:1.45}
+.public-ui .today-codes{overflow-wrap:anywhere;color:#e5d5ff;font-size:.76rem}
+.public-ui .today-open{flex:none;min-height:38px;padding:.4rem .65rem;border:1px solid #c6a8ef44;border-radius:8px;background:#a879e318;color:#e7d9ff;text-decoration:none;font:inherit;font-size:.75rem;cursor:pointer}
+.public-ui .today-open:is(:hover,:focus-visible){background:#a879e333;outline:2px solid #d4b9ff;outline-offset:2px}
+@media(max-width:700px){.public-ui .today-dynamics{padding:.8rem}.public-ui .today-heading{flex-direction:column}.public-ui .today-filter{max-width:none;width:100%}.public-ui .today-groups{grid-template-columns:minmax(0,1fr)}.public-ui .today-item{align-items:flex-start}.public-ui .today-open{min-height:44px;align-self:center}}
