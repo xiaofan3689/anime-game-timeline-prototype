@@ -137,7 +137,7 @@
     }
   ],
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T02:04:27+00:00",
+  "generatedAt": "2026-11-30T05:03:17+00:00",
   "games": [
     {
       "id": "ys",
@@ -4843,18 +4843,6 @@
       "imageUrl": "https://bbs-upload.tajiduo.com/20261029/10100006/M6MPO0DIV1QR8QJO74122MKMOH83FOBR.jpeg"
     },
     {
-      "id": "4995c9d3681960289cc8",
-      "gameId": "xtlr",
-      "title": "「联合讨伐」",
-      "startAt": "2026-11-01T04:00:00+08:00",
-      "endAt": "2026-11-29T22:59:59+08:00",
-      "category": "挑战活动",
-      "sourceType": "community",
-      "sourceName": "SRA 社区整理",
-      "sourceUrl": "https://starrailassistant.top/api/v1/activity/xtlr.json",
-      "imageUrl": "https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/10/28/b_9kRJCn.jpg"
-    },
-    {
       "id": "61f667c9d9ff93cd9753",
       "gameId": "ak",
       "title": "三、2026「感谢庆典」，特别登录活动开启",
@@ -7037,6 +7025,18 @@
       "imageUrl": ""
     },
     {
+      "id": "62ced411340ba41cd029",
+      "gameId": "xtlr",
+      "title": "「猎影合围Beta」",
+      "startAt": "2026-12-01T04:00:00+08:00",
+      "endAt": "2027-01-01T03:59:59+08:00",
+      "category": "挑战活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/xtlr.json",
+      "imageUrl": "https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/11/27/K2a4mnA7.jpg"
+    },
+    {
       "id": "5bf45f07b7b9ff1b9111",
       "gameId": "xtlr",
       "title": "「联合讨伐」（新一期）",
@@ -7250,126 +7250,126 @@
     {
       "gameId": "ys",
       "url": "https://starrailassistant.top/api/v1/activity/ys.json",
-      "fetchedAt": "2026-11-30T02:04:27+00:00",
+      "fetchedAt": "2026-11-30T05:03:17+00:00",
       "status": "ok",
       "eventCount": 9
     },
     {
       "gameId": "nte",
       "url": "https://starrailassistant.top/api/v1/activity/nte.json",
-      "fetchedAt": "2026-11-30T02:04:27+00:00",
+      "fetchedAt": "2026-11-30T05:03:17+00:00",
       "status": "ok",
       "eventCount": 9
     },
     {
       "gameId": "sr",
       "url": "https://starrailassistant.top/api/v1/activity/sr.json",
-      "fetchedAt": "2026-11-30T02:04:27+00:00",
+      "fetchedAt": "2026-11-30T05:03:17+00:00",
       "status": "ok",
       "eventCount": 12
     },
     {
       "gameId": "zzz",
       "url": "https://starrailassistant.top/api/v1/activity/zzz.json",
-      "fetchedAt": "2026-11-30T02:04:27+00:00",
+      "fetchedAt": "2026-11-30T05:03:17+00:00",
       "status": "ok",
       "eventCount": 9
     },
     {
       "gameId": "ww",
       "url": "https://starrailassistant.top/api/v1/activity/ww.json",
-      "fetchedAt": "2026-11-30T02:04:27+00:00",
+      "fetchedAt": "2026-11-30T05:03:17+00:00",
       "status": "ok",
       "eventCount": 9
     },
     {
       "gameId": "ak",
       "url": "https://starrailassistant.top/api/v1/activity/ak.json",
-      "fetchedAt": "2026-11-30T02:04:27+00:00",
+      "fetchedAt": "2026-11-30T05:03:17+00:00",
       "status": "ok",
       "eventCount": 2
     },
     {
       "gameId": "end",
       "url": "https://starrailassistant.top/api/v1/activity/end.json",
-      "fetchedAt": "2026-11-30T02:04:27+00:00",
+      "fetchedAt": "2026-11-30T05:03:17+00:00",
       "status": "ok",
       "eventCount": 10
     },
     {
       "gameId": "ba-cn",
       "url": "https://starrailassistant.top/api/v1/activity/ba-cn.json",
-      "fetchedAt": "2026-11-30T02:04:27+00:00",
+      "fetchedAt": "2026-11-30T05:03:17+00:00",
       "status": "ok",
       "eventCount": 2
     },
     {
       "gameId": "ba-jp",
       "url": "https://starrailassistant.top/api/v1/activity/ba-jp.json",
-      "fetchedAt": "2026-11-30T02:04:27+00:00",
+      "fetchedAt": "2026-11-30T05:03:17+00:00",
       "status": "ok",
       "eventCount": 1
     },
     {
       "gameId": "ba-global",
       "url": "https://starrailassistant.top/api/v1/activity/ba-global.json",
-      "fetchedAt": "2026-11-30T02:04:27+00:00",
+      "fetchedAt": "2026-11-30T05:03:17+00:00",
       "status": "ok",
       "eventCount": 1
     },
     {
       "gameId": "xtlr",
       "url": "https://starrailassistant.top/api/v1/activity/xtlr.json",
-      "fetchedAt": "2026-11-30T02:04:27+00:00",
+      "fetchedAt": "2026-11-30T05:03:17+00:00",
       "status": "ok",
       "eventCount": 8
     },
     {
       "gameId": "infinitynikki",
       "url": "https://starrailassistant.top/api/v1/activity/infinitynikki.json",
-      "fetchedAt": "2026-11-30T02:04:27+00:00",
+      "fetchedAt": "2026-11-30T05:03:17+00:00",
       "status": "ok",
       "eventCount": 17
     },
     {
       "gameId": "gf2",
       "url": "https://starrailassistant.top/api/v1/activity/gf2.json",
-      "fetchedAt": "2026-11-30T02:04:27+00:00",
+      "fetchedAt": "2026-11-30T05:03:17+00:00",
       "status": "ok",
       "eventCount": 4
     },
     {
       "gameId": "pgr",
       "url": "https://starrailassistant.top/api/v1/activity/pgr.json",
-      "fetchedAt": "2026-11-30T02:04:27+00:00",
+      "fetchedAt": "2026-11-30T05:03:17+00:00",
       "status": "ok",
       "eventCount": 6
     },
     {
       "gameId": "czn",
       "url": "https://starrailassistant.top/api/v1/activity/czn.json",
-      "fetchedAt": "2026-11-30T02:04:27+00:00",
+      "fetchedAt": "2026-11-30T05:03:17+00:00",
       "status": "ok",
       "eventCount": 15
     },
     {
       "gameId": "bd2",
       "url": "https://starrailassistant.top/api/v1/activity/bd2.json",
-      "fetchedAt": "2026-11-30T02:04:27+00:00",
+      "fetchedAt": "2026-11-30T05:03:17+00:00",
       "status": "ok",
       "eventCount": 11
     },
     {
       "gameId": "nikke",
       "url": "https://starrailassistant.top/api/v1/activity/nikke.json",
-      "fetchedAt": "2026-11-30T02:04:27+00:00",
+      "fetchedAt": "2026-11-30T05:03:17+00:00",
       "status": "ok",
       "eventCount": 6
     },
     {
       "gameId": "hyrz",
       "url": "https://starrailassistant.top/api/v1/activity/hyrz.json",
-      "fetchedAt": "2026-11-30T02:04:27+00:00",
+      "fetchedAt": "2026-11-30T05:03:17+00:00",
       "status": "ok",
       "eventCount": 15
     },
@@ -7504,7 +7504,7 @@
       "sourceName": "Ennead",
       "url": "https://api.ennead.cc/mihoyo/honkai/news/events?lang=zh-cn",
       "status": "ok",
-      "fetchedAt": "2026-11-30T02:04:27+00:00",
+      "fetchedAt": "2026-11-30T05:03:17+00:00",
       "kind": "news"
     }
   ]
