@@ -2,10 +2,10 @@ name = "timeline-email-reminders"
 main = "worker.js"
 compatibility_date = "2026-11-18"
 [triggers]
-crons = ["*/10 * * * *"]
+crons = ["0 */1 * * *"]
 [vars]
 RESEND_FROM_EMAIL = "remind@aaa.reminds.xiaofan3689.top"
-SITE_URL = "https://xiaofan3689.dpdns.org/"
+SITE_URL = "https://xiaofan3689.top"
 # Replace the database ID before deploying. This must be the SAME database as Pages.
 [[d1_databases]]
 binding = "APPLICATION_DB"
