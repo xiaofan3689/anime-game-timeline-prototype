@@ -16,6 +16,7 @@ function hasRequiredCheckins(event) {
 }
 window.activityDone=(id,event=S.feed?.events.find(item=>item.id===id))=>
  !!progress[id]?.done && (!event?.recurring || hasRequiredCheckins(event));
+window.activityFollowed=id=>!!progress[id]?.star;
 const completionNotice = n("div", "completion-notice");
 completionNotice.hidden = true;
 document.body.append(completionNotice);
@@ -59,10 +60,11 @@ function smartRender(){
  const events=S.feed.events.filter(e=>S.selected.has(e.gameId)&&Date.parse(e.endAt)>Date.now()&&Date.parse(e.startAt)<=Date.now());
  const urgent=events.filter(e=>Date.parse(e.endAt)-Date.now()<=DAY);
  const summary = n("dl","smart-summary");
+ const unfinished=events.filter(e=>!window.activityDone(e.id,e));
  for (const [label, count, className] of [
-  ["24 小时内结束", urgent.length, "summary-urgent"],
-  ["进行中", events.length, ""],
-  ["已标记完成", events.filter(e=>window.activityDone(e.id,e)).length, ""]
+  ["未完成", unfinished.length, ""],
+  ["24 小时内结束", urgent.filter(e=>!window.activityDone(e.id,e)).length, "summary-urgent"],
+  ["已关注", events.filter(e=>window.activityFollowed(e.id)).length, ""]
  ]) {
   const item = n("div",className);
   const value = n("dd");
@@ -83,7 +85,7 @@ function smartRender(){
  root.append(sortingHelp);
  if (!overview) root.insertBefore(summary,sortingHelp);
  const list=n("div","smart-list");
- const pending=events.filter(e=>!window.activityDone(e.id,e)&&!e.featured).sort((a,b)=>{const now=Date.now(),week=7*DAY,nearA=Date.parse(a.endAt)-now<=week,nearB=Date.parse(b.endAt)-now<=week;return Number(nearB)-Number(nearA)||(nearA&&nearB?Date.parse(a.endAt)-Date.parse(b.endAt):0)||Number(Date.parse(b.endAt)-Date.now()<=7*DAY)-Number(Date.parse(a.endAt)-Date.now()<=7*DAY)||((Date.parse(a.endAt)-Date.now()<=7*DAY&&Date.parse(b.endAt)-Date.now()<=7*DAY)?Date.parse(a.endAt)-Date.parse(b.endAt):0)||gameOrderRank(a.gameId)-gameOrderRank(b.gameId)||a.gameId.localeCompare(b.gameId)||Number(!!progress[b.id]?.star)-Number(!!progress[a.id]?.star)||Date.parse(a.endAt)-Date.parse(b.endAt)});
+ const pending=unfinished.sort((a,b)=>{const rank=e=>e.featured?0:progress[e.id]?.star?1:Date.parse(e.endAt)-Date.now()<=DAY?2:3;return rank(a)-rank(b)||Date.parse(a.endAt)-Date.parse(b.endAt)||gameOrderRank(a.gameId)-gameOrderRank(b.gameId)||a.gameId.localeCompare(b.gameId)});
  const pageSize=3,pageCount=Math.max(1,Math.ceil(pending.length/pageSize)),page=Math.max(0,Math.min(pageCount-1,Number(root.dataset.page||0)));root.dataset.page=page;
  list.classList.add("smart-pages");list.tabIndex=0;list.setAttribute("aria-label","今日活动，滚轮或上下滑动翻页");
  const indicator=n("p","smart-page-indicator",`共 ${pending.length} 项 · 上下滚动查看`);
@@ -117,7 +119,7 @@ function smartRender(){
   row.append(copy,actions);
   list.append(row);
  }
- if(!pending.length)list.append(n("p","",events.some(e=>!window.activityDone(e.id,e)&&e.featured)?"未完成的进行中活动可在版本大事件查看。":events.length?"当前进行中的活动均已标记完成。":"所选游戏暂无进行中的活动。"));
+ if(!pending.length)list.append(n("p","",events.length?"当前进行中的活动均已标记完成。":"所选游戏暂无进行中的活动。"));
  root.append(list,indicator);
  requestAnimationFrame(()=>{list.scrollTop=previousTop});
  const updatePage=()=>{const value=Math.max(0,Math.min(pageCount-1,Math.round(list.scrollTop/list.clientHeight)));root.dataset.page=value;indicator.textContent=`共 ${pending.length} 项 · 上下滚动查看`};
@@ -125,8 +127,9 @@ function smartRender(){
  list.addEventListener("keydown",event=>{if(event.target!==list)return;const direction={ArrowDown:1,PageDown:1,ArrowUp:-1,PageUp:-1}[event.key];if(!direction)return;event.preventDefault();list.scrollTop=Math.max(0,Math.min(pageCount-1,Number(root.dataset.page)+direction))*list.clientHeight});
 
  const reset=n("button","smart-reset","恢复已完成活动");reset.onclick=openCompletedActivities;root.append(reset);
- const generated=Date.parse(S.feed.generatedAt);
-if (!Number.isFinite(generated) ||Date.now() - generated > 12 * 3600000) root.append(n("p","smart-warning","活动数据超过 12 小时未更新或更新时间无效，请核对官方公告后安排活动。"));
+ const generated=Date.parse(S.feed.generatedAt),staleSources=S.feed.sources.filter(source=>source.status!=='ok'||!Number.isFinite(Date.parse(source.fetchedAt))||Date.now()-Date.parse(source.fetchedAt)>12*3600000);
+ if (!Number.isFinite(generated)||Date.now()-generated>12*3600000) root.append(n("p","smart-warning","网站数据快照超过 12 小时未重新生成，请刷新后核对官方公告。"));
+ if (staleSources.length) root.append(n("p","smart-warning",`${staleSources.length} 个活动来源超过 12 小时未成功抓取或没有成功记录；网站重新生成数据不代表这些来源已更新。`));
 }
 function smartPersist(){try{localStorage.setItem(SMART_KEY,JSON.stringify(progress))}catch{document.getElementById("smart-panel").append(n("p","smart-warning","浏览器禁止保存，当前标记将在刷新后丢失。"))}window.dispatchEvent(new Event("timeline-preferences-changed"));}
 function smartUpdate(id,key,value,source){
