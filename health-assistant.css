@@ -5,6 +5,11 @@
 .public-ui #smart-panel .smart-row:has(.smart-follow[aria-pressed="true"]){border-color:#c8a8ff}
 .public-ui #smart-panel .smart-row.ending-soon{border-color:#f0a878}
 .public-ui .smart-warning{padding:10px 12px;border:1px solid #d5a26466;border-radius:10px;background:#6a472522;line-height:1.55}
+.public-ui #smart-panel .smart-priority{display:inline-block;margin-inline-start:.45rem;padding:.1rem .4rem;border:1px solid #9d88bb;border-radius:999px;color:#e2d5f7;font-size:.68rem;line-height:1.4;vertical-align:middle;white-space:nowrap}
+.public-ui .completion-notice:not([hidden]){box-sizing:border-box;display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-rows:auto auto;gap:.55rem .75rem;align-items:center;inline-size:min(30rem,calc(100vw - 1.5rem));max-inline-size:calc(100vw - 1.5rem)}
+.public-ui .completion-notice .completion-title{grid-column:1/-1;grid-row:1;min-width:0;width:auto;overflow-wrap:break-word;word-break:normal;line-height:1.5}
+.public-ui .completion-notice button:first-of-type{grid-column:1;grid-row:2;justify-self:start}
+.public-ui .completion-notice button:last-of-type{grid-column:2;grid-row:2;justify-self:end}
 @media(max-width:680px){
  .public-ui .searches{display:grid;grid-template-columns:1fr 1fr;gap:8px;width:100%}
  .public-ui .searches label:first-child{grid-column:1/-1}

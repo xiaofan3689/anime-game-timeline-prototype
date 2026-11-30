@@ -24,7 +24,7 @@ let completedAction = null;
 let sortingHelpOpen = false;
 
 function showCompletionNotice(root, activity) {
- const announcement = n("span","","已完成：" + activity.title);
+ const announcement = n("span","completion-title","已完成：" + activity.title);
  announcement.setAttribute("role","status");
  const undo = n("button","","撤销");
  const dismiss = n("button","","关闭提示");
@@ -55,7 +55,7 @@ function showCompletionNotice(root, activity) {
 function smartRender(){
  const root=document.getElementById("smart-panel");if(!root||!S.feed)return;const previousTop=root.querySelector(".smart-pages")?.scrollTop||0;
  root.replaceChildren();
- const title=n("h2","","今天先做什么"),hint=n("p","smart-hint","优先展示一周内结束的活动，越临近结束越靠前；其余按游戏排序。" );root.append(title);
+ const title=n("h2","","今天先做什么"),hint=n("p","smart-hint","先看一周内结束的活动，再看已关注和重点活动；其他活动按游戏排序。完成项会自动移出待办。" );root.append(title);
  const games=Object.fromEntries(S.feed.games.map(g=>[g.id,g.name]));
  const events=S.feed.events.filter(e=>S.selected.has(e.gameId)&&Date.parse(e.endAt)>Date.now()&&Date.parse(e.startAt)<=Date.now());
  const urgent=events.filter(e=>Date.parse(e.endAt)-Date.now()<=DAY);
@@ -85,7 +85,7 @@ function smartRender(){
  root.append(sortingHelp);
  if (!overview) root.insertBefore(summary,sortingHelp);
  const list=n("div","smart-list");
- const pending=unfinished.sort((a,b)=>{const rank=e=>e.featured?0:progress[e.id]?.star?1:Date.parse(e.endAt)-Date.now()<=DAY?2:3;return rank(a)-rank(b)||Date.parse(a.endAt)-Date.parse(b.endAt)||gameOrderRank(a.gameId)-gameOrderRank(b.gameId)||a.gameId.localeCompare(b.gameId)});
+ const pending=unfinished.sort((a,b)=>{const now=Date.now(),week=7*DAY;const rank=e=>Date.parse(e.endAt)-now<=week?0:progress[e.id]?.star?1:e.featured?2:3;const byPriority=rank(a)-rank(b);if(byPriority)return byPriority;if(rank(a)<=1)return Date.parse(a.endAt)-Date.parse(b.endAt);return gameOrderRank(a.gameId)-gameOrderRank(b.gameId)||a.gameId.localeCompare(b.gameId)||Date.parse(a.endAt)-Date.parse(b.endAt)});
  const pageSize=3,pageCount=Math.max(1,Math.ceil(pending.length/pageSize)),page=Math.max(0,Math.min(pageCount-1,Number(root.dataset.page||0)));root.dataset.page=page;
  list.classList.add("smart-pages");list.tabIndex=0;list.setAttribute("aria-label","今日活动，滚轮或上下滑动翻页");
  const indicator=n("p","smart-page-indicator",`共 ${pending.length} 项 · 上下滚动查看`);
@@ -95,10 +95,11 @@ function smartRender(){
   row.dataset.activityId = e.id;
   row.classList.toggle("ending-soon", Date.parse(e.endAt)-Date.now() <= DAY);
   const copy = n("div","smart-card-copy");
+  const priorityLabel=Date.parse(e.endAt)-Date.now()<=7*DAY?"一周内结束":progress[e.id]?.star?"已关注":e.featured?"重点活动":"进行中";
   const countdown = n("p","smart-countdown","剩余 " + remain(e.endAt));
   countdown.dataset.countdownEnd = e.endAt;
   countdown.dataset.countdownPrefix = "剩余 ";
-  copy.append(n("strong","",e.title),n("p","smart-game-name",games[e.gameId]||e.gameId),countdown);
+  copy.append(n("strong","",e.title),n("span","smart-priority",priorityLabel),n("p","smart-game-name",games[e.gameId]||e.gameId),countdown);
 
   const actions = n("div","smart-card-actions");
   const detail = n("button","smart-detail","查看详情");
