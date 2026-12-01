@@ -94,19 +94,6 @@
       "imageUrl": "/assets/character-calls/aru.webp"
     },
     {
-      "id": "eimi",
-      "name": "艾米",
-      "gameId": "ba-cn",
-      "quote": "有没有更高效的战斗方法呢……？",
-      "quoteType": "招募",
-      "sourceName": "SchaleDB · 中文角色资料",
-      "sourceUrl": "https://schaledb.com/student/eimi",
-      "verifiedAt": "2026-12-01",
-      "rank": "C",
-      "artSource": "https://schaledb.com/images/student/portrait/10001.webp",
-      "imageUrl": "/assets/character-calls/eimi.webp"
-    },
-    {
       "id": "haruna",
       "name": "晴奈",
       "gameId": "ba-cn",
