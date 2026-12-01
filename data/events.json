@@ -137,7 +137,7 @@
     }
   ],
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T04:40:09+00:00",
+  "generatedAt": "2026-12-01T04:41:18+00:00",
   "games": [
     {
       "id": "ys",
@@ -5912,18 +5912,6 @@
       "imageUrl": "https://sdk.hoyoverse.com/upload/ann/2024/08/15/2c3f0ca243a83f671d8d2b108975ebae_7938319715510221941.jpg"
     },
     {
-      "id": "2c21f542a7c47b23b82e",
-      "gameId": "zzz",
-      "title": "养成指南上新丨挽昼&知更鸟养成材料预告",
-      "startAt": "2026-11-21T13:00:00+08:00",
-      "endAt": "2026-12-01T23:59:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/zzz",
-      "imageUrl": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/11/20/2acfe5862fb401410c1f567b2282ae3e_4436943761745102270_transformed.jpg"
-    },
-    {
       "id": "0099c1e16e20b4be003e",
       "gameId": "ak",
       "title": "SideStory「雪山降临1101」限时复刻",
@@ -6671,18 +6659,6 @@
       "imageUrl": ""
     },
     {
-      "id": "4e06af01de61379efba9",
-      "gameId": "zzz",
-      "title": "新品情报丨《绝区零》2026 FES周边线上开售",
-      "startAt": "2026-11-27T12:30:00+08:00",
-      "endAt": "2026-12-24T23:59:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/zzz",
-      "imageUrl": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/11/27/06c4f3408e3fbd8d1548b355cddaa57f_7395173168609404804_transformed.jpg"
-    },
-    {
       "id": "9a4121c1f7c4fd05dd58",
       "gameId": "ba-cn",
       "title": "【预告】无限制决战：赛特之怒•特殊装甲",
@@ -6707,18 +6683,6 @@
       "imageUrl": "https://i0.hdslb.com/bfs/new_dyn/13e21e998566cef8e41f4ae287c17fc11340190821.jpg"
     },
     {
-      "id": "603096942b998c6781a4",
-      "gameId": "zzz",
-      "title": "3.4版本「长日终尽」预下载开启&更新通知",
-      "startAt": "2026-11-30T12:00:00+08:00",
-      "endAt": "2026-12-02T05:50:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/zzz",
-      "imageUrl": "https://sdk-webstatic.mihoyo.com/upload/ann/2025/06/24/19801cb9a85a8478b69fcfd097561b78_4252419515632946645.gif"
-    },
-    {
       "id": "cf935fea357204952e9b",
       "gameId": "zzz",
       "title": "3.4版本限时频段",
@@ -6741,18 +6705,6 @@
       "sourceName": "game-schedule",
       "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/zzz",
       "imageUrl": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/11/30/39d650d57005f446904098e4efc63443_8562958246357934451_transformed.png"
-    },
-    {
-      "id": "afa4dfddc9fe8db1af3e",
-      "gameId": "zzz",
-      "title": "3.4版本「商城」上新说明",
-      "startAt": "2026-11-30T19:00:00+08:00",
-      "endAt": "2027-01-13T05:59:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/zzz",
-      "imageUrl": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/11/30/44ade3de301740e2cef4cb8c0713a403_1877925989771955191_transformed.jpg"
     },
     {
       "id": "113a3a08e273c15e9ee6",
