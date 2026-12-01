@@ -46,10 +46,20 @@ test('unfinished list contains only followed, incomplete, not ended activities',
   assert.deepEqual(Array.from(result.unfinished, event => event.id), ['end']);
 });
 
+test('today tracks pre-downloads and archives events at their end instant', () => {
+  const input = structuredClone(feed);
+  input.games[0].preDownloadAt = '2026-11-30T09:00:00Z';
+  input.games[1].preDownloadAt = '2026-11-30T16:00:00Z';
+  const result = today.collect(input, ['a', 'b'], { now: '2026-11-30T15:00:00Z', timeZone: 'Asia/Shanghai' });
+  assert.deepEqual(Array.from(result.preDownloads, game => game.id), ['a']);
+  assert.deepEqual(Array.from(result.ended, event => event.id), ['unselected', 'end']);
+  assert.deepEqual(Array.from(result.updates, game => game.id), ['a']);
+});
+
 test('invalid or missing dates and empty feeds yield empty categories without fabricated items', () => {
   const result = today.collect({ games: [{ id: 'x', previewCodes: ['X'], codesExpireAt: 'invalid', previewAt: null, versionNoticeAt: undefined }], events: [{ id: 'x', gameId: 'x', startAt: 'bad', endAt: null }] }, ['x'], { now: '2026-11-30T12:00:00Z', timeZone: 'Asia/Shanghai' });
   for (const key of ['starts', 'ends', 'versions', 'updates', 'codes', 'previews', 'unfinished']) assert.equal(result[key].length, 0, key);
-  assert.equal(JSON.stringify(today.collect(null, [], { now: '2026-11-30T12:00:00Z', timeZone: 'UTC' })), JSON.stringify({ today: '2026-11-30', timeZone: 'UTC', starts: [], ends: [], versions: [], updates: [], codes: [], previews: [], unfinished: [] }));
+  assert.equal(JSON.stringify(today.collect(null, [], { now: '2026-11-30T12:00:00Z', timeZone: 'UTC' })), JSON.stringify({ today: '2026-11-30', timeZone: 'UTC', starts: [], ends: [], ended: [], versions: [], updates: [], preDownloads: [], codes: [], previews: [], unfinished: [] }));
 });
 
 test('homepage loads the today panel and renderer exposes category filtering and timestamps', async () => {

@@ -102,3 +102,5 @@
 .public-ui .today-dynamics { background: linear-gradient(135deg, rgb(33 29 52 / 75%), rgb(23 27 43 / 75%)); }
 .public-ui .today-group { background-color: rgb(16 21 34 / 50%); }
 .public-ui .today-item { background-color: rgb(37 40 58 / 50%); }
+.public-ui .today-ended { margin-top: .55rem; color: var(--ui-muted, #bdb3d2); }
+.public-ui .today-ended > summary { min-height: 44px; padding: .65rem .25rem; cursor: pointer; }
