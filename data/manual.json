@@ -80,7 +80,7 @@
       "versionNoticeAt": "2026-10-21T11:00:00+08:00",
       "nextVersionAt": "2026-12-02T11:00:00+08:00",
       "nextVersionEstimated": false,
-      "syncWithSra": true,
+      "syncWithSra": false,
       "previousVersionAt": null,
       "updateReferenceAt": null,
       "preDownloadAt": "2026-12-01T09:00:00+08:00",
