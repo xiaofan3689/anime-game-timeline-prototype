@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>角色来电管理 · 次元时刻</title><link rel="stylesheet" href="/admin/style.css"><link rel="stylesheet" href="/edition.css"></head>
+<body class="ops-ui"><main><header><a href="/admin/">返回管理员首页</a><h1>角色来电管理</h1></header>
+<p id="status" role="status">正在加载台词库…</p><section class="editor"><fieldset id="controls" disabled>
+<legend>角色台词</legend><label>选择条目<select id="entry"></select></label>
+<form id="quote-form">
+<label>所属游戏<select name="gameId" required></select></label>
+<label>角色 ID<input name="id" required maxlength="80" pattern="[a-zA-Z0-9_\-]+" placeholder="例如 klee"></label>
+<label>角色名<input name="name" required maxlength="80"></label>
+<label>收藏等级<select name="rank"><option>C</option><option>B</option><option>A</option><option>S</option></select></label>
+<label>立绘地址<input name="imageUrl" placeholder="/assets/character-calls/… 或 HTTPS"></label>
+<label>立绘出处<input name="artSource" type="url"></label>
+<label>台词场景<input name="quoteType" required maxlength="80" placeholder="例如 元素战技·其一"></label>
+<label>台词原文<textarea name="quote" required maxlength="280" rows="3"></textarea></label>
+<label>来源名称<input name="sourceName" required maxlength="200"></label>
+<label>核对链接<input name="sourceUrl" type="url" required pattern="https://.+" maxlength="1500"></label>
+<div class="actions"><button type="submit">核对并发布</button><button type="button" id="remove">删除条目</button></div>
+</form></fieldset><button type="button" id="reload">重新加载</button></section></main>
+<script type="module" src="/admin/character-quotes.js"></script></body></html>

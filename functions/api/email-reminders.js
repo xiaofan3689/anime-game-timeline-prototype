@@ -17,6 +17,7 @@ export async function onRequest({request,env}){
  if(row && (row.email || b.action==='confirm') && !Object.hasOwn(row,'checkins')){
   return json({error:'当前邮件数据库缺少签到字段，请在 Pages 绑定的 D1 上执行 email-checkins-v120.sql'},503);
  }
+ if(row && (row.email || b.action==='confirm') && !Object.hasOwn(row,'followed'))return json({error:'个人中心数据表尚未升级，请执行 scripts/personal-center-v144.sql'},503);
  if(b.action==='get')return json({email:row?.email||'',pendingEmail:row?.pending_email||'',active:!!row?.active,...(row?.email?stateOf(row):{})});
  if(b.action==='request-code'){
   try{requireMailConfig(env)}catch{return json({error:'提醒邮件服务尚未配置'},503);}
@@ -36,7 +37,10 @@ export async function onRequest({request,env}){
  if(b.action==='stop'){await db.prepare('UPDATE email_subscriptions SET active=0,revision=revision+1,updated_at=? WHERE token_hash=?').bind(now,key).run();return json({ok:true})}
  if(!['confirm','sync'].includes(b.action))return json({error:'操作无效'},400);
  if(b.action==='sync'&&(!b.checkins||typeof b.checkins!=='object'||Array.isArray(b.checkins)||Object.keys(b.checkins).length>2000||Object.entries(b.checkins).some(([id,days])=>id.length>200||!Array.isArray(days)||days.length>366||days.some(d=>typeof d!=='string'||!/^\d{4}-\d{2}-\d{2}$/.test(d)))))return json({error:'签到数据无效，请更新页面'},400);
- if(!list(b.games,100)||!list(b.completed,2000))return json({error:'游戏或完成状态无效'},400);
+ if(!list(b.games,100)||!list(b.completed,2000)||!list(b.followed||[],2000))return json({error:'游戏、关注或完成状态无效'},400);
+ const validPrefs=x=>x&&typeof x==='object'&&!Array.isArray(x)&&JSON.stringify(x).length<=20000;
+ if(['sync','confirm'].includes(b.action)&&(!validPrefs(b.timelinePreferences||{})||!validPrefs(b.reminderPreferences||{})))return json({error:'个人中心偏好设置无效'},400);
+ if(['sync','confirm'].includes(b.action))for(const [gameId,pref] of Object.entries(b.reminderPreferences||{}))if(gameId.length>100||!pref||typeof pref!=='object'||typeof pref.enabled!=='boolean'||![6,12,24,48,72,168].includes(Number(pref.hours))||pref.channels&&(!['email','browser'].every(k=>pref.channels[k]===undefined||typeof pref.channels[k]==='boolean'))||pref.types&&(!['start','end','codes','stream','update'].every(k=>pref.types[k]===undefined||typeof pref.types[k]==='boolean')))return json({error:'游戏提醒规则无效，请更新页面'},400);
  if(b.action==='confirm'){
   if(!row.pending_email||row.code_expires<now||row.attempts>=5)return json({error:'验证码过期或次数已用完，请重新获取'},400);
   const attempt=await db.prepare('UPDATE email_subscriptions SET attempts=attempts+1 WHERE token_hash=? AND attempts<5 AND code_expires>=? RETURNING attempts').bind(verifyKey,now).first();
@@ -53,8 +57,9 @@ export async function onRequest({request,env}){
   }
   // A new email is a new account. Never mutate the previously signed-in account.
   const account=crypto.randomUUID();
-  await db.batch([db.prepare('INSERT INTO email_subscriptions(token_hash,email,games,completed,active,updated_at) VALUES (?,?,?, ?,1,?)').bind(account,row.pending_email,'[]','[]',now),db.prepare('INSERT INTO email_sessions(token_hash,account_hash) VALUES (?,?) ON CONFLICT(token_hash) DO UPDATE SET account_hash=excluded.account_hash').bind(rawKey,account)]);
-  return json({ok:true,newAccount:true,restored:false,games:[],completed:[],active:true,revision:0});
+  const games=[...new Set(b.games)],completed=[...new Set(b.completed)],followed=[...new Set(b.followed||[])],checkins=b.checkins||{},timelinePreferences=b.timelinePreferences||{},reminderPreferences=b.reminderPreferences||{};
+  await db.batch([db.prepare('INSERT INTO email_subscriptions(token_hash,email,games,completed,followed,checkins,timeline_preferences,reminder_preferences,active,updated_at) VALUES (?,?,?,?,?,?,?,?,1,?)').bind(account,row.pending_email,JSON.stringify(games),JSON.stringify(completed),JSON.stringify(followed),JSON.stringify(checkins),JSON.stringify(timelinePreferences),JSON.stringify(reminderPreferences),now),db.prepare('INSERT INTO email_sessions(token_hash,account_hash) VALUES (?,?) ON CONFLICT(token_hash) DO UPDATE SET account_hash=excluded.account_hash').bind(rawKey,account)]);
+  return json({ok:true,newAccount:true,restored:false,games,completed,followed,checkins,timelinePreferences,reminderPreferences,active:true,revision:0});
  }else{
   if(!row.active)return json({error:'提醒已停止，请验证邮箱重新启用'},409);
   if(!Number.isInteger(b.revision))return json({error:'请刷新页面加载最新同步版本'},409);
@@ -62,7 +67,7 @@ export async function onRequest({request,env}){
   for(const [id,days] of Object.entries(b.checkins)){
    dates.set(id,[...new Set([...(dates.get(id)||[]),...days])].sort().slice(-366));
   }
-  const result=await db.prepare('UPDATE email_subscriptions SET games=?,completed=?,checkins=?,revision=revision+1,updated_at=? WHERE token_hash=? AND active=1 AND revision=?').bind(JSON.stringify([...new Set(b.games)]),JSON.stringify([...new Set(b.completed)]),JSON.stringify(Object.fromEntries(dates)),now,key,b.revision).run();
+  const result=await db.prepare('UPDATE email_subscriptions SET games=?,completed=?,followed=?,checkins=?,timeline_preferences=?,reminder_preferences=?,revision=revision+1,updated_at=? WHERE token_hash=? AND active=1 AND revision=?').bind(JSON.stringify([...new Set(b.games)]),JSON.stringify([...new Set(b.completed)]),JSON.stringify([...new Set(b.followed||[])]),JSON.stringify(Object.fromEntries(dates)),JSON.stringify(b.timelinePreferences||{}),JSON.stringify(b.reminderPreferences||{}),now,key,b.revision).run();
   if(!result.meta.changes){const latest=await db.prepare('SELECT * FROM email_subscriptions WHERE token_hash=?').bind(key).first();return json({error:'其他浏览器已更新，已恢复最新状态，请刷新页面',conflict:true,...stateOf(latest)},409)}
   return json({ok:true,revision:b.revision+1});
  }

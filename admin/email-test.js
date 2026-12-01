@@ -13,7 +13,8 @@
     if(!key.startsWith(prefix))continue;
     try{const days=JSON.parse(localStorage.getItem(key));if(Array.isArray(days))checkins[key.slice(prefix.length)]=days}catch{}
    }
-   const response=await fetch('/api/admin/email-test',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({token,games,completed,checkins})});
+   let reminderPreferences={};try{reminderPreferences=JSON.parse(localStorage.getItem('timeline-reminder-preferences-v1')||'{}')}catch{}
+   const response=await fetch('/api/admin/email-test',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({token,games,completed,checkins,reminderPreferences})});
    const body=await response.json();if(!response.ok)throw Error(body.error||`HTTP ${response.status}`);
    status.textContent=body.message;
   }catch(e){status.textContent=e.message}finally{button.disabled=false}

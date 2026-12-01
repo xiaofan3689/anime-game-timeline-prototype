@@ -1,0 +1,37 @@
+.public-ui #smart-panel .smart-section-title{display:flex;flex-wrap:wrap;align-items:baseline;gap:.55rem;margin:1rem 0 .5rem;font-size:1rem;color:var(--ui-text,#f4efff)}
+.public-ui #smart-panel .smart-section-note{font-size:.75rem;font-weight:400;color:var(--ui-muted,#bdb3d2)}
+.public-ui #smart-panel .smart-urgent-list{display:grid;gap:.45rem}
+.public-ui #smart-panel .smart-urgent-item{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:.75rem;padding:.7rem .8rem;border:1px solid #bca7e333;border-radius:10px;background:var(--ui-raised,#20243b)}
+.public-ui #smart-panel .smart-urgent-item .smart-card-copy{min-width:0;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.25rem .75rem;align-items:baseline}
+.public-ui #smart-panel .smart-urgent-item strong{overflow-wrap:anywhere}
+.public-ui #smart-panel .smart-urgent-item .smart-game-name{grid-column:1;font-size:.8rem;color:var(--ui-muted,#bdb3d2)}
+.public-ui #smart-panel .smart-urgent-item .smart-countdown{grid-column:2;grid-row:1/3;white-space:nowrap;color:var(--ui-accent,#d4b9ff)}
+.public-ui #smart-panel .smart-checkin-summary{margin-top:.85rem;padding:.75rem .9rem;border:1px solid #bca7e333;border-radius:10px;background:var(--ui-raised,#20243b)}
+.public-ui #smart-panel .smart-checkin-summary .smart-section-title{margin:0 0 .25rem}
+.public-ui #smart-panel .smart-checkin-summary p,.public-ui #smart-panel .smart-empty{margin:.2rem 0;color:var(--ui-muted,#bdb3d2);font-size:.85rem;line-height:1.5}
+.public-ui #smart-panel :is(.smart-row,.smart-urgent-item,button):focus-visible{outline:3px solid #d4b9ff;outline-offset:2px}
+@media(max-width:600px){.public-ui #smart-panel .smart-urgent-item{padding:.6rem;gap:.35rem}.public-ui #smart-panel .smart-urgent-item .smart-card-copy{grid-template-columns:minmax(0,1fr)}.public-ui #smart-panel .smart-urgent-item .smart-countdown{grid-column:1;grid-row:auto}.public-ui #smart-panel .smart-urgent-item button{min-height:44px}.public-ui #smart-panel .smart-section-title{font-size:.95rem}}
+.public-ui .event-dashboard #smart-panel > .smart-list.smart-pages {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) !important;
+  grid-template-rows: none !important;
+  grid-auto-rows: max-content !important;
+  align-content: start !important;
+  height: var(--smart-list-height, 330px) !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  padding-block: 0 !important;
+  scroll-snap-type: none !important;
+  overflow-y: auto;
+  overscroll-behavior-y: contain;
+}
+.public-ui .event-dashboard #smart-panel > .smart-list.smart-pages > .smart-row {
+  min-height: min-content !important;
+}
+.public-ui #smart-panel .smart-sorting-help { margin-bottom: .65rem; }
+.public-ui #smart-panel .smart-sorting-help summary { cursor: pointer; }
+@media (min-width: 1024px) {
+  .public-ui .event-dashboard > #smart-panel > .smart-list.smart-pages {
+    flex: 1 0 var(--smart-list-height, 330px);
+  }
+}

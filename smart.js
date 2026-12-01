@@ -1,5 +1,5 @@
 
-function checkinButton(e){const dates=readCheckinDates(e.id),today=new Date(Date.now()+8*3600000).toISOString().slice(0,10),target=Number(e.checkinTarget)||1,b=n('button','','标记签到 '+dates.length+'/'+target);b.disabled=dates.includes(today)||Date.now()<Date.parse(e.startAt)||Date.now()>=Date.parse(e.endAt);b.onclick=()=>{const next=[...new Set([...dates,today])];try{localStorage.setItem('daily-checkin:'+e.id,JSON.stringify(next))}catch{alert('签到保存失败');return}window.dispatchEvent(new Event('timeline-preferences-changed'));if(next.length>=target)smartUpdate(e.id,'done',true,'checkin');else{smartRender();milestoneRender();window.updateActivityDialog?.()}};return b}
+function checkinButton(e){const dates=readCheckinDates(e.id),today=DailyAssistant.localDateKey(new Date()),target=Number(e.checkinTarget)||1,b=n('button','smart-checkin-button','标记签到 '+dates.length+'/'+target);b.disabled=dates.includes(today)||Date.now()<Date.parse(e.startAt)||Date.now()>=Date.parse(e.endAt);b.onclick=()=>{const next=[...new Set([...dates,today])];try{localStorage.setItem('daily-checkin:'+e.id,JSON.stringify(next))}catch{alert('签到保存失败');return}window.dispatchEvent(new Event('timeline-preferences-changed'));if(next.length>=target)smartUpdate(e.id,'done',true,'checkin');else{smartRender();milestoneRender();window.updateActivityDialog?.()}};return b}
 function activityHome(e){const href=url(e.activityUrl);if(!href)return null;const a=n('a','official-game-link','前往活动主页');a.href=href;a.target='_blank';a.rel='noopener noreferrer';return a}
 /* Local activity assistant: no account or external AI service required. */
 const SMART_KEY="timeline-progress-v1";
@@ -16,11 +16,11 @@ function hasRequiredCheckins(event) {
 }
 window.activityDone=(id,event=S.feed?.events.find(item=>item.id===id))=>
  !!progress[id]?.done && (!event?.recurring || hasRequiredCheckins(event));
+window.activityFollowed=id=>!!progress[id]?.star;
 const completionNotice = n("div", "completion-notice");
 completionNotice.hidden = true;
 document.body.append(completionNotice);
 let completedAction = null;
-let sortingHelpOpen = false;
 
 function showCompletionNotice(root, activity) {
  const announcement = n("span","completion-title","已完成：" + activity.title);
@@ -51,47 +51,50 @@ function showCompletionNotice(root, activity) {
  root.hidden = false;
  return undo;
 }
+let sortingHelpOpen = false;
+let smartListObserver;
 function smartRender(){
  const root=document.getElementById("smart-panel");if(!root||!S.feed)return;const previousTop=root.querySelector(".smart-pages")?.scrollTop||0;
  root.replaceChildren();
- const title=n("h2","","今天先做什么"),hint=n("p","smart-hint","优先展示一周内结束的活动，越临近结束越靠前；其余按游戏排序。" );root.append(title);
- const games=Object.fromEntries(S.feed.games.map(g=>[g.id,g.name]));
- const events=S.feed.events.filter(e=>S.selected.has(e.gameId)&&Date.parse(e.endAt)>Date.now()&&Date.parse(e.startAt)<=Date.now());
- const urgent=events.filter(e=>Date.parse(e.endAt)-Date.now()<=DAY);
+ const title=n("h2","","今天先做什么");root.append(title);
+ const now=Date.now(),games=Object.fromEntries(S.feed.games.map(g=>[g.id,g.name]));
+ const events=DailyAssistant.activeEvents(S.feed.events,S.selected,now);
+ const pending=DailyAssistant.prioritizeEvents(events.filter(e=>!window.activityDone(e.id,e)),gameOrderRank,now);
+ const urgent=pending.filter(e=>Date.parse(e.endAt)-now<=DAY);
+ const followed=pending.filter(e=>window.activityFollowed(e.id));
  const summary = n("dl","smart-summary");
- for (const [label, count, className] of [
-  ["24 小时内结束", urgent.length, "summary-urgent"],
-  ["进行中", events.length, ""],
-  ["已标记完成", events.filter(e=>window.activityDone(e.id,e)).length, ""]
+ for (const [label, count, unit, className] of [
+  ["未完成", pending.length, "项", ""],
+  ["24 小时内结束", urgent.length, "项", "summary-urgent"],
+  ["已关注", followed.length, "项", ""]
  ]) {
   const item = n("div",className);
   const value = n("dd");
-  value.append(n("span","summary-value",String(count)),n("span","summary-unit","项"));
+  value.append(n("span","summary-value",String(count)),n("span","summary-unit",unit));
   item.append(n("dt","",label),value);
   summary.append(item);
  }
- const sortingHelp = n("details","smart-sorting-help");
- sortingHelp.open = sortingHelpOpen;
- sortingHelp.append(n("summary","","排序说明"),hint);
- sortingHelp.addEventListener("toggle",()=>{ sortingHelpOpen = sortingHelp.open; });
+ const sortingHelp=n("details","smart-sorting-help");
+ sortingHelp.open=sortingHelpOpen;
+ sortingHelp.append(n("summary","","排序说明"),n("p","smart-hint","显示所选游戏中正在进行的未完成活动。优先显示 24 小时内结束的活动，其余按你的游戏排序排列。"));
+ sortingHelp.ontoggle=()=>{sortingHelpOpen=sortingHelp.open};
  const overview = document.getElementById("activity-overview");
  if (overview) {
   const heading = n("h2","overview-title","我的活动");
   const scope = n("p","overview-scope","已选 " + S.selected.size + " 款游戏");
   overview.replaceChildren(heading,scope,summary);
  }
+ if (!overview) root.append(summary);
  root.append(sortingHelp);
- if (!overview) root.insertBefore(summary,sortingHelp);
  const list=n("div","smart-list");
- const pending=events.filter(e=>!window.activityDone(e.id,e)&&!e.featured).sort((a,b)=>{const now=Date.now(),week=7*DAY,nearA=Date.parse(a.endAt)-now<=week,nearB=Date.parse(b.endAt)-now<=week;return Number(nearB)-Number(nearA)||(nearA&&nearB?Date.parse(a.endAt)-Date.parse(b.endAt):0)||Number(Date.parse(b.endAt)-Date.now()<=7*DAY)-Number(Date.parse(a.endAt)-Date.now()<=7*DAY)||((Date.parse(a.endAt)-Date.now()<=7*DAY&&Date.parse(b.endAt)-Date.now()<=7*DAY)?Date.parse(a.endAt)-Date.parse(b.endAt):0)||gameOrderRank(a.gameId)-gameOrderRank(b.gameId)||a.gameId.localeCompare(b.gameId)||Number(!!progress[b.id]?.star)-Number(!!progress[a.id]?.star)||Date.parse(a.endAt)-Date.parse(b.endAt)});
- const pageSize=3,pageCount=Math.max(1,Math.ceil(pending.length/pageSize)),page=Math.max(0,Math.min(pageCount-1,Number(root.dataset.page||0)));root.dataset.page=page;
- list.classList.add("smart-pages");list.tabIndex=0;list.setAttribute("aria-label","今日活动，滚轮或上下滑动翻页");
- const indicator=n("p","smart-page-indicator",`共 ${pending.length} 项 · 上下滚动查看`);
- for(const [index,e] of pending.entries()){
+ list.classList.add("smart-pages");list.tabIndex=0;list.setAttribute("aria-label","进行中的未完成活动，可上下滚动");
+ const indicator=n("p","smart-page-indicator",`共 ${pending.length} 项`);
+ for(const e of pending){
 
   const row = n("article","smart-row");
   row.dataset.activityId = e.id;
-  row.classList.toggle("ending-soon", Date.parse(e.endAt)-Date.now() <= DAY);
+  const isDone=window.activityDone(e.id,e);
+  row.classList.toggle("ending-soon", Date.parse(e.endAt)-now <= DAY);
   const copy = n("div","smart-card-copy");
   const countdown = n("p","smart-countdown","剩余 " + remain(e.endAt));
   countdown.dataset.countdownEnd = e.endAt;
@@ -101,7 +104,7 @@ function smartRender(){
   const actions = n("div","smart-card-actions");
   const detail = n("button","smart-detail","查看详情");
   const follow = n("button","smart-follow",progress[e.id]?.star?"已关注":"关注");
-  const done = n("button",e.dailyCheckin?"smart-daily-done":"","标记完成");
+  const done = n("button",`smart-task-done${e.dailyCheckin?" smart-daily-done":""}`,isDone?"撤销完成":"标记完成");
   detail.type = follow.type = done.type = "button";
   follow.setAttribute("aria-pressed",String(!!progress[e.id]?.star));
   detail.onclick = () => window.openActivity?.(e);
@@ -110,28 +113,42 @@ function smartRender(){
    [...root.querySelectorAll(".smart-row")].find(card=>card.dataset.activityId===e.id)
     ?.querySelector(".smart-follow")?.focus({preventScroll:true});
   };
-  done.onclick = () => smartUpdate(e.id,"done",true);
-  actions.append(detail, follow);
-  if (!e.recurring) actions.append(done);
+  done.setAttribute("aria-pressed",String(isDone));
+  done.onclick = () => smartUpdate(e.id,"done",!window.activityDone(e.id,e));
+  actions.append(detail);
+  if(!e.dailyCheckin||isDone)actions.append(done);
+  actions.append(follow);
   if (e.dailyCheckin) actions.append(checkinButton(e));
   row.append(copy,actions);
   list.append(row);
  }
- if(!pending.length)list.append(n("p","",events.some(e=>!window.activityDone(e.id,e)&&e.featured)?"未完成的进行中活动可在版本大事件查看。":events.length?"当前进行中的活动均已标记完成。":"所选游戏暂无进行中的活动。"));
+ if(!pending.length)list.append(n("p","",events.length?"当前进行中的活动均已标记完成。":"所选游戏暂无进行中的活动。"));
  root.append(list,indicator);
- requestAnimationFrame(()=>{list.scrollTop=previousTop});
- const updatePage=()=>{const value=Math.max(0,Math.min(pageCount-1,Math.round(list.scrollTop/list.clientHeight)));root.dataset.page=value;indicator.textContent=`共 ${pending.length} 项 · 上下滚动查看`};
- list.addEventListener("scroll",updatePage,{passive:true});
- list.addEventListener("keydown",event=>{if(event.target!==list)return;const direction={ArrowDown:1,PageDown:1,ArrowUp:-1,PageUp:-1}[event.key];if(!direction)return;event.preventDefault();list.scrollTop=Math.max(0,Math.min(pageCount-1,Number(root.dataset.page)+direction))*list.clientHeight});
+ const firstRows=[...list.children].slice(0,3);
+ const updateViewport=()=>{
+  if(!list.isConnected)return;
+  const first=firstRows[0],last=firstRows.at(-1);
+  if(first&&last){
+   const height=Math.ceil(last.getBoundingClientRect().bottom-first.getBoundingClientRect().top);
+   list.style.setProperty("--smart-list-height",`${height}px`);
+  }
+  indicator.textContent=`共 ${pending.length} 项${list.scrollHeight>list.clientHeight+1?" · 上下滚动查看":""}`;
+ };
+ smartListObserver?.disconnect();
+ smartListObserver=new ResizeObserver(updateViewport);
+ for(const row of firstRows)smartListObserver.observe(row);
+ smartListObserver.observe(list);
+ requestAnimationFrame(()=>{updateViewport();list.scrollTop=previousTop});
 
  const reset=n("button","smart-reset","恢复已完成活动");reset.onclick=openCompletedActivities;root.append(reset);
- const generated=Date.parse(S.feed.generatedAt);
-if (!Number.isFinite(generated) ||Date.now() - generated > 12 * 3600000) root.append(n("p","smart-warning","活动数据超过 12 小时未更新或更新时间无效，请核对官方公告后安排活动。"));
+ const generated=Date.parse(S.feed.generatedAt),staleSources=S.feed.sources.filter(source=>source.status!=='ok'||!Number.isFinite(Date.parse(source.fetchedAt))||Date.now()-Date.parse(source.fetchedAt)>12*3600000);
+ if (!Number.isFinite(generated)||Date.now()-generated>12*3600000) root.append(n("p","smart-warning","网站数据快照超过 12 小时未重新生成，请刷新后核对官方公告。"));
+ if (staleSources.length) root.append(n("p","smart-warning",`${staleSources.length} 个活动来源超过 12 小时未成功抓取或没有成功记录；网站重新生成数据不代表这些来源已更新。`));
 }
 function smartPersist(){try{localStorage.setItem(SMART_KEY,JSON.stringify(progress))}catch{document.getElementById("smart-panel").append(n("p","smart-warning","浏览器禁止保存，当前标记将在刷新后丢失。"))}window.dispatchEvent(new Event("timeline-preferences-changed"));}
 function smartUpdate(id,key,value,source){
  const event=S.feed?.events.find(item=>item.id===id);
- if(key==="done"&&value&&event?.recurring&&(source!=="checkin"||!hasRequiredCheckins(event)))return;
+ if(key==="done"&&value&&event?.recurring&&event.dailyCheckin&&(source!=="checkin"||!hasRequiredCheckins(event)))return;
  // Rebuilding cards removes the focused button. Restore document position after layout.
  const top=window.scrollY,left=window.scrollX;
  const wasDone = source==="checkin" && event?.recurring ? false : window.activityDone(id,event);
@@ -143,6 +160,7 @@ function smartUpdate(id,key,value,source){
  }
  const inDetails = activityDialog.open;
  progress[id]={...progress[id],[key]:value};render();smartPersist();window.updateActivityDialog?.();
+ if(key==="done"&&!value)document.querySelector(`.smart-row[data-activity-id="${CSS.escape(id)}"] .smart-task-done`)?.focus({preventScroll:true});
  if (newlyDone && completedAction) {
   if (inDetails) {
    completionNotice.hidden = true;
@@ -163,7 +181,7 @@ window.updateActivityDialog=()=>{
  if(!activeActivity)return;const e=activeActivity;activityDialog.replaceChildren();
  const close=n("button","activity-close","关闭"),title=n("h2","",e.title),game=S.feed?.games.find(g=>g.id===e.gameId),actions=n("div","activity-actions");close.type="button";close.onclick=()=>activityDialog.close();
  activityDialog.append(close,title,n("p","",game?.name||e.gameId),n("p","",`${fmt.format(new Date(e.startAt))} — ${fmt.format(new Date(e.endAt))}`));
- const banner=url(e.imageUrl||game?.bannerUrl);if(banner){const img=document.createElement("img");img.src=banner;img.alt=e.title;img.onerror=()=>img.remove();activityDialog.append(img)}
+ const banner=url(e.imageUrl||game?.bannerUrl);if(banner){const img=document.createElement("img");img.src=banner;img.alt=e.title;img.onerror=()=>{const fallback=n("div","image-fallback",`${e.title} · 图片暂不可用`);img.replaceWith(fallback)};activityDialog.append(img)}
  const star=n("button","",progress[e.id]?.star?"★ 取消关注":"☆ 关注"),done=n("button","",window.activityDone(e.id,e)?"恢复未完成":"标记完成");star.type=done.type="button";star.onclick=()=>smartUpdate(e.id,"star",!progress[e.id]?.star);done.onclick=()=>smartUpdate(e.id,"done",!window.activityDone(e.id,e));actions.append(star);if(!e.recurring||window.activityDone(e.id,e))actions.append(done);if(e.recurring)activityDialog.append(n("p","",e.dailyCheckin?"循环活动 · 签到达标后自动完成":"循环活动"));if(e.dailyCheckin)actions.append(checkinButton(e));const home=activityHome(e);if(home)actions.append(home);activityDialog.append(actions);
  if (completedAction?.id === e.id && progress[e.id]?.done) {
   const notice = n("div","completion-notice completion-notice-inline");
