@@ -34,10 +34,14 @@
 .reminder-center-footer button { width: 100%; }
 .reminder-center #reminder-center-status:empty { display: none; }
 
-.email-dialog.email-account-dialog { overflow: hidden; }
+.public-ui dialog.email-account-dialog {
+  --account-dialog-limit: min(86dvh, 52rem);
+  max-block-size: var(--account-dialog-limit);
+  overflow: hidden;
+}
 .email-account-dialog form {
   grid-template-rows: minmax(0, 1fr) auto;
-  max-height: calc(100dvh - 80px);
+  max-height: calc(var(--account-dialog-limit) - 46px);
   min-height: 0;
 }
 .email-account-content {
@@ -69,8 +73,11 @@
   accent-color: #bba1f2;
 }
 @media (max-width: 680px) {
+  .public-ui dialog.email-account-dialog {
+    --account-dialog-limit: calc(100dvh - env(safe-area-inset-top) - 8px);
+  }
   .email-account-dialog form {
-    max-height: calc(100dvh - env(safe-area-inset-top) - env(safe-area-inset-bottom) - 48px);
+    max-height: calc(var(--account-dialog-limit) - 38px - env(safe-area-inset-bottom));
   }
   .email-account-footer .email-actions button { min-width: 0; padding-inline: .35rem; }
 }

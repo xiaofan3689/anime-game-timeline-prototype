@@ -1,0 +1,86 @@
+import sys
+import json
+from copy import deepcopy
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+import unittest
+from tempfile import TemporaryDirectory
+from unittest.mock import patch
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
+from upstream_review import stage, advance
+import sync
+from sync import build_feed
+
+
+def feed(games, events=()):
+    return {"games": games, "events": list(events), "honkaiNews": [], "sources": []}
+
+
+BASE = {"id": "aa", "name": "甲", "version": "1", "bannerUrl": "https://example.com/old.jpg"}
+OLD = {"id": "old", "gameId": "aa", "title": "活动", "startAt": "2026-12-01T00:00:00Z",
+       "endAt": "2026-12-07T00:00:00Z", "sourceType": "community"}
+NEW = {**OLD, "id": "new", "startAt": "2026-12-02T00:00:00Z"}
+NOW = datetime(2026, 12, 1, tzinfo=timezone.utc)
+
+
+class ReviewTests(unittest.TestCase):
+    def test_workflow_stages_without_publishing_and_later_publishes_due_batch(self):
+        with TemporaryDirectory() as folder:
+            root = Path(folder)
+            public, review, manual = (root / name for name in ("events.json", "SRA.json", "manual.json"))
+            initial = build_feed(feed([BASE], [OLD]), {"games": [], "events": []}, NOW.isoformat())
+            original_text = json.dumps(initial)
+            public.write_text(original_text, encoding="utf-8")
+            review.write_text(json.dumps({"schemaVersion": 1, "approved": None, "pending": None, "rejected": {}}), encoding="utf-8")
+            manual.write_text('{"games":[],"events":[]}', encoding="utf-8")
+            candidate = feed([{**BASE, "version": "2"}], [NEW])
+            with patch.multiple(sync, OUT=public, REVIEW=review, MANUAL=manual), patch.object(sync, "fetch_candidate", return_value=candidate) as fetch:
+                with patch.object(sys, "argv", ["sync.py"]):
+                    sync.main()
+                self.assertEqual(public.read_text(encoding="utf-8"), original_text)
+                batch = json.loads(review.read_text(encoding="utf-8"))
+                self.assertEqual(len(batch["pending"]["changes"]), 2)
+                batch["pending"]["deadlineAt"] = "2000-01-01T00:00:00+00:00"
+                review.write_text(json.dumps(batch), encoding="utf-8")
+                with patch.object(sys, "argv", ["sync.py", "--publish-only"]):
+                    sync.main()
+                self.assertEqual(fetch.call_count, 1)
+            published = json.loads(public.read_text(encoding="utf-8"))
+            self.assertEqual(published["games"][0]["version"], "2")
+            self.assertEqual(published["events"][0]["startAt"], NEW["startAt"])
+            self.assertIsNone(json.loads(review.read_text(encoding="utf-8"))["pending"])
+
+    def test_partial_review_preserves_rejection_at_deadline(self):
+        approved = feed([BASE], [OLD])
+        state = {"approved": deepcopy(approved), "pending": None, "rejected": {}}
+        candidate = feed([{**BASE, "version": "2", "bannerUrl": "https://example.com/new.jpg"},
+                          {"id": "bb", "name": "乙"}], [NEW])
+        stage(state, candidate, {}, NOW)
+        self.assertEqual(state["approved"], approved)
+        items = state["pending"]["changes"]
+        self.assertEqual({item["id"] for item in items}, {"games:aa:version", "games:aa:bannerUrl", "games:bb", "events:old"})
+        state["pending"]["decisions"] = {"games:aa:bannerUrl": "skip", "events:old": "hide"}
+        self.assertFalse(advance(state, NOW + timedelta(hours=8, seconds=-1)))
+        self.assertTrue(advance(state, NOW + timedelta(hours=8)))
+        self.assertEqual(state["approved"]["games"], [{**BASE, "version": "2"}, {"id": "bb", "name": "乙"}])
+        self.assertEqual(state["approved"]["events"], [])
+        stage(state, candidate, {}, NOW + timedelta(hours=9))
+        self.assertIsNone(state["pending"])
+
+    def test_all_decisions_can_publish_early_with_manual_overrides(self):
+        state = {"approved": feed([BASE], [OLD]), "pending": None, "rejected": {}}
+        game = {**BASE, "name": "人工名称", "syncWithSra": True}
+        manual = {"games": [game], "events": [{**OLD, "hidden": True}]}
+        stage(state, feed([{**BASE, "version": "2", "name": "上游名称"}], [NEW]), manual, NOW)
+        self.assertEqual([item["id"] for item in state["pending"]["changes"]], ["games:aa:version"])
+        state["pending"]["decisions"] = {"games:aa:version": "sync"}
+        self.assertTrue(advance(state, NOW))
+        live = build_feed(state["approved"], manual, NOW.isoformat())
+        self.assertEqual(live["games"][0]["version"], "2")
+        self.assertEqual(live["games"][0]["name"], "人工名称")
+        self.assertEqual(live["events"], [])
+
+
+if __name__ == "__main__":
+    unittest.main()

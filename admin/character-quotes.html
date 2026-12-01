@@ -11,10 +11,16 @@
 <label>收藏等级<select name="rank"><option>C</option><option>B</option><option>A</option><option>S</option></select></label>
 <label>立绘地址<input name="imageUrl" placeholder="/assets/character-calls/… 或 HTTPS"></label>
 <label>立绘出处<input name="artSource" type="url"></label>
-<label>台词场景<input name="quoteType" required maxlength="80" placeholder="例如 元素战技·其一"></label>
-<label>台词原文<textarea name="quote" required maxlength="280" rows="3"></textarea></label>
-<label>来源名称<input name="sourceName" required maxlength="200"></label>
-<label>核对链接<input name="sourceUrl" type="url" required pattern="https://.+" maxlength="1500"></label>
+<div id="quotes"></div>
+<button type="button" id="add-quote">增加台词</button>
+<template id="quote-template"><fieldset class="editor">
+<legend>角色台词</legend>
+<label>台词场景<input data-field="quoteType" required maxlength="80" placeholder="例如 元素战技·其一"></label>
+<label>台词原文<textarea data-field="quote" required maxlength="280" rows="3"></textarea></label>
+<label>来源名称<input data-field="sourceName" required maxlength="200"></label>
+<label>核对链接<input data-field="sourceUrl" type="url" required pattern="https://.+" maxlength="1500"></label>
+<button type="button">移除此条台词</button>
+</fieldset></template>
 <div class="actions"><button type="submit">核对并发布</button><button type="button" id="remove">删除条目</button></div>
 </form></fieldset><button type="button" id="reload">重新加载</button></section></main>
-<script type="module" src="/admin/character-quotes.js"></script></body></html>
+<script type="module" src="/admin/character-quotes.js?v=2"></script></body></html>

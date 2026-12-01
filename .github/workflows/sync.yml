@@ -12,11 +12,12 @@ on:
     paths:
       - 'scripts/**'
       - 'data/manual.json'
+      - 'data/SRA.json'
       - '.github/workflows/sync.yml'
 
   schedule:
-    # 每天 UTC 04:30、12:30、20:30
-    - cron: '30 4,12,20 * * *'
+    # Refresh upstream every eight hours, and check deadline every fifteen minutes.
+    - cron: '0,15,30,45 * * * *'
 
 permissions:
   contents: write
@@ -58,12 +59,19 @@ jobs:
       - name: Build and validate feed
         timeout-minutes: 12
         shell: bash
+        env:
+          TRIGGER: ${{ github.event_name }}
         run: |
           set -euo pipefail
 
-          python -u scripts/sync.py
+          case "$TRIGGER" in
+            workflow_dispatch) python -u scripts/sync.py ;;
+            schedule) python -u scripts/sync.py --scheduled ;;
+            *) python -u scripts/sync.py --publish-only ;;
+          esac
 
           python -m json.tool data/events.json > /dev/null
+          python -m json.tool data/SRA.json > /dev/null
 
           echo "Game events generated and validated successfully."
 
@@ -77,13 +85,16 @@ jobs:
           token: ${{ github.token }}
           branch: automation/event-sync
           base: main
-          add-paths: data/events.json
+          add-paths: |
+            data/events.json
+            data/SRA.json
           commit-message: Update game events
           title: '自动同步：游戏活动数据'
           body: |
             自动生成的游戏活动数据同步 PR。
 
-            - 数据文件：data/events.json
+            - 抓取审批批次：data/SRA.json
+            - 已审批、到期默认通过或人工维护的公开数据：data/events.json
             - 来源分支：automation/event-sync
             - 目标分支：main
 
@@ -143,7 +154,7 @@ jobs:
               and .head.ref == "automation/event-sync"
               and .head.repo.full_name == $repo
               and .user.login == "github-actions[bot]"
-              and .changed_files == 1
+              and (.changed_files >= 1 and .changed_files <= 2)
             ' <<< "$pr" > /dev/null; then
 
             echo "::error::PR validation failed: unexpected state, author, branch or file count."
@@ -153,12 +164,12 @@ jobs:
 
           # --------------------------------------
           # Validate changed files
-          # Only data/events.json is allowed
+          # Only public feed and upstream review state are allowed
           # --------------------------------------
 
           if ! gh api \
             "repos/$GH_REPO/pulls/$PR_NUMBER/files?per_page=100" \
-            --jq 'length == 1 and .[0].filename == "data/events.json"' \
+            --jq 'length >= 1 and length <= 2 and all(.[]; .status == "modified" and (.filename == "data/events.json" or .filename == "data/SRA.json"))' \
             | grep -qx true; then
 
             echo "::error::PR contains unexpected file changes."
@@ -178,7 +189,7 @@ jobs:
             "repos/$GH_REPO/pulls/$PR_NUMBER/reviews" \
             -f event=APPROVE \
             -f commit_id="$head" \
-            -f body='App已校验自动同步PR，仅修改 data/events.json，批准合并。')
+            -f body='App 已校验数据文件范围和当前提交。')
 
           if ! jq -e \
             --arg head "$head" \
@@ -269,3 +280,11 @@ jobs:
           fi
 
           echo "Workflow completed successfully."
+
+      - name: Notify admin of pending upstream review
+        env:
+          UPSTREAM_REVIEW_EMAIL: ${{ secrets.UPSTREAM_REVIEW_EMAIL || secrets.ALERT_EMAIL }}
+          RESEND_FROM_EMAIL: ${{ vars.RESEND_FROM_EMAIL }}
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          SITE_URL: ${{ vars.SITE_URL }}
+        run: python scripts/notify_upstream_review.py

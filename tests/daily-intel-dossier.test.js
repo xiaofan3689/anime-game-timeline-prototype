@@ -15,6 +15,16 @@ test('weighted draw skips empty ranks and respects boundaries', () => {
   assert.equal(dossier.chooseCharacter([]),null);
 });
 
+test('one character can draw any verified line and legacy cards still draw', () => {
+  const first={quote:'甲',quoteType:'入场',sourceName:'官网',sourceUrl:'https://example.com/a'};
+  const second={...first,quote:'乙'};
+  const card={id:'hero',gameId:'a',name:'测试角色',quotes:[first,{...first,sourceUrl:'invalid'},second]};
+  assert.equal(dossier.verifiedCharacters({characters:[card]},['a']).length,1);
+  assert.equal(dossier.chooseQuote(card,()=>0),first);
+  assert.equal(dossier.chooseQuote(card,()=>0.99),second);
+  assert.equal(dossier.chooseQuote(first,()=>0),first);
+});
+
 test('homepage includes the dossier and loadable quote data without inventing quote content', async () => {
   const [html, client, data] = await Promise.all([
     readFile(new URL('../index.html', import.meta.url), 'utf8'),

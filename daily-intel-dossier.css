@@ -1,4 +1,4 @@
-.public-ui .daily-intel-dossier{margin:1rem 0;padding:1.1rem;border:1px solid #d3b1ff66;border-radius:16px;background:linear-gradient(135deg,#2a1e43,#171d30 60%,#22203d);box-shadow:0 18px 44px #0706114d;scroll-margin-top:1rem}
+.public-ui .daily-intel-dossier{margin:1rem 0;padding:1.1rem;border:1px solid #d3b1ff66;border-radius:16px;background:linear-gradient(135deg,rgb(42 30 67 / 75%),rgb(23 29 48 / 75%) 60%,rgb(34 32 61 / 75%));box-shadow:0 18px 44px #0706114d;scroll-margin-top:1rem}
 .public-ui .intel-subtitle,.public-ui .intel-data-note,.public-ui .intel-empty{color:#c8bdd8;font-size:.78rem;line-height:1.55}
 .public-ui .intel-subtitle{margin:.15rem 0 .9rem}
 .public-ui .intel-row .intel-button{grid-column:2;grid-row:1/4}

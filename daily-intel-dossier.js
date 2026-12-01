@@ -30,11 +30,15 @@
     if (state.date !== freshDate) { state = { ...state, date: freshDate, attempt: 0 }; saveState(); }
     const scope = JSON.stringify([freshDate, timeZone, [...S.selected].sort()]);
     const pool = DailyIntelDossier.verifiedCharacters(quoteData, S.selected);
-    const character = state.draw?.scope === scope && pool.find(card => quoteKey(card) === state.draw.key);
+    const drawnCard = state.draw?.scope === scope && pool.find(card => quoteKey(card) === state.draw.key);
+    const lines = DailyIntelDossier.characterQuotes(drawnCard);
+    const drawnLine = lines.find(line => DailyIntelDossier.quoteIdentity(line) === state.draw?.line) || lines[0];
+    const character = drawnCard && drawnLine ? {...drawnCard,...drawnLine} : null;
     function drawCard() {
       const card = DailyIntelDossier.chooseCharacter(pool);
       if (!card) return;
-      state.draw = {scope, key:quoteKey(card)};
+      const line = DailyIntelDossier.chooseQuote(card);
+      state.draw = {scope, key:quoteKey(card), line:DailyIntelDossier.quoteIdentity(line)};
       saveState();
       render();
     }

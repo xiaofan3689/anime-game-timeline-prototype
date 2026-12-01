@@ -18,3 +18,13 @@ test('administrator can add, edit and delete a sourced quote without mutating th
   const removed=updateCatalog(edited,{action:'delete',original:row},games,day);
   assert.deepEqual(removed.characters,data.characters);
 });
+
+test('multiple lines retain independent sources and reject invalid or duplicate quotes', () => {
+  const a = {quote:'第一句',quoteType:'入场',sourceName:'官网',sourceUrl:'https://example.com/a'};
+  const b = {...a,quote:'第二句',sourceUrl:'https://example.com/b'};
+  const save = quotes => updateCatalog({characters:[]},{action:'save',row:{id:'multi',gameId:'ys',name:'测试',quotes}},[{id:'ys'}],'2026-12-01');
+  assert.deepEqual(save([a,b]).characters[0].quotes,[a,b]);
+  assert.throws(()=>save([a,a]));
+  assert.throws(()=>save([a,{...b,sourceUrl:'http://example.com'}]));
+  assert.throws(()=>save([]));
+});

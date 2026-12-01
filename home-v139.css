@@ -99,7 +99,7 @@
 .public-ui .today-open{flex:none;min-height:38px;padding:.4rem .65rem;border:1px solid #c6a8ef44;border-radius:8px;background:#a879e318;color:#e7d9ff;text-decoration:none;font:inherit;font-size:.75rem;cursor:pointer}
 .public-ui .today-open:is(:hover,:focus-visible){background:#a879e333;outline:2px solid #d4b9ff;outline-offset:2px}
 @media(max-width:700px){.public-ui .today-dynamics{padding:.8rem}.public-ui .today-heading{flex-direction:column}.public-ui .today-filter{max-width:none;width:100%}.public-ui .today-groups{grid-template-columns:minmax(0,1fr)}.public-ui .today-item{align-items:flex-start}.public-ui .today-open{min-height:44px;align-self:center}}
-.public-ui .today-dynamics { background: linear-gradient(135deg, rgb(33 29 52 / 75%), rgb(23 27 43 / 75%)); }
+.public-ui .today-dynamics { background: linear-gradient(135deg, rgb(33 29 52 / 50%), rgb(23 27 43 / 50%)); }
 .public-ui .today-group { background-color: rgb(16 21 34 / 50%); }
 .public-ui .today-item { background-color: rgb(37 40 58 / 50%); }
 .public-ui .today-ended { margin-top: .55rem; color: var(--ui-muted, #bdb3d2); }
