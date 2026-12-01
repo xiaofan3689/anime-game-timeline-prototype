@@ -9,6 +9,19 @@ const daily = module.exports;
 
 const makeEvent = (id, gameId, startAt, endAt) => ({ id, gameId, startAt, endAt });
 
+test('urgent activities come first, then activities follow the user game order', () => {
+  const now = Date.parse('2026-11-30T12:00:00Z');
+  const start = '2026-11-29T12:00:00Z';
+  const events = [
+    makeEvent('late-first-game', 'b', start, '2026-12-04T12:00:00Z'),
+    makeEvent('late-second-game', 'a', start, '2026-12-03T12:00:00Z'),
+    makeEvent('urgent-edge', 'b', start, '2026-12-01T12:00:00Z'),
+    makeEvent('urgent-first', 'a', start, '2026-11-30T13:00:00Z')
+  ];
+  const result = daily.prioritizeEvents(events, id => ['b', 'a'].indexOf(id), now);
+  assert.deepEqual(Array.from(result, event => event.id), ['urgent-first', 'urgent-edge', 'late-first-game', 'late-second-game']);
+});
+
 test('active event list drops invalid, ended, future and unselected events and deduplicates IDs', () => {
   const now = Date.parse('2026-11-30T12:00:00+08:00');
   const events = [

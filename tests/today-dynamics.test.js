@@ -61,5 +61,6 @@ test('homepage loads the today panel and renderer exposes category filtering and
   assert.match(html, /today-dynamics\.js/);
   assert.match(app, /todayDynamicsFilter/);
   assert.match(app, /数据更新时间：/);
-  assert.match(app, /公告发布时间/);
+  assert.match(app, /版本更新/);
+  assert.doesNotMatch(app, /版本公告|我的待完成/);
 });

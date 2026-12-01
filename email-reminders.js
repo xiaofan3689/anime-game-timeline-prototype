@@ -6,8 +6,24 @@
  const button=document.createElement('button');button.type='button';button.textContent='个人中心';document.querySelector('.top-actions').prepend(button);
  button.id='site-email-reminders';
  const centerButton=document.createElement('button');centerButton.type='button';centerButton.textContent='提醒中心';centerButton.id='site-reminder-center';document.querySelector('.top-actions').prepend(centerButton);
- const center=document.createElement('dialog');center.className='email-dialog reminder-center';center.innerHTML='<form><h2>个人提醒中心</h2><p>按当前已选游戏列出近期事项。浏览器通知只在此页面打开时检查，不代表后台推送。</p><button type="button" id="reminder-enable-browser">启用浏览器通知</button><p id="reminder-center-status" role="status" aria-live="polite"></p><div id="reminder-items"></div><button type="button" id="reminder-center-close">关闭</button></form>';document.body.append(center);
- const centerVersionLink=document.createElement('button');centerVersionLink.type='button';centerVersionLink.textContent='查看版本与兑换码';centerVersionLink.onclick=()=>{center.close();document.getElementById('version-events')?.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth',block:'start'})};center.querySelector('form').insertBefore(centerVersionLink,center.querySelector('#reminder-items'));
+ const center=document.createElement('dialog');
+ center.className='email-dialog reminder-center';
+ center.setAttribute('aria-labelledby','reminder-center-title');
+ center.innerHTML=`
+  <div class="reminder-center-content">
+   <h2 id="reminder-center-title">个人提醒中心</h2>
+   <p>按当前已选游戏列出近期事项。浏览器通知只在此页面打开时检查，不代表后台推送。</p>
+   <button type="button" id="reminder-enable-browser">启用浏览器通知</button>
+   <p id="reminder-center-status" role="status" aria-live="polite"></p>
+   <button type="button" id="reminder-center-versions">查看版本与兑换码</button>
+   <div id="reminder-items" tabindex="0" role="region" aria-label="近期提醒，可上下滚动"></div>
+  </div>
+  <div class="reminder-center-footer"><button type="button" id="reminder-center-close">关闭</button></div>`;
+ document.body.append(center);
+ center.querySelector('#reminder-center-versions').onclick=()=>{
+  center.close();
+  document.getElementById('version-events')?.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth',block:'start'});
+ };
  const dialog=document.createElement('dialog');dialog.className='email-dialog';
  dialog.innerHTML=`<form><h2>个人中心</h2><p>所选游戏、关注活动、完成记录和每日签到会保存到账号，可在其他设备恢复。</p><p id="email-current"></p><label>邮箱账号<input name="email" type="email" maxlength="254" required autocomplete="email"></label><button type="button" id="email-code">发送验证码</button><label>邮箱验证码<input name="code" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" required autocomplete="one-time-code"></label><section class="email-profile"><h3>按游戏设置提醒</h3><p>邮件依赖服务器定时工作流；浏览器通知只在页面打开时检查。每款游戏可单独选择类型、方式和活动结束提前时间。</p><div id="email-game-rules"></div></section><label class="email-timeline-sync"><input id="email-sync-timeline" type="checkbox"> 同步时间线筛选和显示偏好</label><p>其他设备验证同一邮箱后即可恢复账号数据；邮箱验证也用于切换账号。提醒按最近一次成功同步的设置运行。</p><p id="email-status" role="status" aria-live="polite"></p><div class="email-actions"><button type="button" id="email-stop">停止提醒</button><button type="button" id="email-close">关闭</button><button type="submit">验证并进入账号</button></div></form>`;
  document.body.append(dialog);const form=dialog.querySelector('form'),message=dialog.querySelector('#email-status'),current=dialog.querySelector('#email-current');
@@ -64,9 +80,24 @@
  function saveReminderPreferences(){try{localStorage.setItem(reminderKey,JSON.stringify(reminderPreferences))}catch{}window.dispatchEvent(new Event('timeline-preferences-changed'))}
  dialog.querySelector('#email-game-rules').addEventListener('change',event=>{const row=event.target.closest('.email-game-rule');if(!row)return;const name=row.querySelector('legend')?.textContent,game=S.feed?.games.find(item=>item.name===name);if(!game)return;const previous=reminderPreferences[game.id]||{},next={...previous,types:{...previous.types},channels:{...previous.channels},hours:Number(row.querySelector('select')?.value)||48};for(const label of row.querySelectorAll('label')){const input=label.querySelector('input');if(!input)continue;const text=label.textContent.trim();if(text==='启用提醒')next.enabled=input.checked;else if(text==='邮件'||text==='浏览器通知')next.channels[text==='邮件'?'email':'browser']=input.checked;else{const type={'活动开始前 1 小时':'start','活动结束前':'end','兑换码过期前 24 小时':'codes','版本直播前 1 小时':'stream','新版本更新时间前 24 小时':'update'}[text];if(type)next.types[type]=input.checked}}reminderPreferences={...reminderPreferences,[game.id]:next};saveReminderPreferences()});
  const centerStatus=center.querySelector('#reminder-center-status'),items=center.querySelector('#reminder-items');
+ const reminderViewport=new ResizeObserver(()=>{
+  const first=items.firstElementChild,last=items.children[2];
+  if(first&&last&&center.open){
+   const height=Math.ceil(last.getBoundingClientRect().bottom-first.getBoundingClientRect().top);
+   items.style.setProperty('--reminder-list-height',`${height}px`);
+  }
+ });
+ center.addEventListener('close',()=>reminderViewport.disconnect());
  function dueItems(){const now=Date.now(),out=[],selected=S.selected||new Set();for(const game of (S.feed?.games||[])){if(!selected.has(game.id))continue;for(const [type,field,title,lead] of [['codes','codesExpireAt','兑换码过期',7*86400000],['stream','previewAt','版本直播',7*86400000],['update','nextVersionAt','新版本更新时间',30*86400000]]){const at=Date.parse(game[field]);if(type==='codes'&&!(Array.isArray(game.previewCodes)&&game.previewCodes.some(code=>typeof code==='string'&&code.trim())))continue;if(Number.isFinite(at)&&at>now&&at<=now+lead)out.push({game,title,at,key:`${type}:${game.id}`})}}for(const event of (S.feed?.events||[])){if(!selected.has(event.gameId)||event.hidden||event.disabled)continue;const game=S.feed.games.find(g=>g.id===event.gameId);for(const [field,title] of [['startAt','活动开始'],['endAt','活动结束']]){const at=Date.parse(event[field]);if(Number.isFinite(at)&&at>now&&at<=now+7*86400000)out.push({game,title:`${title} · ${event.title}`,at,key:`${field}:${event.id}`,event})}}return out.sort((a,b)=>a.at-b.at)}
  function renderCenter(){items.replaceChildren();const list=dueItems();for(const item of list){const row=document.createElement('article');row.className='reminder-item';const strong=document.createElement('strong');strong.textContent=item.title;const p=document.createElement('p');p.textContent=`${item.game?.name||item.game?.id||''} · ${new Intl.DateTimeFormat('zh-CN',{month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit'}).format(item.at)}`;row.append(strong,p);if(item.event){const open=document.createElement('button');open.type='button';open.textContent='查看活动';open.onclick=()=>{center.close();window.openActivity?.(item.event)};row.append(open)}items.append(row)}if(!list.length)items.textContent='所选游戏未来 7 天内没有活动或数据源提供的提醒事项。'}
- centerButton.onclick=()=>{renderCenter();center.showModal()};center.querySelector('#reminder-center-close').onclick=()=>center.close();center.querySelector('#reminder-enable-browser').onclick=async()=>{if(!('Notification'in window)){centerStatus.textContent='此浏览器不支持通知。';return}try{const permission=await Notification.requestPermission();centerStatus.textContent=permission==='granted'?'浏览器通知已获准。请在个人中心按游戏启用通知类型。':`浏览器通知权限：${permission}` }catch{centerStatus.textContent='无法请求浏览器通知权限。'}};
+ centerButton.onclick=()=>{
+  renderCenter();
+  items.style.removeProperty('--reminder-list-height');
+  center.showModal();
+  items.scrollTop=0;
+  if(items.children.length>3)for(const row of [...items.children].slice(0,3))reminderViewport.observe(row);
+ };
+ center.querySelector('#reminder-center-close').onclick=()=>center.close();center.querySelector('#reminder-enable-browser').onclick=async()=>{if(!('Notification'in window)){centerStatus.textContent='此浏览器不支持通知。';return}try{const permission=await Notification.requestPermission();centerStatus.textContent=permission==='granted'?'浏览器通知已获准。请在个人中心按游戏启用通知类型。':`浏览器通知权限：${permission}` }catch{centerStatus.textContent='无法请求浏览器通知权限。'}};
  function checkBrowserReminders(){if(document.hidden||!('Notification'in window)||Notification.permission!=='granted')return;const now=Date.now(),sentKey='timeline-browser-reminders-v1';let sent={};try{sent=JSON.parse(localStorage.getItem(sentKey))||{}}catch{}let changed=false;for(const game of S.feed?.games||[]){if(!S.selected.has(game.id))continue;const pref=reminderPreferences[game.id]||{};if(pref.enabled===false||pref.channels?.browser===false)continue;for(const [type,field,lead] of [['update','nextVersionAt',24],['codes','codesExpireAt',24],['stream','previewAt',1]]){const at=Date.parse(game[field]),key=`${type}:${game.id}:${at}`;if(pref.types?.[type]!==true||!Number.isFinite(at)||at<=now||at>now+lead*3600000||sent[key])continue;new Notification(`${game.name} · ${type==='codes'?'兑换码即将过期':type==='stream'?'版本直播即将开始':'新版本即将更新'}`,{body:new Intl.DateTimeFormat('zh-CN',{month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit'}).format(at)});sent[key]=now;changed=true}}for(const event of S.feed?.events||[]){if(!S.selected.has(event.gameId)||event.hidden||event.disabled||window.activityDone?.(event.id,event))continue;const game=S.feed.games.find(g=>g.id===event.gameId),pref=reminderPreferences[event.gameId]||{};if(pref.enabled===false||pref.channels?.browser===false)continue;for(const [type,field,lead,label] of [['start','startAt',1,'即将开始'],['end','endAt',Number(pref.hours)||48,'即将结束']]){const at=Date.parse(event[field]),key=`${type}:${event.id}:${at}`;if(pref.types?.[type]!==true||!Number.isFinite(at)||at<=now||at>now+lead*3600000||sent[key])continue;new Notification(`${game?.name||event.gameId} · ${event.title}`,{body:`活动${label}：${new Intl.DateTimeFormat('zh-CN',{month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit'}).format(at)}`});sent[key]=now;changed=true}}if(changed){try{localStorage.setItem(sentKey,JSON.stringify(sent))}catch{}}}
  setInterval(checkBrowserReminders,60000);window.addEventListener('timeline-feed-updated',renderCenter);window.addEventListener('timeline-preferences-changed',renderCenter);
  async function load(){const b=await api('get');active=b.active;form.elements.email.value=b.email||b.pendingEmail||'';current.textContent=b.email?`账号：${b.email}（${active?'提醒已开启':'提醒已停止'}）`:'尚未设置账号';dialog.querySelector('#email-stop').disabled=!active;renderProfile();return b}

@@ -5,3 +5,27 @@
 
 .email-game-rule{grid-template-columns:minmax(0,1fr);min-width:0;margin:0;padding:10px;border:1px solid #ffffff20;border-radius:10px}.email-game-rule legend{padding:0 6px;font-weight:700}.email-game-rule>label{display:flex!important;align-items:center;gap:8px;min-height:40px}.email-game-rule input[type=checkbox]{flex:0 0 20px;width:20px;height:20px;min-height:20px;accent-color:#bba1f2}.reminder-channels{display:flex;flex-wrap:wrap;gap:8px}.reminder-channels label{display:flex!important;align-items:center;gap:6px;min-height:40px;padding:0 10px;border:1px solid #ffffff24;border-radius:8px}.reminder-center #reminder-items{display:grid;gap:8px}.reminder-item{padding:10px;border:1px solid #ffffff24;border-radius:10px}.reminder-item p{margin:5px 0}.reminder-item button{min-height:44px}.reminder-center #reminder-center-close{min-height:44px}
 @media(max-width:680px){.email-dialog{width:min(520px,calc(100% - 16px));max-height:calc(100dvh - env(safe-area-inset-top) - 8px);margin:auto 8px 0;padding:18px 14px calc(14px + env(safe-area-inset-bottom));border-radius:18px 18px 12px 12px}.email-dialog form{gap:12px}.email-game-rule select{max-width:100%;width:100%;min-height:44px}.email-game-rule{gap:4px}.email-actions button{min-height:46px}.reminder-center #reminder-enable-browser{min-height:46px}}
+.public-ui .reminder-center[open] {
+  display: flex;
+  flex-direction: column;
+  gap: .75rem;
+  overflow: hidden;
+}
+.reminder-center-content {
+  display: flex;
+  flex-direction: column;
+  gap: .75rem;
+  min-height: 0;
+  overflow-y: auto;
+}
+.reminder-center #reminder-items {
+  min-height: min(6rem, var(--reminder-list-height, 6rem));
+  max-height: var(--reminder-list-height, none);
+  grid-auto-rows: max-content;
+  overflow-y: auto;
+  overscroll-behavior-y: contain;
+  scrollbar-gutter: stable;
+}
+.reminder-center-footer { flex: none; }
+.reminder-center-footer button { width: 100%; }
+.reminder-center #reminder-center-status:empty { display: none; }

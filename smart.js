@@ -51,20 +51,22 @@ function showCompletionNotice(root, activity) {
  root.hidden = false;
  return undo;
 }
+let sortingHelpOpen = false;
+let smartListObserver;
 function smartRender(){
  const root=document.getElementById("smart-panel");if(!root||!S.feed)return;const previousTop=root.querySelector(".smart-pages")?.scrollTop||0;
  root.replaceChildren();
  const title=n("h2","","今天先做什么");root.append(title);
  const now=Date.now(),games=Object.fromEntries(S.feed.games.map(g=>[g.id,g.name]));
  const events=DailyAssistant.activeEvents(S.feed.events,S.selected,now);
- const followed=events.filter(e=>window.activityFollowed(e.id));
- const completed=followed.filter(e=>window.activityDone(e.id,e)).length;
- const urgent=events.filter(e=>Date.parse(e.endAt)-now<=DAY);
+ const pending=DailyAssistant.prioritizeEvents(events.filter(e=>!window.activityDone(e.id,e)),gameOrderRank,now);
+ const urgent=pending.filter(e=>Date.parse(e.endAt)-now<=DAY);
+ const followed=pending.filter(e=>window.activityFollowed(e.id));
  const summary = n("dl","smart-summary");
  for (const [label, count, unit, className] of [
-  ["今日任务", `${completed}/${followed.length}`, "项已完成", ""],
+  ["未完成", pending.length, "项", ""],
   ["24 小时内结束", urgent.length, "项", "summary-urgent"],
-  ["已关注活动", followed.length, "项", ""]
+  ["已关注", followed.length, "项", ""]
  ]) {
   const item = n("div",className);
   const value = n("dd");
@@ -72,34 +74,32 @@ function smartRender(){
   item.append(n("dt","",label),value);
   summary.append(item);
  }
- const tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"设备时区";
- const hint=n("p","smart-hint",`今日任务只统计已关注且当前进行中的活动；进度为已完成/任务总数，不含签到和未关注活动。时间按设备时区 ${tz} 显示。`);
+ const sortingHelp=n("details","smart-sorting-help");
+ sortingHelp.open=sortingHelpOpen;
+ sortingHelp.append(n("summary","","排序说明"),n("p","smart-hint","显示所选游戏中正在进行的未完成活动。优先显示 24 小时内结束的活动，其余按你的游戏排序排列。"));
+ sortingHelp.ontoggle=()=>{sortingHelpOpen=sortingHelp.open};
  const overview = document.getElementById("activity-overview");
  if (overview) {
   const heading = n("h2","overview-title","我的活动");
   const scope = n("p","overview-scope","已选 " + S.selected.size + " 款游戏");
   overview.replaceChildren(heading,scope,summary);
  }
- root.append(hint);
  if (!overview) root.append(summary);
- const taskHeading=n("h3","smart-section-title","今日待办");root.append(taskHeading);
+ root.append(sortingHelp);
  const list=n("div","smart-list");
- const pending=followed;
- const pageSize=3,pageCount=Math.max(1,Math.ceil(pending.length/pageSize)),page=Math.max(0,Math.min(pageCount-1,Number(root.dataset.page||0)));root.dataset.page=page;
- list.classList.add("smart-pages");list.tabIndex=0;list.setAttribute("aria-label","今日活动，滚轮或上下滑动翻页");
- const indicator=n("p","smart-page-indicator",`共 ${pending.length} 项关注任务 · 上下滚动查看`);
- for(const [index,e] of pending.entries()){
+ list.classList.add("smart-pages");list.tabIndex=0;list.setAttribute("aria-label","进行中的未完成活动，可上下滚动");
+ const indicator=n("p","smart-page-indicator",`共 ${pending.length} 项`);
+ for(const e of pending){
 
   const row = n("article","smart-row");
   row.dataset.activityId = e.id;
   const isDone=window.activityDone(e.id,e);
   row.classList.toggle("ending-soon", Date.parse(e.endAt)-now <= DAY);
   const copy = n("div","smart-card-copy");
-  const priorityLabel=Date.parse(e.endAt)-now<=DAY?"24 小时内结束":Date.parse(e.endAt)-now<=7*DAY?"一周内结束":"已关注";
   const countdown = n("p","smart-countdown","剩余 " + remain(e.endAt));
   countdown.dataset.countdownEnd = e.endAt;
   countdown.dataset.countdownPrefix = "剩余 ";
-  copy.append(n("strong","",e.title),n("span","smart-priority",priorityLabel),n("p","smart-game-name",games[e.gameId]||e.gameId),countdown);
+  copy.append(n("strong","",e.title),n("p","smart-game-name",games[e.gameId]||e.gameId),countdown);
 
   const actions = n("div","smart-card-actions");
   const detail = n("button","smart-detail","查看详情");
@@ -122,25 +122,23 @@ function smartRender(){
   row.append(copy,actions);
   list.append(row);
  }
- if(!pending.length)list.append(n("p","",events.length?"你还没有关注进行中的活动。点开活动卡片选择“关注”，它就会加入今日待办。":"所选游戏当前没有进行中的活动；可以在活动时间线关注活动，开始后会自动加入待办。"));
+ if(!pending.length)list.append(n("p","",events.length?"当前进行中的活动均已标记完成。":"所选游戏暂无进行中的活动。"));
  root.append(list,indicator);
- requestAnimationFrame(()=>{list.scrollTop=previousTop});
- const updatePage=()=>{const value=Math.max(0,Math.min(pageCount-1,Math.round(list.scrollTop/list.clientHeight)));root.dataset.page=value;indicator.textContent=`共 ${pending.length} 项关注任务 · 上下滚动查看`};
- list.addEventListener("scroll",updatePage,{passive:true});
- list.addEventListener("keydown",event=>{if(event.target!==list)return;const direction={ArrowDown:1,PageDown:1,ArrowUp:-1,PageUp:-1}[event.key];if(!direction)return;event.preventDefault();list.scrollTop=Math.max(0,Math.min(pageCount-1,Number(root.dataset.page)+direction))*list.clientHeight});
-
- const urgentHeading=n("h3","smart-section-title","即将结束");
- urgentHeading.append(n("span","smart-section-note","按结束时间排序 · 只显示仍在进行的有效活动"));root.append(urgentHeading);
- const urgentList=n("div","smart-urgent-list");
- for(const e of urgent){const item=n("article","smart-urgent-item"),copy=n("div","smart-card-copy"),remaining=n("p","smart-countdown","剩余 "+remain(e.endAt));remaining.dataset.countdownEnd=e.endAt;remaining.dataset.countdownPrefix="剩余 ";copy.append(n("strong","",e.title),n("span","smart-game-name",games[e.gameId]||e.gameId),remaining);const open=n("button","smart-detail","查看详情");open.type="button";open.onclick=()=>window.openActivity?.(e);item.append(copy,open);urgentList.append(item)}
- if(!urgent.length)urgentList.append(n("p","smart-empty","未来 24 小时内没有即将结束的进行中活动。关注想跟进的活动，它会出现在今日待办。"));root.append(urgentList);
-
- const checkinEvents=S.feed.events.filter(e=>S.selected.has(e.gameId)&&e.dailyCheckin);
- const checkinDates=[...new Set(checkinEvents.flatMap(e=>readCheckinDates(e.id)))];
- const checkin=DailyAssistant.checkinSummary(checkinDates,new Date(now));
- const checkinSection=n("section","smart-checkin-summary"),checkinTitle=n("h3","smart-section-title","每日签到");
- const recorded=checkin.recordedDays?`连续 ${checkin.streak} 天 · 本周 ${checkin.weekCount}/7 天（中国时区日期；仅统计此浏览器记录）`:"暂无签到记录 · 日期按中国时区记录，仅保存在此浏览器";
- checkinSection.append(checkinTitle,n("p","",recorded));root.append(checkinSection);
+ const firstRows=[...list.children].slice(0,3);
+ const updateViewport=()=>{
+  if(!list.isConnected)return;
+  const first=firstRows[0],last=firstRows.at(-1);
+  if(first&&last){
+   const height=Math.ceil(last.getBoundingClientRect().bottom-first.getBoundingClientRect().top);
+   list.style.setProperty("--smart-list-height",`${height}px`);
+  }
+  indicator.textContent=`共 ${pending.length} 项${list.scrollHeight>list.clientHeight+1?" · 上下滚动查看":""}`;
+ };
+ smartListObserver?.disconnect();
+ smartListObserver=new ResizeObserver(updateViewport);
+ for(const row of firstRows)smartListObserver.observe(row);
+ smartListObserver.observe(list);
+ requestAnimationFrame(()=>{updateViewport();list.scrollTop=previousTop});
 
  const reset=n("button","smart-reset","恢复已完成活动");reset.onclick=openCompletedActivities;root.append(reset);
  const generated=Date.parse(S.feed.generatedAt),staleSources=S.feed.sources.filter(source=>source.status!=='ok'||!Number.isFinite(Date.parse(source.fetchedAt))||Date.now()-Date.parse(source.fetchedAt)>12*3600000);

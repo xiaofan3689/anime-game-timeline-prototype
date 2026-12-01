@@ -19,30 +19,30 @@ let todayDynamicsFilter="all";
 function renderTodayDynamics(){
  const root=$("today-dynamics");if(!root)return;root.replaceChildren();
  if(!S.feed){root.append(n("p","today-empty","正在读取今日动态…"));return}
- const result=window.TodayDynamics.collect(S.feed,S.selected,{now:new Date(),isFollowed:id=>window.activityFollowed?.(id),isDone:(id,event)=>window.activityDone?.(id,event)});
+ const result=window.TodayDynamics.collect(S.feed,S.selected,{now:new Date()});
  const games=new Map(S.feed.games.map(game=>[game.id,game])),groups=[
   ["starts","今日开启",result.starts,"活动开始"],["ends","今日结束",result.ends,"活动结束"],
-  ["versions","版本公告",result.versions,"公告发布"],["updates","版本更新",result.updates,"更新时间"],
-  ["codes","即将失效兑换码",result.codes,"兑换码失效"],["previews","直播与前瞻",result.previews,"直播时间"],
-  ["unfinished","我的待完成",result.unfinished,"活动结束"]
+  ["updates","版本更新",result.updates],
+  ["codes","即将失效兑换码",result.codes],["previews","直播与前瞻",result.previews]
  ];
  const header=n("div","today-heading"),heading=n("div","today-heading-copy");heading.append(n("p","today-eyebrow","全游戏今日动态"),n("h2","","今天 · "+result.today));
- const tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"设备时区";heading.append(n("p","today-zone","日期按设备时区 "+tz+" 计算；公告发布时间与活动发生时间分别标注。"));
- const filter=n("select","today-filter");filter.setAttribute("aria-label","筛选今日动态类别");for(const [value,label] of [["all","全部类别"],["starts","今日开启"],["ends","今日结束"],["versions","版本公告"],["updates","版本更新"],["codes","兑换码"],["previews","直播与前瞻"],["unfinished","我的待完成"]])filter.add(new Option(label,value));filter.value=todayDynamicsFilter;filter.onchange=()=>{todayDynamicsFilter=filter.value;renderTodayDynamics()};header.append(heading,filter);root.append(header);
+ const tz=result.timeZone;heading.append(n("p","today-zone","日期按设备时区 "+tz+" 计算。"));
+ const filter=n("select","today-filter");filter.setAttribute("aria-label","筛选今日动态类别");filter.add(new Option("全部类别","all"));for(const [value,label] of groups)filter.add(new Option(label,value));filter.value=todayDynamicsFilter;filter.onchange=()=>{todayDynamicsFilter=filter.value;renderTodayDynamics()};header.append(heading,filter);root.append(header);
  const meta=n("p","today-data-time");const generated=S.feed.generatedAt?new Date(S.feed.generatedAt):null;const sourceTimes=S.feed.sources.filter(source=>S.selected.has(source.gameId)).map(source=>Date.parse(source.upstreamUpdatedAt)).filter(Number.isFinite);const latestSource=sourceTimes.length?new Date(Math.max(...sourceTimes)):null;const timeFormat=new Intl.DateTimeFormat("zh-CN",{dateStyle:"short",timeStyle:"short",timeZone:tz});meta.textContent="数据更新时间："+(generated&&Number.isFinite(generated.getTime())?timeFormat.format(generated):"未知")+" · 来源更新时间："+(latestSource?timeFormat.format(latestSource):"未知 / 未提供");root.append(meta);
  const grid=n("div","today-groups");
  const formatAt=value=>Number.isFinite(Date.parse(value))?new Intl.DateTimeFormat("zh-CN",{hour:"2-digit",minute:"2-digit",timeZone:tz}).format(new Date(value)):"时间未知";
- const item=(group,entry)=>{const game=entry.game||games.get(entry.gameId),event=entry.game?null:entry;const card=n("article","today-item");const copy=n("div","today-item-copy");copy.append(n("strong","today-item-title",event?event.title:(game?.name||"未知游戏")+(group==="versions"?(game.version?` · ${game.version} ${game.versionName||""}`:" · 新版本公告"):group==="updates"?(game.version?` · ${game.version} ${game.versionName||""}`:" · 版本更新"):"")),n("span","today-game",game?.name||game?.id||""));
+ const item=(group,entry)=>{const event=group==="starts"||group==="ends"?entry:null;const game=event?games.get(event.gameId):entry.game||entry;const card=n("article","today-item");const copy=n("div","today-item-copy");const name=game?.name||"未知游戏";
+  copy.append(n("strong","today-item-title",event?event.title:group==="updates"?[name,game.version,game.versionName].filter(Boolean).join(" · "):name));if(event)copy.append(n("span","today-game",name));
   if(group==="codes")copy.append(n("code","today-codes",entry.codes.join(" · ")));
-  const field=group==="starts"?event.startAt:group==="ends"||group==="unfinished"?event.endAt:group==="versions"?game.versionNoticeAt:group==="updates"?game.nextVersionAt:group==="codes"?entry.at:game.previewAt;
-  const label=group==="starts"?"活动开始":group==="ends"?"活动结束":group==="unfinished"?"活动结束":group==="versions"?"公告发布时间":group==="updates"?(game.nextVersionEstimated?"预计更新时间":"更新时间"):group==="codes"?"失效时间":"直播时间";
+  const field=group==="starts"?event.startAt:group==="ends"?event.endAt:group==="updates"?game.nextVersionAt:group==="codes"?entry.at:game.previewAt;
+  const label=group==="starts"?"活动开始":group==="ends"?"活动结束":group==="updates"?(game.nextVersionEstimated?"预计更新时间":"更新时间"):group==="codes"?"失效时间":"直播时间";
   copy.append(n("span","today-item-date",`${label} · ${formatAt(field)}`));card.append(copy);
-  if(event){const open=n("button","today-open","查看活动");open.type="button";open.onclick=()=>window.openActivity?.(event);card.append(open)}else{const href=group==="previews"?game.previewUrl:game.officialUrl;if(href&&/^https:\/\//i.test(href)){const link=n("a","today-open","官方来源 ↗");link.href=href;link.target="_blank";link.rel="noopener noreferrer";card.append(link)}else if(["versions","updates","codes"].includes(group)){const link=n("a","today-open","查看版本与兑换码");link.href="#version-events";card.append(link)}}return card};
+  if(event){const open=n("button","today-open","查看活动");open.type="button";open.onclick=()=>window.openActivity?.(event);card.append(open)}else{const href=group==="previews"?game.previewUrl:game.officialUrl;if(href&&/^https:\/\//i.test(href)){const link=n("a","today-open","官方来源 ↗");link.href=href;link.target="_blank";link.rel="noopener noreferrer";card.append(link)}else if(group==="updates"||group==="codes"){const link=n("a","today-open","查看版本与兑换码");link.href="#version-events";card.append(link)}}return card};
  for(const [key,label,items] of groups){if(todayDynamicsFilter!=="all"&&todayDynamicsFilter!==key)continue;const section=n("section","today-group"),title=n("h3","",label),list=n("div","today-list");title.append(n("span","today-count",String(items.length)));section.append(title);if(items.length)for(const entry of items)list.append(item(key,entry));else list.append(n("p","today-empty",emptyTodayMessage(key)));section.append(list);grid.append(section)}
  root.append(grid);
 }
 window.addEventListener("timeline-preferences-changed",renderTodayDynamics);
-function emptyTodayMessage(key){return ({starts:"今天没有已记录的活动开始时间。",ends:"今天没有已记录的活动结束时间。",versions:"今天没有已记录的版本公告发布时间。",updates:"今天没有已记录的版本更新时间。",codes:"所选游戏没有将在未来 7 天内失效且带有兑换码的数据。",previews:"今天没有已记录的直播或前瞻时间。",unfinished:"关注的活动目前都已完成，或没有尚未结束的关注活动。"})[key]}
+function emptyTodayMessage(key){return ({starts:"今天没有已记录的活动开始时间。",ends:"今天没有已记录的活动结束时间。",updates:"今天没有已记录的版本更新时间。",codes:"所选游戏没有将在未来 7 天内失效且带有兑换码的数据。",previews:"今天没有已记录的直播或前瞻时间。"})[key]}
 function saveTimelinePrefs(){try{localStorage.setItem(TIMELINE_PREFS_KEY,JSON.stringify({status:S.status,game:S.game,query:S.query,progressFilter:S.progressFilter,followedOnly:S.followedOnly,endingSoon:S.endingSoon,horizonDays:S.horizonDays,region:S.region,sortMode:S.sortMode,view:S.view}))}catch{}}
 function status(e){const now=Date.now();return now<Date.parse(e.startAt)?"upcoming":now<=Date.parse(e.endAt)?"live":"ended"}
 function day(d){const x=new Date(d);x.setHours(0,0,0,0);return x}
@@ -218,22 +218,64 @@ function bindTimelinePosition(scroll,start,days){
 }
 
 let endedArchiveOpen=false;
+let calendarArchiveOpen=false;
 function renderCalendar(events,games,root){
- const groups=new Map(),now=Date.now();
- for(const event of events){const start=Date.parse(event.startAt),end=Date.parse(event.endAt),stamp=end<now?end:Math.max(start,now),key=localDateValue(new Date(stamp));if(!groups.has(key))groups.set(key,[]);groups.get(key).push(event)}
+ const groups=new Map(),archived=new Map(),now=Date.now();
+ let archivedCount=0;
+ for(const event of events){
+  const start=Date.parse(event.startAt),end=Date.parse(event.endAt),ended=end<=now;
+  const target=ended?archived:groups;
+  const key=localDateValue(new Date(ended?end:Math.max(start,now)));
+  if(!target.has(key))target.set(key,[]);
+  target.get(key).push(event);
+  if(ended)archivedCount++;
+ }
  const list=n("div","calendar-list");list.setAttribute("aria-label","按日期排列的活动");
- for(const key of [...groups.keys()].sort()){
+ function appendDays(days,target){
+ for(const key of [...days.keys()].sort()){
   const section=n("section","calendar-day"),[y,m,d]=key.split("-").map(Number),date=new Date(0);date.setFullYear(y,m-1,d);date.setHours(0,0,0,0);
+  section.dataset.date=key;
   const heading=n("h3","calendar-date",new Intl.DateTimeFormat("zh-CN",{month:"long",day:"numeric",weekday:"long"}).format(date)),rows=n("div","calendar-events");
-  for(const event of groups.get(key)){
+  for(const event of days.get(key)){
    const card=n("article","calendar-event"),copy=n("div","calendar-event-copy"),name=games[event.gameId]?.name||event.gameId,title=n("button","calendar-event-title",event.title);
    title.type="button";title.onclick=()=>window.openActivity?.(event);copy.append(title,n("p","",`${name} · ${fmt.format(new Date(event.startAt))} 至 ${fmt.format(new Date(event.endAt))}`));
    const state=status(event);card.append(copy,n("span",`calendar-state ${state}`,{live:"进行中",upcoming:"即将开始",ended:"已结束"}[state]));
    if(window.activityFollowed?.(event.id))card.classList.add("is-followed");if(window.activityDone?.(event.id,event))card.classList.add("is-done");rows.append(card);
   }
-  section.append(heading,rows);list.append(section);
+  section.append(heading,rows);target.append(section);
+ }
+ }
+ appendDays(groups,list);
+ if(archivedCount){
+  const archive=n("details","calendar-archive");
+  archive.open=calendarArchiveOpen||S.status==="ended";
+  archive.append(n("summary","",`已结束活动（${archivedCount}）`));
+  const days=n("div","calendar-archive-days");
+  appendDays(archived,days);
+  archive.append(days);
+  archive.ontoggle=()=>{if(archive.isConnected&&S.status!=="ended")calendarArchiveOpen=archive.open};
+  list.append(archive);
  }
  root.append(list);
+ const today=localDateValue(new Date(now));
+ dateInput.removeAttribute("min");
+ dateInput.removeAttribute("max");
+ dateInput.value ||= today;
+ const jumpToDay=key=>{
+  const target=list.querySelector(`.calendar-day[data-date="${key}"]`);
+  if(!target){dateFeedback.textContent="该日期暂无符合筛选条件的活动。";return}
+  const archive=target.closest(".calendar-archive");
+  if(archive)archive.open=true;
+  target.tabIndex=-1;
+  target.focus({preventScroll:true});
+  target.scrollIntoView({block:"start"});
+  dateFeedback.textContent="已跳转到 "+key;
+ };
+ todayButton.onclick=()=>{dateInput.value=today;jumpToDay(today)};
+ dateForm.onsubmit=event=>{
+  event.preventDefault();
+  if(dateInput.value&&dateInput.reportValidity())jumpToDay(dateInput.value);
+ };
 }
 function createEndedArchive(count){
  const section=n("section","ended-archive");
