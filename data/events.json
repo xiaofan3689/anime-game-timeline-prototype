@@ -137,7 +137,7 @@
     }
   ],
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T03:10:52+00:00",
+  "generatedAt": "2026-12-01T03:20:35+00:00",
   "games": [
     {
       "id": "ys",
@@ -209,9 +209,9 @@
       "id": "zzz",
       "name": "绝区零",
       "iconUrl": "https://zzz.mihoyo.com/favicon.ico",
-      "version": "3.3",
-      "versionName": "重返天空的旅程",
-      "bannerUrl": "https://fastcdn.mihoyo.com/content-v2/nap/166989/32b9db0af2f894141f99ce41aab85074_5943209145671856794.jpg",
+      "version": "3.4",
+      "versionName": "长日终尽",
+      "bannerUrl": "https://fastcdn.mihoyo.com/content-v2/nap/167406/9e4d2d8d7ed8c05fa3474db53506b3dc_8263826884873435525.png",
       "versionNoticeAt": "2026-10-21T11:00:00+08:00",
       "nextVersionAt": "2026-12-02T11:00:00+08:00",
       "nextVersionEstimated": false,
@@ -227,7 +227,7 @@
       "preDownloadAt": "2026-12-01T09:00:00+08:00",
       "officialUrl": "https://zzz.mihoyo.com",
       "previewRecapUrl": "https://www.bilibili.com/opus/1272753926875119625",
-      "syncWithSra": true
+      "syncWithSra": false
     },
     {
       "id": "ww",
@@ -6852,6 +6852,18 @@
       "imageUrl": "https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/11/26/5gG63_GS.jpg"
     },
     {
+      "id": "5027d995df3e29d0ae0d",
+      "gameId": "zzz",
+      "title": "3.4版本企业微信专属优惠券上线！",
+      "startAt": "2026-12-01T11:00:00+08:00",
+      "endAt": "2026-12-14T23:59:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/zzz",
+      "imageUrl": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/11/30/274ae8ff67db9757ca6ad2adc3e43961_2867274604975435571.jpg"
+    },
+    {
       "id": "ff4a9d2769b3daf67617",
       "gameId": "ba-jp",
       "title": "特别依赖、普通任务2倍",
@@ -7173,7 +7185,7 @@
     {
       "gameId": "ys",
       "url": "https://starrailassistant.top/api/v1/activity/ys.json",
-      "fetchedAt": "2026-12-01T03:10:52+00:00",
+      "fetchedAt": "2026-12-01T03:20:35+00:00",
       "upstreamUpdatedAt": "2026-11-30T07:51:31+00:00",
       "status": "ok",
       "eventCount": 9
@@ -7181,7 +7193,7 @@
     {
       "gameId": "nte",
       "url": "https://starrailassistant.top/api/v1/activity/nte.json",
-      "fetchedAt": "2026-12-01T03:10:52+00:00",
+      "fetchedAt": "2026-12-01T03:20:35+00:00",
       "upstreamUpdatedAt": "2026-11-30T07:51:31+00:00",
       "status": "ok",
       "eventCount": 9
@@ -7189,7 +7201,7 @@
     {
       "gameId": "sr",
       "url": "https://starrailassistant.top/api/v1/activity/sr.json",
-      "fetchedAt": "2026-12-01T03:10:52+00:00",
+      "fetchedAt": "2026-12-01T03:20:35+00:00",
       "upstreamUpdatedAt": "2026-11-30T07:51:31+00:00",
       "status": "ok",
       "eventCount": 12
@@ -7197,7 +7209,7 @@
     {
       "gameId": "zzz",
       "url": "https://starrailassistant.top/api/v1/activity/zzz.json",
-      "fetchedAt": "2026-12-01T03:10:52+00:00",
+      "fetchedAt": "2026-12-01T03:20:35+00:00",
       "upstreamUpdatedAt": "2026-11-30T07:51:31+00:00",
       "status": "ok",
       "eventCount": 9
@@ -7205,7 +7217,7 @@
     {
       "gameId": "ww",
       "url": "https://starrailassistant.top/api/v1/activity/ww.json",
-      "fetchedAt": "2026-12-01T03:10:52+00:00",
+      "fetchedAt": "2026-12-01T03:20:35+00:00",
       "upstreamUpdatedAt": "2026-11-30T07:51:31+00:00",
       "status": "ok",
       "eventCount": 9
@@ -7213,7 +7225,7 @@
     {
       "gameId": "ak",
       "url": "https://starrailassistant.top/api/v1/activity/ak.json",
-      "fetchedAt": "2026-12-01T03:10:52+00:00",
+      "fetchedAt": "2026-12-01T03:20:35+00:00",
       "upstreamUpdatedAt": "2026-11-30T07:51:31+00:00",
       "status": "ok",
       "eventCount": 2
@@ -7221,7 +7233,7 @@
     {
       "gameId": "end",
       "url": "https://starrailassistant.top/api/v1/activity/end.json",
-      "fetchedAt": "2026-12-01T03:10:52+00:00",
+      "fetchedAt": "2026-12-01T03:20:35+00:00",
       "upstreamUpdatedAt": "2026-11-30T07:51:31+00:00",
       "status": "ok",
       "eventCount": 10
@@ -7229,7 +7241,7 @@
     {
       "gameId": "ba-cn",
       "url": "https://starrailassistant.top/api/v1/activity/ba-cn.json",
-      "fetchedAt": "2026-12-01T03:10:52+00:00",
+      "fetchedAt": "2026-12-01T03:20:35+00:00",
       "upstreamUpdatedAt": "2026-11-30T07:51:31+00:00",
       "status": "ok",
       "eventCount": 2
@@ -7237,7 +7249,7 @@
     {
       "gameId": "ba-jp",
       "url": "https://starrailassistant.top/api/v1/activity/ba-jp.json",
-      "fetchedAt": "2026-12-01T03:10:52+00:00",
+      "fetchedAt": "2026-12-01T03:20:35+00:00",
       "upstreamUpdatedAt": "2026-11-30T07:51:31+00:00",
       "status": "ok",
       "eventCount": 1
@@ -7245,7 +7257,7 @@
     {
       "gameId": "ba-global",
       "url": "https://starrailassistant.top/api/v1/activity/ba-global.json",
-      "fetchedAt": "2026-12-01T03:10:52+00:00",
+      "fetchedAt": "2026-12-01T03:20:35+00:00",
       "upstreamUpdatedAt": "2026-11-30T07:51:31+00:00",
       "status": "ok",
       "eventCount": 1
@@ -7253,7 +7265,7 @@
     {
       "gameId": "xtlr",
       "url": "https://starrailassistant.top/api/v1/activity/xtlr.json",
-      "fetchedAt": "2026-12-01T03:10:52+00:00",
+      "fetchedAt": "2026-12-01T03:20:35+00:00",
       "upstreamUpdatedAt": "2026-11-30T07:51:31+00:00",
       "status": "ok",
       "eventCount": 8
@@ -7261,7 +7273,7 @@
     {
       "gameId": "infinitynikki",
       "url": "https://starrailassistant.top/api/v1/activity/infinitynikki.json",
-      "fetchedAt": "2026-12-01T03:10:52+00:00",
+      "fetchedAt": "2026-12-01T03:20:35+00:00",
       "upstreamUpdatedAt": "2026-11-30T07:51:31+00:00",
       "status": "ok",
       "eventCount": 17
@@ -7269,7 +7281,7 @@
     {
       "gameId": "gf2",
       "url": "https://starrailassistant.top/api/v1/activity/gf2.json",
-      "fetchedAt": "2026-12-01T03:10:52+00:00",
+      "fetchedAt": "2026-12-01T03:20:35+00:00",
       "upstreamUpdatedAt": "2026-11-30T07:51:31+00:00",
       "status": "ok",
       "eventCount": 4
@@ -7277,7 +7289,7 @@
     {
       "gameId": "pgr",
       "url": "https://starrailassistant.top/api/v1/activity/pgr.json",
-      "fetchedAt": "2026-12-01T03:10:52+00:00",
+      "fetchedAt": "2026-12-01T03:20:35+00:00",
       "upstreamUpdatedAt": "2026-11-30T07:51:31+00:00",
       "status": "ok",
       "eventCount": 6
@@ -7285,7 +7297,7 @@
     {
       "gameId": "czn",
       "url": "https://starrailassistant.top/api/v1/activity/czn.json",
-      "fetchedAt": "2026-12-01T03:10:52+00:00",
+      "fetchedAt": "2026-12-01T03:20:35+00:00",
       "upstreamUpdatedAt": "2026-11-30T07:51:31+00:00",
       "status": "ok",
       "eventCount": 15
@@ -7293,7 +7305,7 @@
     {
       "gameId": "bd2",
       "url": "https://starrailassistant.top/api/v1/activity/bd2.json",
-      "fetchedAt": "2026-12-01T03:10:52+00:00",
+      "fetchedAt": "2026-12-01T03:20:35+00:00",
       "upstreamUpdatedAt": "2026-11-30T07:51:31+00:00",
       "status": "ok",
       "eventCount": 11
@@ -7301,7 +7313,7 @@
     {
       "gameId": "nikke",
       "url": "https://starrailassistant.top/api/v1/activity/nikke.json",
-      "fetchedAt": "2026-12-01T03:10:52+00:00",
+      "fetchedAt": "2026-12-01T03:20:35+00:00",
       "upstreamUpdatedAt": "2026-11-30T07:51:31+00:00",
       "status": "ok",
       "eventCount": 6
@@ -7309,7 +7321,7 @@
     {
       "gameId": "hyrz",
       "url": "https://starrailassistant.top/api/v1/activity/hyrz.json",
-      "fetchedAt": "2026-12-01T03:10:52+00:00",
+      "fetchedAt": "2026-12-01T03:20:35+00:00",
       "upstreamUpdatedAt": "2026-11-30T07:51:31+00:00",
       "status": "ok",
       "eventCount": 15
@@ -7322,7 +7334,7 @@
       "fetchedAt": null,
       "upstreamUpdatedAt": null,
       "eventCount": 0,
-      "error": "'list' object has no attribute 'get'"
+      "error": "HTTP Error 500: Internal Server Error"
     },
     {
       "gameId": "ys",
@@ -7332,7 +7344,7 @@
       "fetchedAt": null,
       "upstreamUpdatedAt": null,
       "eventCount": 0,
-      "error": "unsupported response schema"
+      "error": "HTTP Error 500: Internal Server Error"
     },
     {
       "gameId": "sr",
@@ -7342,54 +7354,54 @@
       "fetchedAt": null,
       "upstreamUpdatedAt": null,
       "eventCount": 0,
-      "error": "The read operation timed out"
+      "error": "unsupported response schema"
     },
     {
       "gameId": "fgo",
       "sourceName": "game-schedule",
       "url": "https://gebc.lee-sikaha.cloudns.ch/fgo",
-      "status": "ok",
-      "fetchedAt": "2026-12-01T03:10:52+00:00",
-      "upstreamUpdatedAt": null,
-      "eventCount": 6,
-      "error": null
-    },
-    {
-      "gameId": "ak",
-      "sourceName": "game-schedule",
-      "url": "https://gebc.lee-sikaha.cloudns.ch/ak",
       "status": "stale",
-      "fetchedAt": "2026-12-01T02:13:17+00:00",
+      "fetchedAt": "2026-12-01T03:10:52+00:00",
       "upstreamUpdatedAt": null,
       "eventCount": 6,
       "error": "HTTP Error 500: Internal Server Error"
     },
     {
+      "gameId": "ak",
+      "sourceName": "game-schedule",
+      "url": "https://gebc.lee-sikaha.cloudns.ch/ak",
+      "status": "ok",
+      "fetchedAt": "2026-12-01T03:20:35+00:00",
+      "upstreamUpdatedAt": null,
+      "eventCount": 6,
+      "error": null
+    },
+    {
       "gameId": "ww",
       "sourceName": "game-schedule",
       "url": "https://gebc.lee-sikaha.cloudns.ch/mc",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T03:10:52+00:00",
       "upstreamUpdatedAt": null,
-      "eventCount": 2,
-      "error": null
+      "eventCount": 1,
+      "error": "HTTP Error 500: Internal Server Error"
     },
     {
       "gameId": "pgr",
       "sourceName": "game-schedule",
       "url": "https://gebc.lee-sikaha.cloudns.ch/pns",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T03:10:52+00:00",
       "upstreamUpdatedAt": null,
       "eventCount": 12,
-      "error": null
+      "error": "HTTP Error 500: Internal Server Error"
     },
     {
       "gameId": "ba-cn",
       "sourceName": "game-schedule",
       "url": "https://gebc.lee-sikaha.cloudns.ch/ba",
       "status": "ok",
-      "fetchedAt": "2026-12-01T03:10:52+00:00",
+      "fetchedAt": "2026-12-01T03:20:35+00:00",
       "upstreamUpdatedAt": null,
       "eventCount": 9,
       "error": null
@@ -7399,7 +7411,7 @@
       "sourceName": "game-schedule",
       "url": "https://gebc.lee-sikaha.cloudns.ch/ba-jp",
       "status": "ok",
-      "fetchedAt": "2026-12-01T03:10:52+00:00",
+      "fetchedAt": "2026-12-01T03:20:35+00:00",
       "upstreamUpdatedAt": null,
       "eventCount": 188,
       "error": null
@@ -7409,7 +7421,7 @@
       "sourceName": "game-schedule",
       "url": "https://gebc.lee-sikaha.cloudns.ch/nikke",
       "status": "ok",
-      "fetchedAt": "2026-12-01T03:10:52+00:00",
+      "fetchedAt": "2026-12-01T03:20:35+00:00",
       "upstreamUpdatedAt": null,
       "eventCount": 122,
       "error": null
@@ -7418,11 +7430,11 @@
       "gameId": "snowbreak",
       "sourceName": "game-schedule",
       "url": "https://gebc.lee-sikaha.cloudns.ch/cbjq",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T03:10:52+00:00",
       "upstreamUpdatedAt": null,
       "eventCount": 16,
-      "error": null
+      "error": "HTTP Error 500: Internal Server Error"
     },
     {
       "gameId": "end",
@@ -7432,14 +7444,14 @@
       "fetchedAt": "2026-12-01T02:13:17+00:00",
       "upstreamUpdatedAt": null,
       "eventCount": 5,
-      "error": "The read operation timed out"
+      "error": "HTTP Error 500: Internal Server Error"
     },
     {
       "gameId": "nte",
       "sourceName": "game-schedule",
       "url": "https://gebc.lee-sikaha.cloudns.ch/nte",
       "status": "ok",
-      "fetchedAt": "2026-12-01T03:10:52+00:00",
+      "fetchedAt": "2026-12-01T03:20:35+00:00",
       "upstreamUpdatedAt": null,
       "eventCount": 4,
       "error": null
@@ -7448,18 +7460,18 @@
       "gameId": "zzz",
       "sourceName": "game-schedule",
       "url": "https://gebc.lee-sikaha.cloudns.ch/zzz",
-      "status": "stale",
-      "fetchedAt": "2026-12-01T02:13:17+00:00",
+      "status": "ok",
+      "fetchedAt": "2026-12-01T03:20:35+00:00",
       "upstreamUpdatedAt": null,
-      "eventCount": 8,
-      "error": "HTTP Error 500: Internal Server Error"
+      "eventCount": 14,
+      "error": null
     },
     {
       "gameId": "honkai",
       "sourceName": "Ennead",
       "url": "https://api.ennead.cc/mihoyo/honkai/news/events?lang=zh-cn",
       "status": "ok",
-      "fetchedAt": "2026-12-01T03:10:52+00:00",
+      "fetchedAt": "2026-12-01T03:20:35+00:00",
       "kind": "news"
     }
   ]
