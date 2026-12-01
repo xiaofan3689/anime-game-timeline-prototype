@@ -94,19 +94,6 @@
       "imageUrl": "/assets/character-calls/aru.webp"
     },
     {
-      "id": "eimi",
-      "name": "艾米",
-      "gameId": "ba-cn",
-      "quote": "有没有更高效的战斗方法呢……？",
-      "quoteType": "招募",
-      "sourceName": "SchaleDB · 中文角色资料",
-      "sourceUrl": "https://schaledb.com/student/eimi",
-      "verifiedAt": "2026-12-01",
-      "rank": "C",
-      "artSource": "https://schaledb.com/images/student/portrait/10001.webp",
-      "imageUrl": "/assets/character-calls/eimi.webp"
-    },
-    {
       "id": "haruna",
       "name": "晴奈",
       "gameId": "ba-cn",
@@ -121,29 +108,29 @@
     },
     {
       "id": "venti",
-      "name": "温迪",
       "gameId": "ys",
+      "name": "温迪",
       "quote": "别想逃开喔？",
       "quoteType": "元素爆发·其一",
       "sourceName": "genshin-db · 简中语音",
       "sourceUrl": "https://github.com/theBowja/genshin-db/blob/main/src/data/ChineseSimplified/voiceovers/venti.json",
-      "verifiedAt": "2026-12-01",
-      "rank": "A",
+      "rank": "S",
+      "imageUrl": "/assets/character-calls/venti.webp",
       "artSource": "https://raw.githubusercontent.com/genshindev/api/mistress/assets/images/characters/venti/gacha-splash",
-      "imageUrl": "/assets/character-calls/venti.webp"
+      "verifiedAt": "2026-12-01"
     },
     {
       "id": "hutao",
-      "name": "胡桃",
       "gameId": "ys",
+      "name": "胡桃",
       "quote": "吃饱喝饱，一路走好！",
       "quoteType": "元素爆发·其一",
       "sourceName": "genshin-db · 简中语音",
       "sourceUrl": "https://github.com/theBowja/genshin-db/blob/main/src/data/ChineseSimplified/voiceovers/hutao.json",
-      "verifiedAt": "2026-12-01",
-      "rank": "B",
+      "rank": "S",
+      "imageUrl": "/assets/character-calls/hutao.webp",
       "artSource": "https://raw.githubusercontent.com/genshindev/api/mistress/assets/images/characters/hu-tao/gacha-splash",
-      "imageUrl": "/assets/character-calls/hutao.webp"
+      "verifiedAt": "2026-12-01"
     },
     {
       "id": "nahida",

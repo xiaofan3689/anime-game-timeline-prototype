@@ -137,7 +137,7 @@
     }
   ],
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T15:54:53+00:00",
+  "generatedAt": "2026-12-01T02:13:17+00:00",
   "games": [
     {
       "id": "ys",
@@ -224,7 +224,7 @@
       ],
       "previousVersionAt": null,
       "updateReferenceAt": null,
-      "preDownloadAt": null,
+      "preDownloadAt": "2026-12-01T09:00:00+08:00",
       "officialUrl": "https://zzz.mihoyo.com",
       "previewRecapUrl": "https://www.bilibili.com/opus/1272753926875119625",
       "syncWithSra": true
@@ -560,7 +560,8 @@
       "preDownloadAt": null,
       "officialUrl": null,
       "previewRecapUrl": null,
-      "syncWithSra": false
+      "syncWithSra": false,
+      "dataMaintenance": "manual"
     },
     {
       "id": "snowbreak",
@@ -590,7 +591,8 @@
       "preDownloadAt": "2026-11-24T15:00:00+08:00",
       "officialUrl": "https://azurpromilia.manjuu.com/",
       "previewRecapUrl": "https://www.bilibili.com/opus/1272768482539208721",
-      "syncWithSra": false
+      "syncWithSra": false,
+      "dataMaintenance": "manual"
     },
     {
       "id": "sliver",
@@ -612,7 +614,8 @@
       "preDownloadAt": null,
       "officialUrl": "https://fcupload.happyelements.com",
       "previewRecapUrl": null,
-      "syncWithSra": false
+      "syncWithSra": false,
+      "dataMaintenance": "manual"
     },
     {
       "id": "planet",
@@ -633,10 +636,11 @@
       ],
       "previousVersionAt": null,
       "updateReferenceAt": null,
-      "preDownloadAt": "2026-12-01T12:00:00+08:00",
+      "preDownloadAt": "2026-12-01T09:00:00+08:00",
       "officialUrl": "https://planet.mihoyo.com/",
       "previewRecapUrl": "https://www.bilibili.com/opus/1265702823245381637",
-      "syncWithSra": true
+      "syncWithSra": true,
+      "dataMaintenance": "manual"
     },
     {
       "id": "shuilingmiao",
@@ -658,7 +662,8 @@
       "preDownloadAt": "2026-11-25T12:00:00+08:00",
       "officialUrl": "https://www.shuilingmiao.com",
       "previewRecapUrl": null,
-      "syncWithSra": false
+      "syncWithSra": false,
+      "dataMaintenance": "manual"
     },
     {
       "id": "hna",
@@ -680,7 +685,8 @@
       "preDownloadAt": "2026-11-23T12:00:00+08:00",
       "officialUrl": "https://yyjl.mihoyo.com",
       "previewRecapUrl": null,
-      "syncWithSra": false
+      "syncWithSra": false,
+      "dataMaintenance": "manual"
     },
     {
       "id": "ananta",
@@ -702,7 +708,8 @@
       "preDownloadAt": null,
       "officialUrl": null,
       "previewRecapUrl": null,
-      "syncWithSra": false
+      "syncWithSra": false,
+      "dataMaintenance": "manual"
     }
   ],
   "events": [
@@ -3455,18 +3462,6 @@
       "imageUrl": "//cdnimg-v2.gamekee.com/wiki2.0/pro/1253/images/w_685/h_292/4408/2026/5/22/74582691mqp26ezz.jpg"
     },
     {
-      "id": "6f768794748adbb6f014",
-      "gameId": "ba-jp",
-      "title": "指名手配2倍",
-      "startAt": "2026-06-23T19:00:00+08:00",
-      "endAt": "2026-06-30T19:00:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://www.gamekee.com/ba/709955.html",
-      "imageUrl": "//cdnimg-v2.gamekee.com/wiki2.0/pro/50580/images/w_1920/h_1080/492704/2026/5/23/12933441mqqawsqg.webp"
-    },
-    {
       "id": "8f4d6bd1ab99febeaa61",
       "gameId": "ba-jp",
       "title": "【活动】「岚过天晴」",
@@ -3633,18 +3628,6 @@
       "sourceName": "game-schedule",
       "sourceUrl": "https://www.gamekee.com/nikke/712582.html",
       "imageUrl": "//cdnimg-v2.gamekee.com/wiki2.0/pro/1253/images/w_538/h_187/4408/2026/6/13/98724626mrindcu9.jpg"
-    },
-    {
-      "id": "28f6ab841e4f153f4b63",
-      "gameId": "ba-jp",
-      "title": "困难任务2倍",
-      "startAt": "2026-07-14T19:00:00+08:00",
-      "endAt": "2026-07-21T19:00:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://www.gamekee.com/ba/709955.html",
-      "imageUrl": "//cdnimg-v2.gamekee.com/wiki2.0/pro/50580/images/w_1920/h_1080/492704/2026/5/23/47507952mqqayiei.webp"
     },
     {
       "id": "2094cf309989b550b81b",
@@ -4019,18 +4002,6 @@
       "imageUrl": "//cdnimg-v2.gamekee.com/wiki2.0/pro/1253/images/w_473/h_154/4408/2026/8/10/57796680mtuzgiz8.jpg"
     },
     {
-      "id": "a76516d117088428914e",
-      "gameId": "ba-jp",
-      "title": "经验值2倍",
-      "startAt": "2026-09-04T19:00:00+08:00",
-      "endAt": "2026-09-06T19:00:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://www.gamekee.com/ba/718469.html",
-      "imageUrl": "//cdnimg-v2.gamekee.com/wiki2.0/pro/829/images/w_1920/h_1080/492704/2026/7/25/70993920mt8ggg7t.webp"
-    },
-    {
       "id": "3fec742bd718042e95fc",
       "gameId": "ba-jp",
       "title": "困难任务掉落2倍",
@@ -4367,42 +4338,6 @@
       "imageUrl": "https://bbs-upload.tajiduo.com/20261014/10100006/6U4AG9EJKTNOVH9H71K20BE7BCOFOALT.jpeg"
     },
     {
-      "id": "021d330f2984c4dc5091",
-      "gameId": "ak",
-      "title": "一、【明日方舟×国家图书馆】，「恒远津梁」限时活动开启",
-      "startAt": "2026-10-16T16:00:00+08:00",
-      "endAt": "2026-10-30T03:59:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/ak",
-      "imageUrl": "https://web.hycdn.cn/announce/images/20261008/e493ee34fe5d994546ee11d40ee56ccd.JPG"
-    },
-    {
-      "id": "935ed14daf5f0878e86a",
-      "gameId": "ak",
-      "title": "三、【明日方舟×国家图书馆】，新装限时上架",
-      "startAt": "2026-10-16T16:00:00+08:00",
-      "endAt": "2026-11-06T03:59:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/ak",
-      "imageUrl": "https://web.hycdn.cn/announce/images/20261021/3be0efb7f9c52c3ff7b777fd4b57d9c8.jpg"
-    },
-    {
-      "id": "6e32d324d66047b24c3f",
-      "gameId": "ak",
-      "title": "二、【明日方舟×国家图书馆】，组合包限时上架",
-      "startAt": "2026-10-16T16:00:00+08:00",
-      "endAt": "2026-11-06T03:59:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/ak",
-      "imageUrl": "https://web.hycdn.cn/announce/images/20261008/1a8259ede784619b266e01186e1e3e06.JPG"
-    },
-    {
       "id": "9baa41672bfc8459d843",
       "gameId": "sr",
       "title": "虚构叙事•取象为文",
@@ -4442,18 +4377,6 @@
       "sourceName": "人工录入",
       "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/zzz",
       "imageUrl": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/10/16/313b01a985b6a742c300528834d608c9_4921857407890368250_transformed.png"
-    },
-    {
-      "id": "263a8b33f16348c03ba5",
-      "gameId": "zzz",
-      "title": "「怪奇诡屋惊魂记」活动说明",
-      "startAt": "2026-10-20T14:30:00+08:00",
-      "endAt": "2026-11-30T03:59:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/zzz",
-      "imageUrl": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/10/16/90af377a70f0b1cb49660c4055093c6d_5768542422538709813_transformed.png"
     },
     {
       "id": "992c8b07293c735d9685",
@@ -4567,54 +4490,6 @@
       "sourceName": "人工录入",
       "sourceUrl": "",
       "imageUrl": "/assets/games/azurpro/ScreenShot_2026-11-20_234131_533.png"
-    },
-    {
-      "id": "eeb28646003565062737",
-      "gameId": "ak",
-      "title": "五、复刻时装限时上架",
-      "startAt": "2026-10-24T04:00:00+08:00",
-      "endAt": "2026-11-21T03:59:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/ak",
-      "imageUrl": "https://web.hycdn.cn/announce/images/20261008/6ad9824105c1761c2668e60d8c281ba9.JPG"
-    },
-    {
-      "id": "1f58fbdf84ed68496135",
-      "gameId": "ak",
-      "title": "六、【罗德岛风尚回顾】限时开启",
-      "startAt": "2026-10-24T04:00:00+08:00",
-      "endAt": "2026-11-21T03:59:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/ak",
-      "imageUrl": "https://web.hycdn.cn/announce/images/20261008/9fdb67c6667984ea4fa1be6633cdc4af.JPG"
-    },
-    {
-      "id": "28c9ea8739ceae5ea4a3",
-      "gameId": "ak",
-      "title": "五、2026「感谢庆典」，感谢庆典特别招募活动开启",
-      "startAt": "2026-10-24T21:30:00+08:00",
-      "endAt": "2026-12-02T03:59:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/ak",
-      "imageUrl": "https://web.hycdn.cn/announce/images/20261023/49ab64490b4d3e24773fcfd028f8e55e.jpg"
-    },
-    {
-      "id": "b697877c8940c655da79",
-      "gameId": "ak",
-      "title": "六、2026「感谢庆典」，前瞻签到活动开启",
-      "startAt": "2026-10-24T21:30:00+08:00",
-      "endAt": "2026-11-03T03:59:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/ak",
-      "imageUrl": "https://web.hycdn.cn/announce/images/20261023/9a4b1aac4203343a79c3f2df9b332deb.jpg"
     },
     {
       "recurring": false,
@@ -4841,102 +4716,6 @@
       "sourceName": "game-schedule",
       "sourceUrl": "https://www.tajiduo.com/bbs/index.html#/post?postId=526328",
       "imageUrl": "https://bbs-upload.tajiduo.com/20261029/10100006/M6MPO0DIV1QR8QJO74122MKMOH83FOBR.jpeg"
-    },
-    {
-      "id": "61f667c9d9ff93cd9753",
-      "gameId": "ak",
-      "title": "三、2026「感谢庆典」，特别登录活动开启",
-      "startAt": "2026-11-01T12:00:00+08:00",
-      "endAt": "2026-11-15T03:59:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/ak",
-      "imageUrl": "https://web.hycdn.cn/announce/images/20261023/8de44c293657ca776297bb31453442a1.JPG"
-    },
-    {
-      "id": "9ff49949568326476f74",
-      "gameId": "ak",
-      "title": "九、2026「感谢庆典」，【塞梦珂城许愿墙】活动开启",
-      "startAt": "2026-11-01T12:00:00+08:00",
-      "endAt": "2026-11-15T03:59:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/ak",
-      "imageUrl": "https://web.hycdn.cn/announce/images/20261023/4cd521201b0c35ca67fa8359ca00816b.JPG"
-    },
-    {
-      "id": "81d5512550b62e8ecb61",
-      "gameId": "ak",
-      "title": "二、【限定寻访·庆典】系列，【将雪投火】限定寻访开启",
-      "startAt": "2026-11-01T12:00:00+08:00",
-      "endAt": "2026-11-15T03:59:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/ak",
-      "imageUrl": "https://web.hycdn.cn/announce/images/20261023/f3f6f2b93639a9bbf893eddf73a823b7.JPG"
-    },
-    {
-      "id": "76645734cd61a460ca4c",
-      "gameId": "ak",
-      "title": "八、2026「感谢庆典」，限时签到活动开启",
-      "startAt": "2026-11-01T12:00:00+08:00",
-      "endAt": "2026-11-15T03:59:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/ak",
-      "imageUrl": "https://web.hycdn.cn/announce/images/20261023/322417d9fed51c94eb0b6a938fa30ace.JPG"
-    },
-    {
-      "id": "061d3b8340a27f7c716a",
-      "gameId": "ak",
-      "title": "十三、2026「感谢庆典」，复刻时装限时上架",
-      "startAt": "2026-11-01T12:00:00+08:00",
-      "endAt": "2026-11-29T03:59:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/ak",
-      "imageUrl": "https://web.hycdn.cn/announce/images/20261023/95c73f0f9968ce32d7c4b34a31f2ae54.JPG"
-    },
-    {
-      "id": "8d4555f0087cdf2f046a",
-      "gameId": "ak",
-      "title": "十二、2026「感谢庆典」，主题场景复刻",
-      "startAt": "2026-11-01T12:00:00+08:00",
-      "endAt": "2026-11-29T03:59:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/ak",
-      "imageUrl": "https://web.hycdn.cn/announce/images/20261023/82f671acdd3680ececf4ff529f1d6a57.JPG"
-    },
-    {
-      "id": "02f8e03a92cd30e982a7",
-      "gameId": "ak",
-      "title": "十二、2026「感谢庆典」，新装限时上架",
-      "startAt": "2026-11-01T12:00:00+08:00",
-      "endAt": "2026-11-29T03:59:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/ak",
-      "imageUrl": "https://web.hycdn.cn/announce/images/20261023/d31463ae9896546417ad095dbda59cea.JPG"
-    },
-    {
-      "id": "2befb7a1d49aecf2116e",
-      "gameId": "ak",
-      "title": "四、2026「感谢庆典」，限定寻访每日赠送",
-      "startAt": "2026-11-01T12:00:00+08:00",
-      "endAt": "2026-11-15T03:59:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/ak",
-      "imageUrl": "https://web.hycdn.cn/announce/images/20261023/d98a6fbb3b0a90466ba5662a650feac2.JPG"
     },
     {
       "id": "1f900b79b27a2deb07e7",
@@ -5268,42 +5047,6 @@
       "imageUrl": "https://data.akedata.wiki/public/images/assets/beyond/dynamicassets/gameplay/ui/sprites/activity/activity_tab_bg_contingency_new.png"
     },
     {
-      "id": "6807ff2592b878661182",
-      "gameId": "end",
-      "title": "归野",
-      "startAt": "2026-11-05T12:00:00+08:00",
-      "endAt": "2026-11-25T06:00:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://fz.wiki/wiki/%E6%B4%BB%E5%8A%A8/%E5%BD%92%E9%87%8E",
-      "imageUrl": "https://assets.fz.wiki/27a62342d7861270/7980e132aa0917b0.png"
-    },
-    {
-      "id": "f64e6da3f625a5874652",
-      "gameId": "end",
-      "title": "明河",
-      "startAt": "2026-11-05T12:00:00+08:00",
-      "endAt": "2026-11-25T06:00:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://fz.wiki/wiki/%E6%B4%BB%E5%8A%A8/%E4%BD%9C%E6%88%98%E6%BC%94%E7%BB%83%C2%B7%E6%98%8E%E6%B2%B3",
-      "imageUrl": "https://assets.fz.wiki/27a62342d7861270/e659b3da7d08a386.png"
-    },
-    {
-      "id": "5a3585314c922109affc",
-      "gameId": "end",
-      "title": "星河共我",
-      "startAt": "2026-11-05T12:00:00+08:00",
-      "endAt": "2026-11-25T06:00:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://fz.wiki/wiki/%E6%B4%BB%E5%8A%A8/%E6%98%9F%E6%B2%B3%E5%85%B1%E6%88%91%E7%AD%BE%E5%88%B0",
-      "imageUrl": "https://assets.fz.wiki/27a62342d7861270/b731f48a809a5b4f.png"
-    },
-    {
       "id": "288dfbf72f69a5953c85",
       "gameId": "pgr",
       "title": "【流光抛诸寰宇】诸星迷寂-BOSS挑战",
@@ -5364,30 +5107,6 @@
       "imageUrl": ""
     },
     {
-      "id": "c899154bef14d3877194",
-      "gameId": "ak",
-      "title": "三、2026「感谢庆典」，卫戍时装回顾展限时开启",
-      "startAt": "2026-11-08T16:00:00+08:00",
-      "endAt": "2026-11-22T03:59:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/ak",
-      "imageUrl": "https://web.hycdn.cn/announce/images/20261023/3af4e5c9e21b073107a81749d27eb1ba.JPG"
-    },
-    {
-      "id": "8b6c65cecf695a6101f6",
-      "gameId": "ak",
-      "title": "二、2026「感谢庆典」，【卫戍寻访】开启",
-      "startAt": "2026-11-08T16:00:00+08:00",
-      "endAt": "2026-12-02T03:59:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/ak",
-      "imageUrl": "https://web.hycdn.cn/announce/images/20261023/585b05a9a766aa554c10b5ceb831dce9.JPG"
-    },
-    {
       "id": "49bdd9a5a1dfdcd1eb71",
       "gameId": "nte",
       "title": "像素溢出",
@@ -5398,18 +5117,6 @@
       "sourceName": "SRA 社区整理",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/nte.json",
       "imageUrl": ""
-    },
-    {
-      "id": "4007e17fa4f79287adf1",
-      "gameId": "zzz",
-      "title": "「跛脚乌鸦奇踪记」活动说明",
-      "startAt": "2026-11-09T14:15:00+08:00",
-      "endAt": "2026-11-30T03:59:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/zzz",
-      "imageUrl": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/11/06/9cc4f934f6ffda939a80c2fc70769e47_885571584667886245_transformed.png"
     },
     {
       "recurring": false,
@@ -5468,6 +5175,18 @@
       "sourceName": "game-schedule",
       "sourceUrl": "https://www.gamekee.com/ba/725953.html",
       "imageUrl": "//cdnimg-v2.gamekee.com/wiki2.0/pro/829/images/w_1400/h_787/1609130/2026/9/27/75911274mvqfyyg7.webp"
+    },
+    {
+      "id": "7d6524105b2c980c9c51",
+      "gameId": "ba-jp",
+      "title": "「谁的艺术～伪饰之画与美学的去向～」",
+      "startAt": "2026-11-11T02:00:00+08:00",
+      "endAt": "2026-11-25T02:00:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://www.gamekee.com/ba/728425.html",
+      "imageUrl": "//cdnimg-v2.gamekee.com/wiki2.0/pro/829/images/w_1280/h_720/1609130/2026/10/10/85676152mwaj6g7p.webp"
     },
     {
       "id": "ea661fa9dd3918dd0908",
@@ -5631,30 +5350,6 @@
       "imageUrl": ""
     },
     {
-      "id": "b85327f140b0d6ab0a56",
-      "gameId": "ak",
-      "title": "五、2026「感谢庆典」，补给签到活动开启",
-      "startAt": "2026-11-12T04:00:00+08:00",
-      "endAt": "2026-11-22T03:59:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/ak",
-      "imageUrl": "https://web.hycdn.cn/announce/images/20261023/1d5d92a5da02fbf909f8e80a3d540721.JPG"
-    },
-    {
-      "id": "f2ac07597b976556d320",
-      "gameId": "ak",
-      "title": "六、2026「感谢庆典」，中坚甄选开启",
-      "startAt": "2026-11-12T04:00:00+08:00",
-      "endAt": "2026-11-26T03:59:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/ak",
-      "imageUrl": "https://web.hycdn.cn/announce/images/20261023/1017f27e7bf79f46491b0ce44b6a8fd5.JPG"
-    },
-    {
       "id": "07875c81b170d9328da9",
       "gameId": "pgr",
       "title": "【流光抛诸寰宇】「伴航补给」研发",
@@ -5778,30 +5473,6 @@
       "imageUrl": ""
     },
     {
-      "id": "496f22a96b5953f70954",
-      "gameId": "fgo",
-      "title": "「冠位戴冠战：Archer」开幕！",
-      "startAt": "2026-11-13T04:00:00+08:00",
-      "endAt": "2026-11-20T13:59:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://game.bilibili.com/fgo/news.html#!news/1/1/18578",
-      "imageUrl": "//i0.hdslb.com/bfs/game/6bf5ace5e7662c5860091e19832d8d6484a64ad1.png"
-    },
-    {
-      "id": "8e9b78391080983e00b6",
-      "gameId": "fgo",
-      "title": "【限时】赠送使用「Fate/Grand Order 藤丸立香想不明白」Season4主视觉图的纪念概念礼装！",
-      "startAt": "2026-11-13T04:00:00+08:00",
-      "endAt": "2026-11-21T03:59:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://game.bilibili.com/fgo/news.html#!news/1/1/18579",
-      "imageUrl": "//i0.hdslb.com/bfs/game/ac7d3c73b46a692a54c4b78a369c0cc7f9047abd.png"
-    },
-    {
       "id": "fcfce454b06d452e9351",
       "gameId": "hyrz",
       "title": "川木：囚壳旧梦",
@@ -5874,18 +5545,6 @@
       "imageUrl": "https://i0.hdslb.com/bfs/new_dyn/6bf41f266d388cf9ce9825b34bfb31e13546636978489848.jpg"
     },
     {
-      "id": "d6ff2e87647807885bb0",
-      "gameId": "zzz",
-      "title": "「修复吧！漂流画集」活动说明",
-      "startAt": "2026-11-13T12:00:00+08:00",
-      "endAt": "2026-11-30T03:59:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/zzz",
-      "imageUrl": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/11/06/db16607ea8b2857d2dacc5d54c300f0e_4135571639973225237_transformed.jpg"
-    },
-    {
       "id": "70cc93e28b89be63613d",
       "gameId": "xtlr",
       "title": "「灾变防线」",
@@ -5896,30 +5555,6 @@
       "sourceName": "SRA 社区整理",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/xtlr.json",
       "imageUrl": "https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/11/11/4KlhQ-Je.jpg"
-    },
-    {
-      "id": "b9b048461ffbfaf49cc5",
-      "gameId": "ak",
-      "title": "七、【联合行动】特选干员定向寻访开启",
-      "startAt": "2026-11-15T16:00:00+08:00",
-      "endAt": "2026-11-29T03:59:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/ak",
-      "imageUrl": "https://web.hycdn.cn/announce/images/20261023/2a8e7099991b20c2b686f80bc9197cdc.JPG"
-    },
-    {
-      "id": "54a40bbbfda99f8477d0",
-      "gameId": "fgo",
-      "title": "11月16日（周一），上线3700日纪念活动！",
-      "startAt": "2026-11-16T04:00:00+08:00",
-      "endAt": "2026-11-17T03:59:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://game.bilibili.com/fgo/news.html#!news/1/1/18580",
-      "imageUrl": "//i0.hdslb.com/bfs/game/c909dacddcae7dc6941a1323a7a48ae7b7b83c42.png"
     },
     {
       "id": "6c10f6bf1662ef4d7af0",
@@ -5958,18 +5593,6 @@
       "imageUrl": ""
     },
     {
-      "id": "0dcf0b409f390a4c0f4d",
-      "gameId": "ak",
-      "title": "八、复刻时装限时上架",
-      "startAt": "2026-11-16T16:00:00+08:00",
-      "endAt": "2026-11-30T03:59:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/ak",
-      "imageUrl": "https://web.hycdn.cn/announce/images/20261023/b4982a6ec2df29f9d60576ec8f1240bc.JPG"
-    },
-    {
       "id": "c1f56fb1f837ebbadb70",
       "gameId": "nikke",
       "title": "【网页活动】四周年数据总结",
@@ -6004,30 +5627,6 @@
       "sourceName": "SRA 社区整理",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/xtlr.json",
       "imageUrl": "https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/11/16/JyYuhOqM.jpg"
-    },
-    {
-      "id": "1367efc6c1fbca7958e6",
-      "gameId": "fgo",
-      "title": "【限时】「Final Order Project『第2部 终章』即将到来！第2部回顾纪念活动 ～奏章I篇～」举办！",
-      "startAt": "2026-11-17T19:00:00+08:00",
-      "endAt": "2026-11-24T13:59:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://game.bilibili.com/fgo/news.html#!news/1/1/18581",
-      "imageUrl": "//i0.hdslb.com/bfs/game/aec4b04fc05e61d5294a5554ef61aaa1ae454434.png"
-    },
-    {
-      "id": "0e4ac3db204d25e0e318",
-      "gameId": "fgo",
-      "title": "【限时】『Fate/Grand Order「Road to 终章」奏章I篇纪念 美杜莎（Saber）推荐召唤』！",
-      "startAt": "2026-11-17T19:00:00+08:00",
-      "endAt": "2026-11-24T13:59:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://game.bilibili.com/fgo/news.html#!news/1/1/18582",
-      "imageUrl": "//i0.hdslb.com/bfs/game/a0c51482a53a979c3db38a0788d1e14780b41d91.png"
     },
     {
       "id": "767a0cb20d460107e983",
@@ -6086,6 +5685,18 @@
       "sourceName": "人工录入",
       "sourceUrl": "https://yh.wanmei.com/m/news/gamebroad/20261118/265103.html",
       "imageUrl": "https://yh.wanmei.com/resources/jpg/20261118/11432ed6309180de4271910df88ef238d096.jpg"
+    },
+    {
+      "id": "25a9827a9ae2326d1562",
+      "gameId": "nikke",
+      "title": "【支线】SKY ON THE ROCK﻿",
+      "startAt": "2026-11-18T16:00:00+08:00",
+      "endAt": "2026-12-02T16:00:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://www.gamekee.com/nikke/729331.html",
+      "imageUrl": "//cdnimg-v2.gamekee.com/wiki2.0/pro/1253/images/w_452/h_146/4408/2026/10/20/70078577mwou4f9i.jpg"
     },
     {
       "id": "f1bacff13fa2aa6f8e80",
@@ -6278,42 +5889,6 @@
       "imageUrl": "/assets/games/azurpro/ScreenShot_2026-11-20_234236_875.png"
     },
     {
-      "id": "f50066fe8ce7870bd967",
-      "gameId": "fgo",
-      "title": "【限时】「哈贝特洛特友情点推荐召唤」！",
-      "startAt": "2026-11-21T04:00:00+08:00",
-      "endAt": "2026-11-28T13:59:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://game.bilibili.com/fgo/news.html#!news/1/1/18606",
-      "imageUrl": "//i0.hdslb.com/bfs/game/1c95c2b9b7a50628fdc0ebdea98fb1a48582e567.png"
-    },
-    {
-      "id": "d6127b1e017b5d5299ca",
-      "gameId": "fgo",
-      "title": "【限时】『「冠位戴冠战：Rider」&「冠位戴冠战：Assassin」推荐召唤』！",
-      "startAt": "2026-11-21T04:00:00+08:00",
-      "endAt": "2026-11-28T13:59:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://game.bilibili.com/fgo/news.html#!news/1/1/18604",
-      "imageUrl": "//i0.hdslb.com/bfs/game/f0a641e644bd7e8a572cac8fbdf72385bbe78baf.png"
-    },
-    {
-      "id": "2e2a6c1686160d85eed7",
-      "gameId": "fgo",
-      "title": "【限时】『「冠位戴冠战：Rider」&「冠位戴冠战：Assassin」风暴罐消耗0！纪念活动』！",
-      "startAt": "2026-11-21T04:00:00+08:00",
-      "endAt": "2026-11-28T13:59:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://game.bilibili.com/fgo/news.html#!news/1/1/18605",
-      "imageUrl": "//i0.hdslb.com/bfs/game/27cfd3a55b08f6a9db0f227b01a4ba1a41fc3f4c.png"
-    },
-    {
       "id": "df15bc43758d99f8cec5",
       "gameId": "gf2",
       "title": "「情报补给」",
@@ -6336,6 +5911,18 @@
       "sourceName": "SRA 社区整理",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/ys.json",
       "imageUrl": "https://sdk.hoyoverse.com/upload/ann/2024/08/15/2c3f0ca243a83f671d8d2b108975ebae_7938319715510221941.jpg"
+    },
+    {
+      "id": "2c21f542a7c47b23b82e",
+      "gameId": "zzz",
+      "title": "养成指南上新丨挽昼&知更鸟养成材料预告",
+      "startAt": "2026-11-21T13:00:00+08:00",
+      "endAt": "2026-12-01T23:59:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/zzz",
+      "imageUrl": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/11/20/2acfe5862fb401410c1f567b2282ae3e_4436943761745102270_transformed.jpg"
     },
     {
       "id": "0099c1e16e20b4be003e",
@@ -6386,6 +5973,42 @@
       "imageUrl": "https://i0.hdslb.com/bfs/new_dyn/234306c260be1c80654431efe81c6ce81340190821.png"
     },
     {
+      "id": "e55d67753a60692a6025",
+      "gameId": "fgo",
+      "title": "【限时】『Fate/Grand Order「Road to 终章」奏章II篇纪念 岩窟王 基督山推荐召唤』！",
+      "startAt": "2026-11-24T04:00:00+08:00",
+      "endAt": "2026-12-01T13:59:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://game.bilibili.com/fgo/news.html#!news/1/1/18621",
+      "imageUrl": "//i0.hdslb.com/bfs/game/22e3d3396aedee0536b17f8a71261109c8bb6912.png"
+    },
+    {
+      "id": "e098eb778743fa7e5aa2",
+      "gameId": "fgo",
+      "title": "【限时】『「冠位戴冠战：Caster」开幕前夕纪念活动』举办！",
+      "startAt": "2026-11-24T04:00:00+08:00",
+      "endAt": "2026-12-10T13:59:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://game.bilibili.com/fgo/news.html#!news/1/1/18622",
+      "imageUrl": "//i0.hdslb.com/bfs/game/be6334c81088a2b16bf05559e197643dbdcd19a8.png"
+    },
+    {
+      "id": "f26ae878ff26bf5e5f55",
+      "gameId": "fgo",
+      "title": "【限时】『「冠位戴冠战：Caster」推荐召唤』！",
+      "startAt": "2026-11-24T04:00:00+08:00",
+      "endAt": "2026-12-10T13:59:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://game.bilibili.com/fgo/news.html#!news/1/1/18623",
+      "imageUrl": "//i0.hdslb.com/bfs/game/1a573ad492412724cf688cf6c08450a9658d577d.png"
+    },
+    {
       "id": "8a35bac724abcb4502ca",
       "gameId": "ba-global",
       "title": "瘟疫危机～奇迹的松饼～-复刻-",
@@ -6420,6 +6043,18 @@
       "sourceName": "SRA 社区整理",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/hyrz.json",
       "imageUrl": ""
+    },
+    {
+      "id": "ff200cc66867bdec5fd1",
+      "gameId": "ba-jp",
+      "title": "日程表、学园交流会2倍",
+      "startAt": "2026-11-24T19:00:00+08:00",
+      "endAt": "2026-12-01T19:00:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://www.gamekee.com/ba/730766.html",
+      "imageUrl": "//cdnimg-v2.gamekee.com/wiki2.0/pro/829/images/w_1920/h_1080/492704/2026/10/24/38974229mwuqbtzf.webp"
     },
     {
       "id": "415ed28b7be7bc447ba3",
@@ -6479,7 +6114,7 @@
       "gameId": "end",
       "title": "烟火生缘",
       "startAt": "2026-11-25T06:00:00+08:00",
-      "endAt": "2031-11-20T07:18:00+08:00",
+      "endAt": "2031-12-01T02:13:00+08:00",
       "category": "活动",
       "sourceType": "community",
       "sourceName": "game-schedule",
@@ -6497,6 +6132,30 @@
       "sourceName": "SRA 社区整理",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/end.json",
       "imageUrl": "https://data.akedata.wiki/public/images/assets/beyond/dynamicassets/gameplay/ui/sprites/activity/activity_tab_character_trial_sweetpie.png"
+    },
+    {
+      "id": "9b7c6ab3917829806e1f",
+      "gameId": "end",
+      "title": "小刻",
+      "startAt": "2026-11-25T07:00:00+08:00",
+      "endAt": "2026-12-23T12:00:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://fz.wiki/wiki/%E6%B4%BB%E5%8A%A8/%E4%BD%9C%E6%88%98%E6%BC%94%E7%BB%83%C2%B7%E5%B0%8F%E5%88%BB",
+      "imageUrl": "https://assets.fz.wiki/27a62342d7861270/74be05c32bf87cdf.png"
+    },
+    {
+      "id": "0a73fb137102298e078b",
+      "gameId": "end",
+      "title": "漫野探奇",
+      "startAt": "2026-11-25T07:00:00+08:00",
+      "endAt": "2026-12-23T12:00:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://fz.wiki/wiki/%E6%B4%BB%E5%8A%A8/%E6%BC%AB%E9%87%8E%E6%8E%A2%E5%A5%87%E7%AD%BE%E5%88%B0",
+      "imageUrl": "https://assets.fz.wiki/27a62342d7861270/fa44063a63528fb9.png"
     },
     {
       "id": "9dc979e55febec585298",
@@ -6591,6 +6250,18 @@
       "sourceName": "人工录入",
       "sourceUrl": "",
       "imageUrl": ""
+    },
+    {
+      "id": "112e53605690d6e90f71",
+      "gameId": "ba-jp",
+      "title": "制约解除决战“可库玛”举办",
+      "startAt": "2026-11-26T02:00:00+08:00",
+      "endAt": "2026-12-22T19:00:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://www.gamekee.com/ba/730766.html",
+      "imageUrl": "//cdnimg-v2.gamekee.com/wiki2.0/pro/829/images/w_1920/h_1080/492704/2026/10/24/17923490mwuqa4y5.webp"
     },
     {
       "id": "973a6c7ea40402bf54ac",
@@ -6783,6 +6454,18 @@
       "sourceName": "SRA 社区整理",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/hyrz.json",
       "imageUrl": ""
+    },
+    {
+      "id": "9258a5f8fc1ca7db47cd",
+      "gameId": "nte",
+      "title": "轨外之境「云集环线」特别路线即将开启",
+      "startAt": "2026-11-27T05:00:00+08:00",
+      "endAt": "2026-12-11T04:59:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://www.tajiduo.com/bbs/index.html#/post?postId=547527",
+      "imageUrl": "https://bbs-upload.tajiduo.com/20261125/10100006/TFCJQMVVUHFKDVJVSKHVR2OIFR7IGSA5.jpeg"
     },
     {
       "id": "c2775822cdffbb7b1c61",
@@ -6989,9 +6672,21 @@
       "imageUrl": ""
     },
     {
-      "id": "b3c372c9f72c0a309628",
+      "id": "4e06af01de61379efba9",
+      "gameId": "zzz",
+      "title": "新品情报丨《绝区零》2026 FES周边线上开售",
+      "startAt": "2026-11-27T12:30:00+08:00",
+      "endAt": "2026-12-24T23:59:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/zzz",
+      "imageUrl": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/11/27/06c4f3408e3fbd8d1548b355cddaa57f_7395173168609404804_transformed.jpg"
+    },
+    {
+      "id": "9a4121c1f7c4fd05dd58",
       "gameId": "ba-cn",
-      "title": "【预告】无限制决战：赛特之怒 • 特殊装",
+      "title": "【预告】无限制决战：赛特之怒•特殊装甲",
       "startAt": "2026-11-27T14:00:00+08:00",
       "endAt": "2026-12-17T03:59:00+08:00",
       "category": "活动",
@@ -7013,6 +6708,78 @@
       "imageUrl": "https://i0.hdslb.com/bfs/new_dyn/13e21e998566cef8e41f4ae287c17fc11340190821.jpg"
     },
     {
+      "id": "603096942b998c6781a4",
+      "gameId": "zzz",
+      "title": "3.4版本「长日终尽」预下载开启&更新通知",
+      "startAt": "2026-11-30T12:00:00+08:00",
+      "endAt": "2026-12-02T05:50:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/zzz",
+      "imageUrl": "https://sdk-webstatic.mihoyo.com/upload/ann/2025/06/24/19801cb9a85a8478b69fcfd097561b78_4252419515632946645.gif"
+    },
+    {
+      "id": "cf935fea357204952e9b",
+      "gameId": "zzz",
+      "title": "3.4版本限时频段",
+      "startAt": "2026-11-30T12:10:00+08:00",
+      "endAt": "2027-01-12T14:59:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/zzz",
+      "imageUrl": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/11/18/b37fd809097eae961219fd7e1431b039_637600861530154627_transformed.jpg"
+    },
+    {
+      "id": "41bfb0cf0d779a695609",
+      "gameId": "zzz",
+      "title": "「点映返礼」活动说明",
+      "startAt": "2026-11-30T14:00:00+08:00",
+      "endAt": "2027-01-13T05:59:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/zzz",
+      "imageUrl": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/11/30/39d650d57005f446904098e4efc63443_8562958246357934451_transformed.png"
+    },
+    {
+      "id": "afa4dfddc9fe8db1af3e",
+      "gameId": "zzz",
+      "title": "3.4版本「商城」上新说明",
+      "startAt": "2026-11-30T19:00:00+08:00",
+      "endAt": "2027-01-13T05:59:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/zzz",
+      "imageUrl": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/11/30/44ade3de301740e2cef4cb8c0713a403_1877925989771955191_transformed.jpg"
+    },
+    {
+      "id": "113a3a08e273c15e9ee6",
+      "gameId": "zzz",
+      "title": "新剧情：主线第三季第五章 「长日终尽」",
+      "startAt": "2026-11-30T19:10:00+08:00",
+      "endAt": "2027-01-13T05:59:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/zzz",
+      "imageUrl": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/11/30/e282c8f6faa94471a0e06d30686f62c8_6729149687969875957.jpg"
+    },
+    {
+      "id": "bc1dc4cd35fdb6c28219",
+      "gameId": "zzz",
+      "title": "「戏梦不知归处」活动说明",
+      "startAt": "2026-11-30T19:30:00+08:00",
+      "endAt": "2027-01-12T03:59:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/zzz",
+      "imageUrl": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/11/30/479d3495969fdf1aa70367298b3ae6c4_3732766882729152907.jpg"
+    },
+    {
       "id": "d9b5d63db9a884378c4d",
       "gameId": "infinitynikki",
       "title": "「予暖暖的祝愿」暖暖生日活动",
@@ -7023,6 +6790,42 @@
       "sourceName": "SRA 社区整理",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/infinitynikki.json",
       "imageUrl": ""
+    },
+    {
+      "id": "02d633484f3de4d4b7d9",
+      "gameId": "fgo",
+      "title": "「第2部 终章_序」开幕！",
+      "startAt": "2026-12-01T04:00:00+08:00",
+      "endAt": "2026-12-10T13:59:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://game.bilibili.com/fgo/news.html#!news/1/1/18642",
+      "imageUrl": "//i0.hdslb.com/bfs/game/79267d97a795c21d5f472065d7eb324e4d52a458.png"
+    },
+    {
+      "id": "69eeed4d179681cd97a8",
+      "gameId": "fgo",
+      "title": "【限时】「Final Order Project『第2部 终章』即将到来！第2部回顾纪念活动 ～奏章III篇～」举办！",
+      "startAt": "2026-12-01T04:00:00+08:00",
+      "endAt": "2026-12-08T18:59:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://game.bilibili.com/fgo/news.html#!news/1/1/18639",
+      "imageUrl": "//i0.hdslb.com/bfs/game/13b3de0281e89cb5d15e62e1ac4205af73bb2afe.png"
+    },
+    {
+      "id": "4d451083d4c4631b06c9",
+      "gameId": "fgo",
+      "title": "【限时】『Fate/Grand Order「Road to 终章」奏章III篇纪念 BB迪拜推荐召唤』！",
+      "startAt": "2026-12-01T04:00:00+08:00",
+      "endAt": "2026-12-08T13:59:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://game.bilibili.com/fgo/news.html#!news/1/1/18640",
+      "imageUrl": "//i0.hdslb.com/bfs/game/b6c502fd02dfdbd926436508d364ebc9e839fb42.png"
     },
     {
       "id": "62ced411340ba41cd029",
@@ -7047,6 +6850,78 @@
       "sourceName": "SRA 社区整理",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/xtlr.json",
       "imageUrl": "https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/11/26/5gG63_GS.jpg"
+    },
+    {
+      "id": "ff4a9d2769b3daf67617",
+      "gameId": "ba-jp",
+      "title": "特别依赖、普通任务2倍",
+      "startAt": "2026-12-01T19:00:00+08:00",
+      "endAt": "2026-12-08T19:00:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://www.gamekee.com/ba/730766.html",
+      "imageUrl": "//cdnimg-v2.gamekee.com/wiki2.0/pro/829/images/w_1920/h_1080/492704/2026/10/24/99912503mwuqce7j.webp"
+    },
+    {
+      "id": "9e2bb9dc74df219c01b8",
+      "gameId": "ba-jp",
+      "title": "总力战“室内・霍德”举办",
+      "startAt": "2026-12-02T02:00:00+08:00",
+      "endAt": "2026-12-08T19:00:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://www.gamekee.com/ba/730766.html",
+      "imageUrl": "//cdnimg-v2.gamekee.com/wiki2.0/pro/829/images/w_1280/h_720/492704/2026/10/24/19270302mwuqat94.webp"
+    },
+    {
+      "id": "d559def52dc284fda907",
+      "gameId": "ak",
+      "title": "一、全新SideStory「星星不愿入睡」，活动关卡开启",
+      "startAt": "2026-12-02T12:00:00+08:00",
+      "endAt": "2026-12-23T03:59:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/ak",
+      "imageUrl": "https://web.hycdn.cn/announce/images/20261124/e3ac996f5b97d10fd30a491c273e83d5.jpg"
+    },
+    {
+      "id": "d63751d97a04269829b5",
+      "gameId": "ak",
+      "title": "二、【惊奇幻想夜】限时寻访开启",
+      "startAt": "2026-12-02T12:00:00+08:00",
+      "endAt": "2026-12-16T03:59:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/ak",
+      "imageUrl": "https://web.hycdn.cn/announce/images/20261124/8d5ba13e8dbd17d646066611d79a618c.jpg"
+    },
+    {
+      "id": "93c1ba76b240e2f55913",
+      "gameId": "ak",
+      "title": "五、复刻时装限时上架",
+      "startAt": "2026-12-02T12:00:00+08:00",
+      "endAt": "2026-12-16T03:59:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/ak",
+      "imageUrl": "https://web.hycdn.cn/announce/images/20261124/7a2512097f473063870bdcc4bbd1ab7f.png"
+    },
+    {
+      "id": "fd87835b29494eafae40",
+      "gameId": "ak",
+      "title": "四、【冰原信使】&amp;【时代】系列，新装限时上架",
+      "startAt": "2026-12-02T12:00:00+08:00",
+      "endAt": "2026-12-16T03:59:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/ak",
+      "imageUrl": "https://web.hycdn.cn/announce/images/20261124/ae6aacf4c5f644430b7559e1263067e2.jpg"
     },
     {
       "id": "a4254836619dd2f56aff",
@@ -7162,6 +7037,18 @@
       "imageUrl": "/assets/games/planet/XBGD1204.webp"
     },
     {
+      "id": "18dad3c13bf70af6ee8e",
+      "gameId": "ba-jp",
+      "title": "经验值2倍",
+      "startAt": "2026-12-04T19:00:00+08:00",
+      "endAt": "2026-12-06T19:00:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://www.gamekee.com/ba/730766.html",
+      "imageUrl": "//cdnimg-v2.gamekee.com/wiki2.0/pro/829/images/w_1920/h_1080/492704/2026/10/24/84421860mwuqedrt.webp"
+    },
+    {
       "id": "9a9d49a5b8773b6de564",
       "gameId": "infinitynikki",
       "title": "「灵感迸发」双倍奖励活动",
@@ -7184,6 +7071,18 @@
       "sourceName": "SRA 社区整理",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/infinitynikki.json",
       "imageUrl": ""
+    },
+    {
+      "id": "41f925991e8e6dc21e7b",
+      "gameId": "ba-jp",
+      "title": "指名手配2倍",
+      "startAt": "2026-12-08T19:00:00+08:00",
+      "endAt": "2026-12-15T19:00:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://www.gamekee.com/ba/730766.html",
+      "imageUrl": "//cdnimg-v2.gamekee.com/wiki2.0/pro/829/images/w_1920/h_1080/492704/2026/10/24/31388024mwuqcwg2.webp"
     },
     {
       "id": "6a98f2314c9bc809810c",
@@ -7222,6 +7121,18 @@
       "imageUrl": "https://i0.hdslb.com/bfs/new_dyn/d28121ede1d524963a69bd0687731d3a1955897084.jpg"
     },
     {
+      "id": "a9280f542db166a4f070",
+      "gameId": "ba-jp",
+      "title": "困难任务2倍",
+      "startAt": "2026-12-15T19:00:00+08:00",
+      "endAt": "2026-12-22T19:00:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://www.gamekee.com/ba/730766.html",
+      "imageUrl": "//cdnimg-v2.gamekee.com/wiki2.0/pro/829/images/w_1920/h_1080/492704/2026/10/24/31105256mwuqddm0.webp"
+    },
+    {
       "id": "970796b263f6ddecf0b2",
       "gameId": "end",
       "title": "方兴！竞技大会！",
@@ -7232,6 +7143,18 @@
       "sourceName": "SRA 社区整理",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/end.json",
       "imageUrl": "https://data.akedata.wiki/public/images/assets/beyond/dynamicassets/gameplay/ui/sprites/activity/bg_activity_tab_double_assault_v2.png"
+    },
+    {
+      "id": "4866622ab8494ce04f95",
+      "gameId": "end",
+      "title": "分拣吧！管礼员",
+      "startAt": "2026-12-23T12:00:00+08:00",
+      "endAt": "2027-01-07T06:00:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://fz.wiki/wiki/%E6%B4%BB%E5%8A%A8/%E5%88%86%E6%8B%A3%E5%90%A7%EF%BC%81%E7%AE%A1%E7%A4%BC%E5%91%98",
+      "imageUrl": "https://assets.fz.wiki/27a62342d7861270/c93de57e61fd1022.png"
     },
     {
       "id": "4f71f66c46793ddf9e6b",
@@ -7250,126 +7173,144 @@
     {
       "gameId": "ys",
       "url": "https://starrailassistant.top/api/v1/activity/ys.json",
-      "fetchedAt": "2026-11-30T15:54:53+00:00",
+      "fetchedAt": "2026-12-01T02:13:17+00:00",
+      "upstreamUpdatedAt": "2026-11-30T07:51:31+00:00",
       "status": "ok",
       "eventCount": 9
     },
     {
       "gameId": "nte",
       "url": "https://starrailassistant.top/api/v1/activity/nte.json",
-      "fetchedAt": "2026-11-30T15:54:53+00:00",
+      "fetchedAt": "2026-12-01T02:13:17+00:00",
+      "upstreamUpdatedAt": "2026-11-30T07:51:31+00:00",
       "status": "ok",
       "eventCount": 9
     },
     {
       "gameId": "sr",
       "url": "https://starrailassistant.top/api/v1/activity/sr.json",
-      "fetchedAt": "2026-11-30T15:54:53+00:00",
+      "fetchedAt": "2026-12-01T02:13:17+00:00",
+      "upstreamUpdatedAt": "2026-11-30T07:51:31+00:00",
       "status": "ok",
       "eventCount": 12
     },
     {
       "gameId": "zzz",
       "url": "https://starrailassistant.top/api/v1/activity/zzz.json",
-      "fetchedAt": "2026-11-30T15:54:53+00:00",
+      "fetchedAt": "2026-12-01T02:13:17+00:00",
+      "upstreamUpdatedAt": "2026-11-30T07:51:31+00:00",
       "status": "ok",
       "eventCount": 9
     },
     {
       "gameId": "ww",
       "url": "https://starrailassistant.top/api/v1/activity/ww.json",
-      "fetchedAt": "2026-11-30T15:54:53+00:00",
+      "fetchedAt": "2026-12-01T02:13:17+00:00",
+      "upstreamUpdatedAt": "2026-11-30T07:51:31+00:00",
       "status": "ok",
       "eventCount": 9
     },
     {
       "gameId": "ak",
       "url": "https://starrailassistant.top/api/v1/activity/ak.json",
-      "fetchedAt": "2026-11-30T15:54:53+00:00",
+      "fetchedAt": "2026-12-01T02:13:17+00:00",
+      "upstreamUpdatedAt": "2026-11-30T07:51:31+00:00",
       "status": "ok",
       "eventCount": 2
     },
     {
       "gameId": "end",
       "url": "https://starrailassistant.top/api/v1/activity/end.json",
-      "fetchedAt": "2026-11-30T15:54:53+00:00",
+      "fetchedAt": "2026-12-01T02:13:17+00:00",
+      "upstreamUpdatedAt": "2026-11-30T07:51:31+00:00",
       "status": "ok",
       "eventCount": 10
     },
     {
       "gameId": "ba-cn",
       "url": "https://starrailassistant.top/api/v1/activity/ba-cn.json",
-      "fetchedAt": "2026-11-30T15:54:53+00:00",
+      "fetchedAt": "2026-12-01T02:13:17+00:00",
+      "upstreamUpdatedAt": "2026-11-30T07:51:31+00:00",
       "status": "ok",
       "eventCount": 2
     },
     {
       "gameId": "ba-jp",
       "url": "https://starrailassistant.top/api/v1/activity/ba-jp.json",
-      "fetchedAt": "2026-11-30T15:54:53+00:00",
+      "fetchedAt": "2026-12-01T02:13:17+00:00",
+      "upstreamUpdatedAt": "2026-11-30T07:51:31+00:00",
       "status": "ok",
       "eventCount": 1
     },
     {
       "gameId": "ba-global",
       "url": "https://starrailassistant.top/api/v1/activity/ba-global.json",
-      "fetchedAt": "2026-11-30T15:54:53+00:00",
+      "fetchedAt": "2026-12-01T02:13:17+00:00",
+      "upstreamUpdatedAt": "2026-11-30T07:51:31+00:00",
       "status": "ok",
       "eventCount": 1
     },
     {
       "gameId": "xtlr",
       "url": "https://starrailassistant.top/api/v1/activity/xtlr.json",
-      "fetchedAt": "2026-11-30T15:54:53+00:00",
+      "fetchedAt": "2026-12-01T02:13:17+00:00",
+      "upstreamUpdatedAt": "2026-11-30T07:51:31+00:00",
       "status": "ok",
       "eventCount": 8
     },
     {
       "gameId": "infinitynikki",
       "url": "https://starrailassistant.top/api/v1/activity/infinitynikki.json",
-      "fetchedAt": "2026-11-30T15:54:53+00:00",
+      "fetchedAt": "2026-12-01T02:13:17+00:00",
+      "upstreamUpdatedAt": "2026-11-30T07:51:31+00:00",
       "status": "ok",
       "eventCount": 17
     },
     {
       "gameId": "gf2",
       "url": "https://starrailassistant.top/api/v1/activity/gf2.json",
-      "fetchedAt": "2026-11-30T15:54:53+00:00",
+      "fetchedAt": "2026-12-01T02:13:17+00:00",
+      "upstreamUpdatedAt": "2026-11-30T07:51:31+00:00",
       "status": "ok",
       "eventCount": 4
     },
     {
       "gameId": "pgr",
       "url": "https://starrailassistant.top/api/v1/activity/pgr.json",
-      "fetchedAt": "2026-11-30T15:54:53+00:00",
+      "fetchedAt": "2026-12-01T02:13:17+00:00",
+      "upstreamUpdatedAt": "2026-11-30T07:51:31+00:00",
       "status": "ok",
       "eventCount": 6
     },
     {
       "gameId": "czn",
       "url": "https://starrailassistant.top/api/v1/activity/czn.json",
-      "fetchedAt": "2026-11-30T15:54:53+00:00",
+      "fetchedAt": "2026-12-01T02:13:17+00:00",
+      "upstreamUpdatedAt": "2026-11-30T07:51:31+00:00",
       "status": "ok",
       "eventCount": 15
     },
     {
       "gameId": "bd2",
       "url": "https://starrailassistant.top/api/v1/activity/bd2.json",
-      "fetchedAt": "2026-11-30T15:54:53+00:00",
+      "fetchedAt": "2026-12-01T02:13:17+00:00",
+      "upstreamUpdatedAt": "2026-11-30T07:51:31+00:00",
       "status": "ok",
       "eventCount": 11
     },
     {
       "gameId": "nikke",
       "url": "https://starrailassistant.top/api/v1/activity/nikke.json",
-      "fetchedAt": "2026-11-30T15:54:53+00:00",
+      "fetchedAt": "2026-12-01T02:13:17+00:00",
+      "upstreamUpdatedAt": "2026-11-30T07:51:31+00:00",
       "status": "ok",
       "eventCount": 6
     },
     {
       "gameId": "hyrz",
       "url": "https://starrailassistant.top/api/v1/activity/hyrz.json",
-      "fetchedAt": "2026-11-30T15:54:53+00:00",
+      "fetchedAt": "2026-12-01T02:13:17+00:00",
+      "upstreamUpdatedAt": "2026-11-30T07:51:31+00:00",
       "status": "ok",
       "eventCount": 15
     },
@@ -7379,8 +7320,9 @@
       "url": "https://gebc.lee-sikaha.cloudns.ch/pcr",
       "status": "stale",
       "fetchedAt": null,
+      "upstreamUpdatedAt": null,
       "eventCount": 0,
-      "error": "signal only works in main thread of the main interpreter"
+      "error": "'list' object has no attribute 'get'"
     },
     {
       "gameId": "ys",
@@ -7388,8 +7330,9 @@
       "url": "https://gebc.lee-sikaha.cloudns.ch/genshin",
       "status": "stale",
       "fetchedAt": null,
+      "upstreamUpdatedAt": null,
       "eventCount": 0,
-      "error": "signal only works in main thread of the main interpreter"
+      "error": "HTTP Error 500: Internal Server Error"
     },
     {
       "gameId": "sr",
@@ -7397,114 +7340,126 @@
       "url": "https://gebc.lee-sikaha.cloudns.ch/starrail",
       "status": "stale",
       "fetchedAt": null,
+      "upstreamUpdatedAt": null,
       "eventCount": 0,
-      "error": "signal only works in main thread of the main interpreter"
+      "error": "unsupported response schema"
     },
     {
       "gameId": "fgo",
       "sourceName": "game-schedule",
       "url": "https://gebc.lee-sikaha.cloudns.ch/fgo",
-      "status": "stale",
-      "fetchedAt": null,
-      "eventCount": 8,
-      "error": "signal only works in main thread of the main interpreter"
+      "status": "ok",
+      "fetchedAt": "2026-12-01T02:13:17+00:00",
+      "upstreamUpdatedAt": null,
+      "eventCount": 6,
+      "error": null
     },
     {
       "gameId": "ak",
       "sourceName": "game-schedule",
       "url": "https://gebc.lee-sikaha.cloudns.ch/ak",
-      "status": "stale",
-      "fetchedAt": null,
-      "eventCount": 23,
-      "error": "signal only works in main thread of the main interpreter"
+      "status": "ok",
+      "fetchedAt": "2026-12-01T02:13:17+00:00",
+      "upstreamUpdatedAt": null,
+      "eventCount": 6,
+      "error": null
     },
     {
       "gameId": "ww",
       "sourceName": "game-schedule",
       "url": "https://gebc.lee-sikaha.cloudns.ch/mc",
-      "status": "stale",
-      "fetchedAt": null,
-      "eventCount": 1,
-      "error": "signal only works in main thread of the main interpreter"
+      "status": "ok",
+      "fetchedAt": "2026-12-01T02:13:17+00:00",
+      "upstreamUpdatedAt": null,
+      "eventCount": 2,
+      "error": null
     },
     {
       "gameId": "pgr",
       "sourceName": "game-schedule",
       "url": "https://gebc.lee-sikaha.cloudns.ch/pns",
-      "status": "stale",
-      "fetchedAt": null,
+      "status": "ok",
+      "fetchedAt": "2026-12-01T02:13:17+00:00",
+      "upstreamUpdatedAt": null,
       "eventCount": 12,
-      "error": "signal only works in main thread of the main interpreter"
+      "error": null
     },
     {
       "gameId": "ba-cn",
       "sourceName": "game-schedule",
       "url": "https://gebc.lee-sikaha.cloudns.ch/ba",
-      "status": "stale",
-      "fetchedAt": null,
+      "status": "ok",
+      "fetchedAt": "2026-12-01T02:13:17+00:00",
+      "upstreamUpdatedAt": null,
       "eventCount": 9,
-      "error": "signal only works in main thread of the main interpreter"
+      "error": null
     },
     {
       "gameId": "ba-jp",
       "sourceName": "game-schedule",
       "url": "https://gebc.lee-sikaha.cloudns.ch/ba-jp",
-      "status": "stale",
-      "fetchedAt": null,
-      "eventCount": 183,
-      "error": "signal only works in main thread of the main interpreter"
+      "status": "ok",
+      "fetchedAt": "2026-12-01T02:13:17+00:00",
+      "upstreamUpdatedAt": null,
+      "eventCount": 188,
+      "error": null
     },
     {
       "gameId": "nikke",
       "sourceName": "game-schedule",
       "url": "https://gebc.lee-sikaha.cloudns.ch/nikke",
-      "status": "stale",
-      "fetchedAt": null,
-      "eventCount": 121,
-      "error": "signal only works in main thread of the main interpreter"
+      "status": "ok",
+      "fetchedAt": "2026-12-01T02:13:17+00:00",
+      "upstreamUpdatedAt": null,
+      "eventCount": 122,
+      "error": null
     },
     {
       "gameId": "snowbreak",
       "sourceName": "game-schedule",
       "url": "https://gebc.lee-sikaha.cloudns.ch/cbjq",
-      "status": "stale",
-      "fetchedAt": null,
+      "status": "ok",
+      "fetchedAt": "2026-12-01T02:13:17+00:00",
+      "upstreamUpdatedAt": null,
       "eventCount": 16,
-      "error": "signal only works in main thread of the main interpreter"
+      "error": null
     },
     {
       "gameId": "end",
       "sourceName": "game-schedule",
       "url": "https://gebc.lee-sikaha.cloudns.ch/endfield",
-      "status": "stale",
-      "fetchedAt": null,
-      "eventCount": 5,
-      "error": "signal only works in main thread of the main interpreter"
+      "status": "ok",
+      "fetchedAt": "2026-12-01T02:13:17+00:00",
+      "upstreamUpdatedAt": null,
+      "eventCount": 18,
+      "error": null
     },
     {
       "gameId": "nte",
       "sourceName": "game-schedule",
       "url": "https://gebc.lee-sikaha.cloudns.ch/nte",
-      "status": "stale",
-      "fetchedAt": null,
-      "eventCount": 3,
-      "error": "signal only works in main thread of the main interpreter"
+      "status": "ok",
+      "fetchedAt": "2026-12-01T02:13:17+00:00",
+      "upstreamUpdatedAt": null,
+      "eventCount": 4,
+      "error": null
     },
     {
       "gameId": "zzz",
       "sourceName": "game-schedule",
       "url": "https://gebc.lee-sikaha.cloudns.ch/zzz",
-      "status": "stale",
-      "fetchedAt": null,
-      "eventCount": 3,
-      "error": "signal only works in main thread of the main interpreter"
+      "status": "ok",
+      "fetchedAt": "2026-12-01T02:13:17+00:00",
+      "upstreamUpdatedAt": null,
+      "eventCount": 13,
+      "error": null
     },
     {
       "gameId": "honkai",
       "sourceName": "Ennead",
       "url": "https://api.ennead.cc/mihoyo/honkai/news/events?lang=zh-cn",
       "status": "ok",
-      "fetchedAt": "2026-11-30T15:54:53+00:00",
+      "fetchedAt": "2026-12-01T02:13:17+00:00",
       "kind": "news"
     }
   ]
