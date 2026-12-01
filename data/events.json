@@ -137,7 +137,7 @@
     }
   ],
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T04:19:57+00:00",
+  "generatedAt": "2026-12-01T04:26:51+00:00",
   "games": [
     {
       "id": "ys",
@@ -159,7 +159,7 @@
       "preDownloadAt": null,
       "officialUrl": null,
       "previewRecapUrl": null,
-      "syncWithSra": false
+      "syncWithSra": true
     },
     {
       "id": "nte",
@@ -203,7 +203,7 @@
       "preDownloadAt": null,
       "officialUrl": null,
       "previewRecapUrl": null,
-      "syncWithSra": false
+      "syncWithSra": true
     },
     {
       "id": "zzz",
@@ -227,7 +227,7 @@
       "preDownloadAt": "2026-12-01T09:00:00+08:00",
       "officialUrl": "https://zzz.mihoyo.com",
       "previewRecapUrl": "https://www.bilibili.com/opus/1272753926875119625",
-      "syncWithSra": false
+      "syncWithSra": true
     },
     {
       "id": "ww",
@@ -249,7 +249,7 @@
       "preDownloadAt": null,
       "officialUrl": null,
       "previewRecapUrl": null,
-      "syncWithSra": false
+      "syncWithSra": true
     },
     {
       "id": "ak",
@@ -271,7 +271,7 @@
       "preDownloadAt": null,
       "officialUrl": null,
       "previewRecapUrl": null,
-      "syncWithSra": false
+      "syncWithSra": true
     },
     {
       "id": "end",
@@ -362,7 +362,7 @@
       "preDownloadAt": null,
       "officialUrl": null,
       "previewRecapUrl": null,
-      "syncWithSra": false
+      "syncWithSra": true
     },
     {
       "id": "xtlr",
@@ -384,7 +384,7 @@
       "preDownloadAt": null,
       "officialUrl": null,
       "previewRecapUrl": null,
-      "syncWithSra": false
+      "syncWithSra": true
     },
     {
       "id": "infinitynikki",
@@ -406,7 +406,7 @@
       "preDownloadAt": null,
       "officialUrl": null,
       "previewRecapUrl": null,
-      "syncWithSra": false
+      "syncWithSra": true
     },
     {
       "id": "gf2",
@@ -450,7 +450,7 @@
       "preDownloadAt": null,
       "officialUrl": null,
       "previewRecapUrl": null,
-      "syncWithSra": false
+      "syncWithSra": true
     },
     {
       "id": "czn",
@@ -472,7 +472,7 @@
       "preDownloadAt": null,
       "officialUrl": null,
       "previewRecapUrl": null,
-      "syncWithSra": false
+      "syncWithSra": true
     },
     {
       "id": "bd2",
@@ -494,7 +494,7 @@
       "preDownloadAt": null,
       "officialUrl": null,
       "previewRecapUrl": null,
-      "syncWithSra": false
+      "syncWithSra": true
     },
     {
       "id": "nikke",
