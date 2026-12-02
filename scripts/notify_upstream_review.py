@@ -22,7 +22,7 @@ def main():
     url = site.rstrip("/") + "/admin/collaborator-proposals.html#upstream-review"
     text = (f"上游同步批次待审，有 {len(pending['changes'])} 项差异。\n"
             f"批次：{pending['id']}\n抓取开始：{pending['startedAt']}\n截止：{pending['deadlineAt']}\n"
-            f"打开协作者修改审批：{url}\n到期后将同步尚未处理的差异。")
+            f"打开协作者修改审批：{url}\n到期未处理的差异只在后台暂时生效，下一周期将继续与 GitHub 比对。")
     payload = json.dumps({
         "from": os.environ["RESEND_FROM_EMAIL"],
         "to": [os.environ["UPSTREAM_REVIEW_EMAIL"]],

@@ -62,12 +62,12 @@ function render() {
   const {pending,lastReview} = current;
   if (!pending) {
     content.append(node('p','没有待审批的上游数据。'));
-    if (lastReview) content.append(node('p',`最近处理于 ${format(lastReview.resolvedAt)} · 同步 ${lastReview.synced} 项 · 保留原值 ${lastReview.skipped} 项 · 隐藏 ${lastReview.hidden} 项`));
+    if (lastReview) content.append(node('p',`最近处理于 ${format(lastReview.resolvedAt)} · 写回 GitHub ${lastReview.synced} 项 · 后台临时同步 ${lastReview.temporary || 0} 项 · 保留原值 ${lastReview.skipped} 项 · 隐藏 ${lastReview.hidden} 项`));
     return;
   }
   const expired = Date.now() >= Date.parse(pending.deadlineAt);
   content.append(node('p',`抓取开始于 ${format(pending.startedAt)}，截止于 ${format(pending.deadlineAt)}。`));
-  content.append(node('p', expired ? '批次已到期，等待自动处理。' : '到期自动通过未处理的项目。隐藏活动会移除原活动，不同步会保留原值。'));
+  content.append(node('p', expired ? '批次已到期，等待后台临时同步。' : '同步会写回 GitHub。到期未处理项暂在后台生效，下次仍与 GitHub 比对。隐藏只影响后台展示，不同步会恢复 GitHub 原值。'));
   const counts = node('p');
   const save = button('保存选择', submit);
   function updateCounts() {
@@ -81,7 +81,7 @@ function render() {
     const heading = [sections[item.section], item.label, item.field ? fields[item.field] || item.field : item.before === null ? '新增' : item.after === null ? '移除' : '更新'].join(' · ');
     const columns = node('div');
     columns.className = 'diff-columns';
-    for (const [title,value] of [['当前值',item.before],['抓取值',item.after]]) {
+    for (const [title,value] of [['GitHub 当前值',item.before],['抓取值',item.after]]) {
       const column = node('div');
       appendValue(column,title,value);
       columns.append(column);
@@ -93,7 +93,7 @@ function render() {
     const saved = pending.decisions[item.id] || '';
     select.options[0].disabled = !!saved;
     select.value = draft.get(item.id) ?? saved;
-    select.disabled = expired;
+    select.disabled = expired || !!pending.applied?.[item.id];
     select.onchange = () => {
       if (select.value && select.value !== saved) draft.set(item.id,select.value);
       else draft.delete(item.id);
@@ -125,7 +125,7 @@ async function submit() {
     if (!current.pending) page=0;
     draft.clear();
     render();
-    status.textContent = '决定已保存。全部处理完成后，发布任务会应用本批次。';
+    status.textContent = '决定已保存，下一次同步任务会应用已提交的项目。';
   } catch (error) { status.textContent = error.message; }
   finally { busy = reload.disabled = false; }
 }

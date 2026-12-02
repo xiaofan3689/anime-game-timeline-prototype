@@ -94,7 +94,7 @@ jobs:
             自动生成的游戏活动数据同步 PR。
 
             - 抓取审批批次：data/SRA.json
-            - 已审批、到期默认通过或人工维护的公开数据：data/events.json
+            - 管理员明确批准或人工维护的数据：data/events.json
             - 来源分支：automation/event-sync
             - 目标分支：main
 

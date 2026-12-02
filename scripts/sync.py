@@ -1,6 +1,6 @@
 """Collect upstream data for review and build the public feed from approved data."""
 from auxiliary import collect
-from upstream_review import advance, bootstrap, stage, upstream_game_field
+from upstream_review import advance, bootstrap, digest, live_upstream, rows, SECTIONS, stage, upstream_game_field
 import argparse
 from copy import deepcopy
 import json
@@ -259,28 +259,38 @@ def main():
     if original.get("schemaVersion") != 1:
         raise ValueError("上游审批文件版本无效")
     state = deepcopy(original)
-    old_pending = state.get("pending")
-    if state["approved"] is None:
-        state["approved"] = bootstrap(public, manual, GAMES)
+    # Read the actual GitHub file on every run. A runtime publication cannot become the next baseline.
+    state["approved"] = bootstrap(public, manual, GAMES)
     now = datetime.now(timezone.utc)
-    advance(state, now)
+    now_text = now.isoformat(timespec="seconds")
+    explicit_sync = advance(state, now, manual)
+    manual_digest = digest(manual)
+    manual_changed = state.get("manualDigest", manual_digest) != manual_digest
+    state["manualDigest"] = manual_digest
+    canonical = build_feed(state["approved"], manual, now_text)
+    if (explicit_sync or manual_changed) and any(public.get(key) != canonical[key] for key in SECTIONS):
+        write_json(OUT, canonical)
+        public = canonical
+        print(f"PUBLISHED {len(public['events'])} GitHub events")
     previous_start = state.get("lastFetchAt")
     due = not previous_start or now >= datetime.fromisoformat(previous_start) + timedelta(hours=8)
     if not args.publish_only and state["pending"] is None and (not args.scheduled or due):
-        state["lastFetchAt"] = now.isoformat(timespec="seconds")
-        candidate = fetch_candidate(state["approved"], now.isoformat(timespec="seconds"))
+        state["lastFetchAt"] = now_text
+        candidate = fetch_candidate(live_upstream(state), now_text)
         stage(state, candidate, manual, now)
+    live = build_feed(live_upstream(state), manual, now_text)
+    runtime = {}
+    for section in SECTIONS:
+        before, after = rows(canonical, section), rows(live, section)
+        runtime[section] = {
+            key: after.get(key) for key in dict.fromkeys((*before, *after))
+            if before.get(key) != after.get(key)
+        }
+    state["runtime"] = {"baseGeneratedAt": public.get("generatedAt"), "changes": runtime,
+                        **state.get("sourceStatus", {})}
+    state.pop("approved", None)
     if state != original:
         write_json(REVIEW, state, compact=True)
-    live = build_feed(state["approved"], manual, now.isoformat(timespec="seconds"))
-    updated = any(public.get(key) != live[key] for key in ("games", "events", "sources", "honkaiNews"))
-    resolved = old_pending is not None and (state["pending"] or {}).get("id") != old_pending["id"]
-    # Keep the existing publication intact on the first proposal, including legacy feed formatting.
-    if updated and (original["approved"] is not None or state["pending"] is None) and (
-        resolved or state["pending"] is None or args.publish_only
-    ):
-        write_json(OUT, live)
-        print(f"PUBLISHED {len(live['events'])} events")
     if state["pending"]:
         print(f"PENDING {state['pending']['id']} ({len(state['pending']['changes'])} changes)")
 

@@ -17,8 +17,17 @@ export function applyDecisions(state, input, now) {
     if (!change || seen.has(item.id) || !(
       item.decision === 'sync' || item.decision === 'skip' || (item.decision === 'hide' && change.section === 'events')
     )) throw fail('差异或选项无效');
+    if (Object.hasOwn(pending.applied || {}, item.id)) throw fail('该项决定已生效，请重新加载', 409);
     seen.add(item.id);
     decisions[item.id] = item.decision;
+  }
+  const newGames = new Map(pending.changes.filter(item =>
+    item.section === 'games' && !item.field && item.before === null
+  ).map(item => [item.key, item.id]));
+  for (const change of pending.changes) {
+    if (change.section !== 'events' || decisions[change.id] !== 'sync') continue;
+    const game = newGames.get(change.after?.gameId);
+    if (game && decisions[game] !== 'sync') throw fail('请先同步该活动所属的新游戏，或与该活动一起提交');
   }
   return {...state, pending: {...pending, decisions}};
 }

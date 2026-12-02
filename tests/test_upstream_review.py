@@ -8,7 +8,7 @@ from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
-from upstream_review import stage, advance
+from upstream_review import stage, advance, live_upstream
 import sync
 from sync import build_feed
 
@@ -25,7 +25,7 @@ NOW = datetime(2026, 12, 1, tzinfo=timezone.utc)
 
 
 class ReviewTests(unittest.TestCase):
-    def test_workflow_stages_without_publishing_and_later_publishes_due_batch(self):
+    def test_timeout_only_changes_runtime_and_next_cycle_reopens_the_same_differences(self):
         with TemporaryDirectory() as folder:
             root = Path(folder)
             public, review, manual = (root / name for name in ("events.json", "SRA.json", "manual.json"))
@@ -46,10 +46,24 @@ class ReviewTests(unittest.TestCase):
                 with patch.object(sys, "argv", ["sync.py", "--publish-only"]):
                     sync.main()
                 self.assertEqual(fetch.call_count, 1)
-            published = json.loads(public.read_text(encoding="utf-8"))
-            self.assertEqual(published["games"][0]["version"], "2")
-            self.assertEqual(published["events"][0]["startAt"], NEW["startAt"])
-            self.assertIsNone(json.loads(review.read_text(encoding="utf-8"))["pending"])
+                self.assertEqual(public.read_text(encoding="utf-8"), original_text)
+                staged = json.loads(review.read_text(encoding="utf-8"))
+                self.assertIsNone(staged["pending"])
+                self.assertEqual(staged["runtime"]["changes"]["games"]["aa"]["version"], "2")
+                self.assertEqual(staged["runtime"]["changes"]["events"]["old"]["startAt"], NEW["startAt"])
+                with patch.object(sys, "argv", ["sync.py"]):
+                    sync.main()
+                staged = json.loads(review.read_text(encoding="utf-8"))
+                self.assertNotEqual(staged["pending"]["id"], batch["pending"]["id"])
+                self.assertEqual([item["id"] for item in staged["pending"]["changes"]], ["games:aa:version", "events:old"])
+                staged["pending"]["decisions"]["games:aa:version"] = "sync"
+                review.write_text(json.dumps(staged), encoding="utf-8")
+                with patch.object(sys, "argv", ["sync.py", "--publish-only"]):
+                    sync.main()
+            github = json.loads(public.read_text(encoding="utf-8"))
+            self.assertEqual(github["games"][0]["version"], "2")
+            self.assertEqual(github["events"][0]["startAt"], OLD["startAt"])
+            self.assertEqual(json.loads(review.read_text(encoding="utf-8"))["pending"]["applied"], {"games:aa:version": "sync"})
 
     def test_partial_review_preserves_rejection_at_deadline(self):
         approved = feed([BASE], [OLD])
@@ -62,11 +76,12 @@ class ReviewTests(unittest.TestCase):
         self.assertEqual({item["id"] for item in items}, {"games:aa:version", "games:aa:bannerUrl", "games:bb", "events:old"})
         state["pending"]["decisions"] = {"games:aa:bannerUrl": "skip", "events:old": "hide"}
         self.assertFalse(advance(state, NOW + timedelta(hours=8, seconds=-1)))
-        self.assertTrue(advance(state, NOW + timedelta(hours=8)))
-        self.assertEqual(state["approved"]["games"], [{**BASE, "version": "2"}, {"id": "bb", "name": "乙"}])
-        self.assertEqual(state["approved"]["events"], [])
+        self.assertFalse(advance(state, NOW + timedelta(hours=8)))
+        self.assertEqual(state["approved"], approved)
+        self.assertEqual(live_upstream(state)["games"], [{**BASE, "version": "2"}, {"id": "bb", "name": "乙"}])
+        self.assertEqual(live_upstream(state)["events"], [])
         stage(state, candidate, {}, NOW + timedelta(hours=9))
-        self.assertIsNone(state["pending"])
+        self.assertEqual({item["id"] for item in state["pending"]["changes"]}, {"games:aa:version", "games:bb"})
 
     def test_all_decisions_can_publish_early_with_manual_overrides(self):
         state = {"approved": feed([BASE], [OLD]), "pending": None, "rejected": {}}

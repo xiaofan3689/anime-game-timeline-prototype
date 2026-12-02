@@ -47,15 +47,20 @@ test('homepage scripts show only character calls for selected games', async () =
     append(...nodes) { this.children.push(...nodes); }
     replaceChildren() { this.children = []; }
     get firstChild() { return this.children[0]; }
+    setAttribute() {}
     all() { return [this, ...this.children.flatMap(node => node.all())]; }
     querySelector(tag) { return this.all().find(node => node.tag === tag); }
   }
   const root = new Element(), values = new Map(), events = {};
-  const now = Date.now(), expiry = new Date(now + 600000).toISOString();
+  let now = Date.parse('2026-12-01T15:59:59Z');
+  class Clock extends Date {
+    constructor(...args) { super(...(args.length ? args : [now])); }
+  }
+  const expiry = new Date(now + 600000).toISOString();
   const game = {id:'ak', name:'明日方舟', version:'原始版本', codesExpireAt:expiry, previewCodes:['LIVE']};
   const catalog = JSON.parse(await readFile(new URL('../data/character-quotes.json', import.meta.url)));
 
-  const context = vm.createContext({Date, Intl, Set, document:{
+  const context = vm.createContext({Date:Clock, Intl, Set, document:{
     getElementById: () => root, createElement: tag => Object.assign(new Element(), {tag})
   }, S:{feed:{games:[game],events:[]},selected:new Set(['ak'])},
   localStorage:{getItem:k=>values.get(k),setItem:(k,v)=>values.set(k,v)},
@@ -77,10 +82,24 @@ test('homepage scripts show only character calls for selected games', async () =
   assert.equal(button('修改后的版本'),undefined);
   button('收藏').onclick();
   assert.ok(button('已收藏'));
-  for (const id of ['ys','ba-cn']) {
+  for (const id of ['ys']) {
     context.S.selected = new Set([id]);
     events['timeline-preferences-changed']();
     button('抽取角色').onclick();
     assert.ok(catalog.characters.some(c => c.gameId === id && root.querySelector('blockquote').textContent.includes(c.quote)));
   }
+  const retry = button('再抽一次');
+  assert.equal(retry.disabled,true);
+  retry.onclick();
+  assert.ok(button('今日次数已用完，北京时间 00:00 重置。'));
+  vm.runInContext(await readFile(new URL('../daily-intel-dossier.js', import.meta.url),'utf8'),context);
+  await new Promise(resolve=>setImmediate(resolve));
+  assert.equal(button('再抽一次').disabled,true);
+  context.S.selected = new Set(['ba-cn']);
+  events['timeline-preferences-changed']();
+  assert.equal(button('抽取角色').disabled,true);
+  now += 1000;
+  events['timeline-preferences-changed']();
+  assert.equal(button('抽取角色').disabled,false);
+  assert.ok(button('今日剩余 3 / 3 次'));
 });
