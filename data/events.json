@@ -137,7 +137,7 @@
     }
   ],
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T03:20:35+00:00",
+  "generatedAt": "2026-12-01T04:41:18+00:00",
   "games": [
     {
       "id": "ys",
@@ -159,7 +159,7 @@
       "preDownloadAt": null,
       "officialUrl": null,
       "previewRecapUrl": null,
-      "syncWithSra": false
+      "syncWithSra": true
     },
     {
       "id": "nte",
@@ -203,7 +203,7 @@
       "preDownloadAt": null,
       "officialUrl": null,
       "previewRecapUrl": null,
-      "syncWithSra": false
+      "syncWithSra": true
     },
     {
       "id": "zzz",
@@ -227,7 +227,7 @@
       "preDownloadAt": "2026-12-01T09:00:00+08:00",
       "officialUrl": "https://zzz.mihoyo.com",
       "previewRecapUrl": "https://www.bilibili.com/opus/1272753926875119625",
-      "syncWithSra": false
+      "syncWithSra": true
     },
     {
       "id": "ww",
@@ -249,15 +249,15 @@
       "preDownloadAt": null,
       "officialUrl": null,
       "previewRecapUrl": null,
-      "syncWithSra": false
+      "syncWithSra": true
     },
     {
       "id": "ak",
       "name": "明日方舟",
       "iconUrl": "/assets/games/icon/ak.webp",
-      "version": "2026-11",
-      "versionName": "2026感谢庆典",
-      "bannerUrl": "https://web.hycdn.cn/upload/image/20261027/5254c742beaed7e402455815718d4880.JPG",
+      "version": "2026-11-22",
+      "versionName": "雪山降临1101 限时复刻",
+      "bannerUrl": "https://web.hycdn.cn/upload/image/20261110/36fac97b33ce9616e4267efb034b5bc9.jpg",
       "versionNoticeAt": "2026-11-01T11:00:00+08:00",
       "nextVersionAt": "2026-12-13T11:00:00+08:00",
       "nextVersionEstimated": true,
@@ -271,7 +271,7 @@
       "preDownloadAt": null,
       "officialUrl": null,
       "previewRecapUrl": null,
-      "syncWithSra": false
+      "syncWithSra": true
     },
     {
       "id": "end",
@@ -348,7 +348,7 @@
       "iconUrl": "https://bluearchive.nexon.com/favicon.ico",
       "version": "2026-11",
       "versionName": "国际服活动",
-      "bannerUrl": "https://resource.starrailassistant.top/ba/activity/09da0c6ead7d41d9bdb264c9fe2292cd577d7f95.webp",
+      "bannerUrl": "https://resource.starrailassistant.top/ba/activity/e6460b8402226ae0801765ad89806525972c61b1.webp",
       "versionNoticeAt": null,
       "nextVersionAt": null,
       "nextVersionEstimated": false,
@@ -362,7 +362,7 @@
       "preDownloadAt": null,
       "officialUrl": null,
       "previewRecapUrl": null,
-      "syncWithSra": false
+      "syncWithSra": true
     },
     {
       "id": "xtlr",
@@ -384,15 +384,15 @@
       "preDownloadAt": null,
       "officialUrl": null,
       "previewRecapUrl": null,
-      "syncWithSra": false
+      "syncWithSra": true
     },
     {
       "id": "infinitynikki",
       "name": "无限暖暖",
       "iconUrl": "/assets/games/icon/nuannuan.webp",
-      "version": "2.11",
-      "versionName": "时光缝合的扉页",
-      "bannerUrl": "https://webstatic.papegames.com/5af052bffce5c899/images/bg/yxtMDTt0VBdwtIuR.jpg",
+      "version": "3.0",
+      "versionName": "昨日之城，明日之声",
+      "bannerUrl": "https://webstatic.papegames.com/5af052bffce5c899/activity/images/20261126/o18LHc5bdS8qFXyp.jpg",
       "versionNoticeAt": null,
       "nextVersionAt": null,
       "nextVersionEstimated": false,
@@ -406,7 +406,7 @@
       "preDownloadAt": null,
       "officialUrl": null,
       "previewRecapUrl": null,
-      "syncWithSra": false
+      "syncWithSra": true
     },
     {
       "id": "gf2",
@@ -450,7 +450,7 @@
       "preDownloadAt": null,
       "officialUrl": null,
       "previewRecapUrl": null,
-      "syncWithSra": false
+      "syncWithSra": true
     },
     {
       "id": "czn",
@@ -472,14 +472,14 @@
       "preDownloadAt": null,
       "officialUrl": null,
       "previewRecapUrl": null,
-      "syncWithSra": false
+      "syncWithSra": true
     },
     {
       "id": "bd2",
       "name": "棕色尘埃2",
       "iconUrl": "/assets/games/icon/brown.webp",
-      "version": "2026-11-05",
-      "versionName": "Blood Royale",
+      "version": "2026-11-19",
+      "versionName": "Cheer On!",
       "bannerUrl": null,
       "versionNoticeAt": null,
       "nextVersionAt": null,
@@ -494,7 +494,7 @@
       "preDownloadAt": null,
       "officialUrl": null,
       "previewRecapUrl": null,
-      "syncWithSra": false
+      "syncWithSra": true
     },
     {
       "id": "nikke",
@@ -560,8 +560,7 @@
       "preDownloadAt": null,
       "officialUrl": null,
       "previewRecapUrl": null,
-      "syncWithSra": false,
-      "dataMaintenance": "manual"
+      "syncWithSra": false
     },
     {
       "id": "snowbreak",
@@ -5913,18 +5912,6 @@
       "imageUrl": "https://sdk.hoyoverse.com/upload/ann/2024/08/15/2c3f0ca243a83f671d8d2b108975ebae_7938319715510221941.jpg"
     },
     {
-      "id": "2c21f542a7c47b23b82e",
-      "gameId": "zzz",
-      "title": "养成指南上新丨挽昼&知更鸟养成材料预告",
-      "startAt": "2026-11-21T13:00:00+08:00",
-      "endAt": "2026-12-01T23:59:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/zzz",
-      "imageUrl": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/11/20/2acfe5862fb401410c1f567b2282ae3e_4436943761745102270_transformed.jpg"
-    },
-    {
       "id": "0099c1e16e20b4be003e",
       "gameId": "ak",
       "title": "SideStory「雪山降临1101」限时复刻",
@@ -6114,7 +6101,7 @@
       "gameId": "end",
       "title": "烟火生缘",
       "startAt": "2026-11-25T06:00:00+08:00",
-      "endAt": "2031-12-01T02:13:00+08:00",
+      "endAt": "2031-12-01T04:33:00+08:00",
       "category": "活动",
       "sourceType": "community",
       "sourceName": "game-schedule",
@@ -6672,18 +6659,6 @@
       "imageUrl": ""
     },
     {
-      "id": "4e06af01de61379efba9",
-      "gameId": "zzz",
-      "title": "新品情报丨《绝区零》2026 FES周边线上开售",
-      "startAt": "2026-11-27T12:30:00+08:00",
-      "endAt": "2026-12-24T23:59:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/zzz",
-      "imageUrl": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/11/27/06c4f3408e3fbd8d1548b355cddaa57f_7395173168609404804_transformed.jpg"
-    },
-    {
       "id": "9a4121c1f7c4fd05dd58",
       "gameId": "ba-cn",
       "title": "【预告】无限制决战：赛特之怒•特殊装甲",
@@ -6708,18 +6683,6 @@
       "imageUrl": "https://i0.hdslb.com/bfs/new_dyn/13e21e998566cef8e41f4ae287c17fc11340190821.jpg"
     },
     {
-      "id": "603096942b998c6781a4",
-      "gameId": "zzz",
-      "title": "3.4版本「长日终尽」预下载开启&更新通知",
-      "startAt": "2026-11-30T12:00:00+08:00",
-      "endAt": "2026-12-02T05:50:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/zzz",
-      "imageUrl": "https://sdk-webstatic.mihoyo.com/upload/ann/2025/06/24/19801cb9a85a8478b69fcfd097561b78_4252419515632946645.gif"
-    },
-    {
       "id": "cf935fea357204952e9b",
       "gameId": "zzz",
       "title": "3.4版本限时频段",
@@ -6742,18 +6705,6 @@
       "sourceName": "game-schedule",
       "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/zzz",
       "imageUrl": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/11/30/39d650d57005f446904098e4efc63443_8562958246357934451_transformed.png"
-    },
-    {
-      "id": "afa4dfddc9fe8db1af3e",
-      "gameId": "zzz",
-      "title": "3.4版本「商城」上新说明",
-      "startAt": "2026-11-30T19:00:00+08:00",
-      "endAt": "2027-01-13T05:59:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/zzz",
-      "imageUrl": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/11/30/44ade3de301740e2cef4cb8c0713a403_1877925989771955191_transformed.jpg"
     },
     {
       "id": "113a3a08e273c15e9ee6",
@@ -6850,18 +6801,6 @@
       "sourceName": "SRA 社区整理",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/xtlr.json",
       "imageUrl": "https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/11/26/5gG63_GS.jpg"
-    },
-    {
-      "id": "5027d995df3e29d0ae0d",
-      "gameId": "zzz",
-      "title": "3.4版本企业微信专属优惠券上线！",
-      "startAt": "2026-12-01T11:00:00+08:00",
-      "endAt": "2026-12-14T23:59:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/zzz",
-      "imageUrl": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/11/30/274ae8ff67db9757ca6ad2adc3e43961_2867274604975435571.jpg"
     },
     {
       "id": "ff4a9d2769b3daf67617",
@@ -7185,7 +7124,7 @@
     {
       "gameId": "ys",
       "url": "https://starrailassistant.top/api/v1/activity/ys.json",
-      "fetchedAt": "2026-12-01T03:20:35+00:00",
+      "fetchedAt": "2026-12-01T04:33:03+00:00",
       "upstreamUpdatedAt": "2026-11-30T07:51:31+00:00",
       "status": "ok",
       "eventCount": 9
@@ -7193,7 +7132,7 @@
     {
       "gameId": "nte",
       "url": "https://starrailassistant.top/api/v1/activity/nte.json",
-      "fetchedAt": "2026-12-01T03:20:35+00:00",
+      "fetchedAt": "2026-12-01T04:33:03+00:00",
       "upstreamUpdatedAt": "2026-11-30T07:51:31+00:00",
       "status": "ok",
       "eventCount": 9
@@ -7201,7 +7140,7 @@
     {
       "gameId": "sr",
       "url": "https://starrailassistant.top/api/v1/activity/sr.json",
-      "fetchedAt": "2026-12-01T03:20:35+00:00",
+      "fetchedAt": "2026-12-01T04:33:03+00:00",
       "upstreamUpdatedAt": "2026-11-30T07:51:31+00:00",
       "status": "ok",
       "eventCount": 12
@@ -7209,7 +7148,7 @@
     {
       "gameId": "zzz",
       "url": "https://starrailassistant.top/api/v1/activity/zzz.json",
-      "fetchedAt": "2026-12-01T03:20:35+00:00",
+      "fetchedAt": "2026-12-01T04:33:03+00:00",
       "upstreamUpdatedAt": "2026-11-30T07:51:31+00:00",
       "status": "ok",
       "eventCount": 9
@@ -7217,7 +7156,7 @@
     {
       "gameId": "ww",
       "url": "https://starrailassistant.top/api/v1/activity/ww.json",
-      "fetchedAt": "2026-12-01T03:20:35+00:00",
+      "fetchedAt": "2026-12-01T04:33:03+00:00",
       "upstreamUpdatedAt": "2026-11-30T07:51:31+00:00",
       "status": "ok",
       "eventCount": 9
@@ -7225,7 +7164,7 @@
     {
       "gameId": "ak",
       "url": "https://starrailassistant.top/api/v1/activity/ak.json",
-      "fetchedAt": "2026-12-01T03:20:35+00:00",
+      "fetchedAt": "2026-12-01T04:33:03+00:00",
       "upstreamUpdatedAt": "2026-11-30T07:51:31+00:00",
       "status": "ok",
       "eventCount": 2
@@ -7233,7 +7172,7 @@
     {
       "gameId": "end",
       "url": "https://starrailassistant.top/api/v1/activity/end.json",
-      "fetchedAt": "2026-12-01T03:20:35+00:00",
+      "fetchedAt": "2026-12-01T04:33:03+00:00",
       "upstreamUpdatedAt": "2026-11-30T07:51:31+00:00",
       "status": "ok",
       "eventCount": 10
@@ -7241,7 +7180,7 @@
     {
       "gameId": "ba-cn",
       "url": "https://starrailassistant.top/api/v1/activity/ba-cn.json",
-      "fetchedAt": "2026-12-01T03:20:35+00:00",
+      "fetchedAt": "2026-12-01T04:33:03+00:00",
       "upstreamUpdatedAt": "2026-11-30T07:51:31+00:00",
       "status": "ok",
       "eventCount": 2
@@ -7249,7 +7188,7 @@
     {
       "gameId": "ba-jp",
       "url": "https://starrailassistant.top/api/v1/activity/ba-jp.json",
-      "fetchedAt": "2026-12-01T03:20:35+00:00",
+      "fetchedAt": "2026-12-01T04:33:03+00:00",
       "upstreamUpdatedAt": "2026-11-30T07:51:31+00:00",
       "status": "ok",
       "eventCount": 1
@@ -7257,7 +7196,7 @@
     {
       "gameId": "ba-global",
       "url": "https://starrailassistant.top/api/v1/activity/ba-global.json",
-      "fetchedAt": "2026-12-01T03:20:35+00:00",
+      "fetchedAt": "2026-12-01T04:33:03+00:00",
       "upstreamUpdatedAt": "2026-11-30T07:51:31+00:00",
       "status": "ok",
       "eventCount": 1
@@ -7265,7 +7204,7 @@
     {
       "gameId": "xtlr",
       "url": "https://starrailassistant.top/api/v1/activity/xtlr.json",
-      "fetchedAt": "2026-12-01T03:20:35+00:00",
+      "fetchedAt": "2026-12-01T04:33:03+00:00",
       "upstreamUpdatedAt": "2026-11-30T07:51:31+00:00",
       "status": "ok",
       "eventCount": 8
@@ -7273,7 +7212,7 @@
     {
       "gameId": "infinitynikki",
       "url": "https://starrailassistant.top/api/v1/activity/infinitynikki.json",
-      "fetchedAt": "2026-12-01T03:20:35+00:00",
+      "fetchedAt": "2026-12-01T04:33:03+00:00",
       "upstreamUpdatedAt": "2026-11-30T07:51:31+00:00",
       "status": "ok",
       "eventCount": 17
@@ -7281,7 +7220,7 @@
     {
       "gameId": "gf2",
       "url": "https://starrailassistant.top/api/v1/activity/gf2.json",
-      "fetchedAt": "2026-12-01T03:20:35+00:00",
+      "fetchedAt": "2026-12-01T04:33:03+00:00",
       "upstreamUpdatedAt": "2026-11-30T07:51:31+00:00",
       "status": "ok",
       "eventCount": 4
@@ -7289,7 +7228,7 @@
     {
       "gameId": "pgr",
       "url": "https://starrailassistant.top/api/v1/activity/pgr.json",
-      "fetchedAt": "2026-12-01T03:20:35+00:00",
+      "fetchedAt": "2026-12-01T04:33:03+00:00",
       "upstreamUpdatedAt": "2026-11-30T07:51:31+00:00",
       "status": "ok",
       "eventCount": 6
@@ -7297,7 +7236,7 @@
     {
       "gameId": "czn",
       "url": "https://starrailassistant.top/api/v1/activity/czn.json",
-      "fetchedAt": "2026-12-01T03:20:35+00:00",
+      "fetchedAt": "2026-12-01T04:33:03+00:00",
       "upstreamUpdatedAt": "2026-11-30T07:51:31+00:00",
       "status": "ok",
       "eventCount": 15
@@ -7305,7 +7244,7 @@
     {
       "gameId": "bd2",
       "url": "https://starrailassistant.top/api/v1/activity/bd2.json",
-      "fetchedAt": "2026-12-01T03:20:35+00:00",
+      "fetchedAt": "2026-12-01T04:33:03+00:00",
       "upstreamUpdatedAt": "2026-11-30T07:51:31+00:00",
       "status": "ok",
       "eventCount": 11
@@ -7313,7 +7252,7 @@
     {
       "gameId": "nikke",
       "url": "https://starrailassistant.top/api/v1/activity/nikke.json",
-      "fetchedAt": "2026-12-01T03:20:35+00:00",
+      "fetchedAt": "2026-12-01T04:33:03+00:00",
       "upstreamUpdatedAt": "2026-11-30T07:51:31+00:00",
       "status": "ok",
       "eventCount": 6
@@ -7321,7 +7260,7 @@
     {
       "gameId": "hyrz",
       "url": "https://starrailassistant.top/api/v1/activity/hyrz.json",
-      "fetchedAt": "2026-12-01T03:20:35+00:00",
+      "fetchedAt": "2026-12-01T04:33:03+00:00",
       "upstreamUpdatedAt": "2026-11-30T07:51:31+00:00",
       "status": "ok",
       "eventCount": 15
@@ -7334,7 +7273,7 @@
       "fetchedAt": null,
       "upstreamUpdatedAt": null,
       "eventCount": 0,
-      "error": "HTTP Error 500: Internal Server Error"
+      "error": "'list' object has no attribute 'get'"
     },
     {
       "gameId": "ys",
@@ -7344,7 +7283,7 @@
       "fetchedAt": null,
       "upstreamUpdatedAt": null,
       "eventCount": 0,
-      "error": "HTTP Error 500: Internal Server Error"
+      "error": "unsupported response schema"
     },
     {
       "gameId": "sr",
@@ -7360,18 +7299,18 @@
       "gameId": "fgo",
       "sourceName": "game-schedule",
       "url": "https://gebc.lee-sikaha.cloudns.ch/fgo",
-      "status": "stale",
-      "fetchedAt": "2026-12-01T03:10:52+00:00",
+      "status": "ok",
+      "fetchedAt": "2026-12-01T04:33:03+00:00",
       "upstreamUpdatedAt": null,
       "eventCount": 6,
-      "error": "HTTP Error 500: Internal Server Error"
+      "error": null
     },
     {
       "gameId": "ak",
       "sourceName": "game-schedule",
       "url": "https://gebc.lee-sikaha.cloudns.ch/ak",
       "status": "ok",
-      "fetchedAt": "2026-12-01T03:20:35+00:00",
+      "fetchedAt": "2026-12-01T04:33:03+00:00",
       "upstreamUpdatedAt": null,
       "eventCount": 6,
       "error": null
@@ -7380,28 +7319,28 @@
       "gameId": "ww",
       "sourceName": "game-schedule",
       "url": "https://gebc.lee-sikaha.cloudns.ch/mc",
-      "status": "stale",
-      "fetchedAt": "2026-12-01T03:10:52+00:00",
+      "status": "ok",
+      "fetchedAt": "2026-12-01T04:33:03+00:00",
       "upstreamUpdatedAt": null,
-      "eventCount": 1,
-      "error": "HTTP Error 500: Internal Server Error"
+      "eventCount": 2,
+      "error": null
     },
     {
       "gameId": "pgr",
       "sourceName": "game-schedule",
       "url": "https://gebc.lee-sikaha.cloudns.ch/pns",
-      "status": "stale",
-      "fetchedAt": "2026-12-01T03:10:52+00:00",
+      "status": "ok",
+      "fetchedAt": "2026-12-01T04:33:03+00:00",
       "upstreamUpdatedAt": null,
       "eventCount": 12,
-      "error": "HTTP Error 500: Internal Server Error"
+      "error": null
     },
     {
       "gameId": "ba-cn",
       "sourceName": "game-schedule",
       "url": "https://gebc.lee-sikaha.cloudns.ch/ba",
       "status": "ok",
-      "fetchedAt": "2026-12-01T03:20:35+00:00",
+      "fetchedAt": "2026-12-01T04:33:03+00:00",
       "upstreamUpdatedAt": null,
       "eventCount": 9,
       "error": null
@@ -7411,7 +7350,7 @@
       "sourceName": "game-schedule",
       "url": "https://gebc.lee-sikaha.cloudns.ch/ba-jp",
       "status": "ok",
-      "fetchedAt": "2026-12-01T03:20:35+00:00",
+      "fetchedAt": "2026-12-01T04:33:03+00:00",
       "upstreamUpdatedAt": null,
       "eventCount": 188,
       "error": null
@@ -7421,7 +7360,7 @@
       "sourceName": "game-schedule",
       "url": "https://gebc.lee-sikaha.cloudns.ch/nikke",
       "status": "ok",
-      "fetchedAt": "2026-12-01T03:20:35+00:00",
+      "fetchedAt": "2026-12-01T04:33:03+00:00",
       "upstreamUpdatedAt": null,
       "eventCount": 122,
       "error": null
@@ -7430,28 +7369,28 @@
       "gameId": "snowbreak",
       "sourceName": "game-schedule",
       "url": "https://gebc.lee-sikaha.cloudns.ch/cbjq",
-      "status": "stale",
-      "fetchedAt": "2026-12-01T03:10:52+00:00",
+      "status": "ok",
+      "fetchedAt": "2026-12-01T04:33:03+00:00",
       "upstreamUpdatedAt": null,
       "eventCount": 16,
-      "error": "HTTP Error 500: Internal Server Error"
+      "error": null
     },
     {
       "gameId": "end",
       "sourceName": "game-schedule",
       "url": "https://gebc.lee-sikaha.cloudns.ch/endfield",
-      "status": "stale",
-      "fetchedAt": "2026-12-01T02:13:17+00:00",
+      "status": "ok",
+      "fetchedAt": "2026-12-01T04:33:03+00:00",
       "upstreamUpdatedAt": null,
-      "eventCount": 5,
-      "error": "HTTP Error 500: Internal Server Error"
+      "eventCount": 18,
+      "error": null
     },
     {
       "gameId": "nte",
       "sourceName": "game-schedule",
       "url": "https://gebc.lee-sikaha.cloudns.ch/nte",
       "status": "ok",
-      "fetchedAt": "2026-12-01T03:20:35+00:00",
+      "fetchedAt": "2026-12-01T04:33:03+00:00",
       "upstreamUpdatedAt": null,
       "eventCount": 4,
       "error": null
@@ -7461,7 +7400,7 @@
       "sourceName": "game-schedule",
       "url": "https://gebc.lee-sikaha.cloudns.ch/zzz",
       "status": "ok",
-      "fetchedAt": "2026-12-01T03:20:35+00:00",
+      "fetchedAt": "2026-12-01T04:33:03+00:00",
       "upstreamUpdatedAt": null,
       "eventCount": 14,
       "error": null
@@ -7471,7 +7410,7 @@
       "sourceName": "Ennead",
       "url": "https://api.ennead.cc/mihoyo/honkai/news/events?lang=zh-cn",
       "status": "ok",
-      "fetchedAt": "2026-12-01T03:20:35+00:00",
+      "fetchedAt": "2026-12-01T04:33:03+00:00",
       "kind": "news"
     }
   ]
