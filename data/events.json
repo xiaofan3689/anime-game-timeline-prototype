@@ -137,7 +137,7 @@
     }
   ],
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T04:41:18+00:00",
+  "generatedAt": "2026-12-02T07:51:12+00:00",
   "games": [
     {
       "id": "ys",
@@ -5972,30 +5972,6 @@
       "imageUrl": "//i0.hdslb.com/bfs/game/22e3d3396aedee0536b17f8a71261109c8bb6912.png"
     },
     {
-      "id": "e098eb778743fa7e5aa2",
-      "gameId": "fgo",
-      "title": "【限时】『「冠位戴冠战：Caster」开幕前夕纪念活动』举办！",
-      "startAt": "2026-11-24T04:00:00+08:00",
-      "endAt": "2026-12-10T13:59:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://game.bilibili.com/fgo/news.html#!news/1/1/18622",
-      "imageUrl": "//i0.hdslb.com/bfs/game/be6334c81088a2b16bf05559e197643dbdcd19a8.png"
-    },
-    {
-      "id": "f26ae878ff26bf5e5f55",
-      "gameId": "fgo",
-      "title": "【限时】『「冠位戴冠战：Caster」推荐召唤』！",
-      "startAt": "2026-11-24T04:00:00+08:00",
-      "endAt": "2026-12-10T13:59:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://game.bilibili.com/fgo/news.html#!news/1/1/18623",
-      "imageUrl": "//i0.hdslb.com/bfs/game/1a573ad492412724cf688cf6c08450a9658d577d.png"
-    },
-    {
       "id": "8a35bac724abcb4502ca",
       "gameId": "ba-global",
       "title": "瘟疫危机～奇迹的松饼～-复刻-",
@@ -6803,6 +6779,42 @@
       "imageUrl": "https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/11/26/5gG63_GS.jpg"
     },
     {
+      "id": "3313335d66ffb586480d",
+      "gameId": "zzz",
+      "title": "「特别访客」活动说明",
+      "startAt": "2026-12-01T16:00:00+08:00",
+      "endAt": "2027-02-24T05:59:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/zzz",
+      "imageUrl": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/11/30/606b4b1dda0910b6bfad3fa0681525a3_7964491332666985241_transformed.png"
+    },
+    {
+      "id": "113801eae489375ba9dc",
+      "gameId": "zzz",
+      "title": "「全新放送」活动说明",
+      "startAt": "2026-12-01T16:10:00+08:00",
+      "endAt": "2027-01-12T03:59:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/zzz",
+      "imageUrl": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/11/30/bdd285b6385e780c72e1fd17b5962dec_8267247028037065159_transformed.png"
+    },
+    {
+      "id": "7e73df0649aa89874bde",
+      "gameId": "zzz",
+      "title": "「潜能预演·惊雷飞羽」活动说明",
+      "startAt": "2026-12-01T16:40:00+08:00",
+      "endAt": "2027-01-13T05:59:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/zzz",
+      "imageUrl": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/11/30/9fee5d74b66a1b393f36a808e793fa1d_3801116279264471665_transformed.png"
+    },
+    {
       "id": "ff4a9d2769b3daf67617",
       "gameId": "ba-jp",
       "title": "特别依赖、普通任务2倍",
@@ -6909,6 +6921,30 @@
       "sourceName": "game-schedule",
       "sourceUrl": "https://bluearchive-cn.com/news/2018",
       "imageUrl": "https://webcnstatic.yostar.net/ba_cn_web/prod/upload/news/6kD-uYgU.png"
+    },
+    {
+      "id": "e90a3f3f5cd96d1a6eb5",
+      "gameId": "fgo",
+      "title": "「冠位戴冠战：Caster」开幕！",
+      "startAt": "2026-12-03T04:00:00+08:00",
+      "endAt": "2026-12-10T13:59:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://game.bilibili.com/fgo/news.html#!news/1/1/18654",
+      "imageUrl": "//i0.hdslb.com/bfs/game/8cadc820de8eb8951b18763736db4b75ee1c06d2.png"
+    },
+    {
+      "id": "858fa98d60be5a62d4bc",
+      "gameId": "fgo",
+      "title": "【限时】「最终物资补给作战」举办！",
+      "startAt": "2026-12-03T04:00:00+08:00",
+      "endAt": "2026-12-10T13:59:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://game.bilibili.com/fgo/news.html#!news/1/1/18655",
+      "imageUrl": "//i0.hdslb.com/bfs/game/16e151eb918ffe74fb8776cff9fe2e228cb46cc5.png"
     },
     {
       "id": "a6374995e90947a73a04",
