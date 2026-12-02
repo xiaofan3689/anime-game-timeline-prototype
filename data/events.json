@@ -137,7 +137,7 @@
     }
   ],
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T07:51:12+00:00",
+  "generatedAt": "2026-12-02T08:33:15+00:00",
   "games": [
     {
       "id": "ys",
@@ -255,8 +255,8 @@
       "id": "ak",
       "name": "明日方舟",
       "iconUrl": "/assets/games/icon/ak.webp",
-      "version": "2026-11-22",
-      "versionName": "雪山降临1101 限时复刻",
+      "version": "2026-12-02",
+      "versionName": "星星不愿入睡",
       "bannerUrl": "https://web.hycdn.cn/upload/image/20261110/36fac97b33ce9616e4267efb034b5bc9.jpg",
       "versionNoticeAt": "2026-11-01T11:00:00+08:00",
       "nextVersionAt": "2026-12-13T11:00:00+08:00",
@@ -368,9 +368,9 @@
       "id": "xtlr",
       "name": "星塔旅人",
       "iconUrl": "/assets/games/icon/xtlr.webp",
-      "version": "2026-11-13",
-      "versionName": "执笔展卷，勾勒未名之境",
-      "bannerUrl": "https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/11/09/sgus1yfz.jpg",
+      "version": "2026-12-04",
+      "versionName": "百花缭乱，甜酿飘香",
+      "bannerUrl": "https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/12/01/jjR7uSWN.jpg",
       "versionNoticeAt": null,
       "nextVersionAt": null,
       "nextVersionEstimated": false,
@@ -6077,7 +6077,7 @@
       "gameId": "end",
       "title": "烟火生缘",
       "startAt": "2026-11-25T06:00:00+08:00",
-      "endAt": "2031-12-01T04:33:00+08:00",
+      "endAt": "2031-12-02T08:20:00+08:00",
       "category": "活动",
       "sourceType": "community",
       "sourceName": "game-schedule",
@@ -6839,6 +6839,30 @@
       "imageUrl": "//cdnimg-v2.gamekee.com/wiki2.0/pro/829/images/w_1280/h_720/492704/2026/10/24/19270302mwuqat94.webp"
     },
     {
+      "id": "654c0b46696bd2bb3e03",
+      "gameId": "zzz",
+      "title": "「回归丽都 梦现新生」活动说明",
+      "startAt": "2026-12-02T10:00:00+08:00",
+      "endAt": "2027-01-13T05:59:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/zzz",
+      "imageUrl": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/12/01/96642e365e2d780b5ac5001868cf618d_3222976547431215820_transformed.png"
+    },
+    {
+      "id": "6cc79183f46ca97388e0",
+      "gameId": "ak",
+      "title": "SideStory「星星不愿入睡」限时活动",
+      "startAt": "2026-12-02T12:00:00+08:00",
+      "endAt": "2026-12-23T03:59:59+08:00",
+      "category": "SideStory",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ak.json",
+      "imageUrl": ""
+    },
+    {
       "id": "d559def52dc284fda907",
       "gameId": "ak",
       "title": "一、全新SideStory「星星不愿入睡」，活动关卡开启",
@@ -7024,6 +7048,42 @@
       "imageUrl": "/assets/games/planet/XBGD1204.webp"
     },
     {
+      "id": "9dced3c1f390d08093bc",
+      "gameId": "xtlr",
+      "title": "「喵次元的狙击手」",
+      "startAt": "2026-12-04T17:00:00+08:00",
+      "endAt": "2026-12-18T10:59:59+08:00",
+      "category": "版本限时活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/xtlr.json",
+      "imageUrl": ""
+    },
+    {
+      "id": "8ce3775e72744012734f",
+      "gameId": "xtlr",
+      "title": "「灾变防线」",
+      "startAt": "2026-12-04T17:00:00+08:00",
+      "endAt": "2026-12-22T10:59:59+08:00",
+      "category": "版本轮换挑战",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/xtlr.json",
+      "imageUrl": ""
+    },
+    {
+      "id": "b3b8984cbd3b55207e07",
+      "gameId": "xtlr",
+      "title": "「百花缭乱，甜酿飘香」",
+      "startAt": "2026-12-04T17:00:00+08:00",
+      "endAt": "2026-12-18T03:59:59+08:00",
+      "category": "版本限时活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/xtlr.json",
+      "imageUrl": ""
+    },
+    {
       "id": "18dad3c13bf70af6ee8e",
       "gameId": "ba-jp",
       "title": "经验值2倍",
@@ -7130,6 +7190,30 @@
       "sourceName": "SRA 社区整理",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/end.json",
       "imageUrl": "https://data.akedata.wiki/public/images/assets/beyond/dynamicassets/gameplay/ui/sprites/activity/bg_activity_tab_double_assault_v2.png"
+    },
+    {
+      "id": "a53e3ab869de39855ca4",
+      "gameId": "xtlr",
+      "title": "「紧急悬赏」",
+      "startAt": "2026-12-18T04:00:00+08:00",
+      "endAt": "2026-12-22T03:59:59+08:00",
+      "category": "挑战活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/xtlr.json",
+      "imageUrl": ""
+    },
+    {
+      "id": "6ef715021c4e4cb37cce",
+      "gameId": "xtlr",
+      "title": "「巅峰巡回」",
+      "startAt": "2026-12-18T12:00:00+08:00",
+      "endAt": "2026-12-25T10:59:59+08:00",
+      "category": "版本限时活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/xtlr.json",
+      "imageUrl": ""
     },
     {
       "id": "4866622ab8494ce04f95",
