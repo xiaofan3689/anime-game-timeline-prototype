@@ -137,7 +137,7 @@
     }
   ],
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T12:24:48+00:00",
+  "generatedAt": "2026-12-04T12:26:10+00:00",
   "games": [
     {
       "id": "ys",
@@ -7347,6 +7347,114 @@
       "imageUrl": ""
     },
     {
+      "id": "09c95951392070f7f700",
+      "gameId": "hyrz",
+      "title": "卡卡西·带土：重逢之战",
+      "startAt": "2026-12-04T05:00:00+08:00",
+      "endAt": "2026-12-11T05:00:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/hyrz.json",
+      "imageUrl": ""
+    },
+    {
+      "id": "1a0891eb0a7c99b5a199",
+      "gameId": "hyrz",
+      "title": "历战归初",
+      "startAt": "2026-12-04T05:00:00+08:00",
+      "endAt": "2026-12-18T05:00:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/hyrz.json",
+      "imageUrl": ""
+    },
+    {
+      "id": "e87635be34916f77d612",
+      "gameId": "hyrz",
+      "title": "小队集结",
+      "startAt": "2026-12-04T05:00:00+08:00",
+      "endAt": "2026-12-11T05:00:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/hyrz.json",
+      "imageUrl": ""
+    },
+    {
+      "id": "eb078c1a68620641a016",
+      "gameId": "hyrz",
+      "title": "忍道交锋",
+      "startAt": "2026-12-04T05:00:00+08:00",
+      "endAt": "2026-12-11T05:00:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/hyrz.json",
+      "imageUrl": ""
+    },
+    {
+      "id": "48c834a9ac8513856112",
+      "gameId": "hyrz",
+      "title": "忍道长鸣",
+      "startAt": "2026-12-04T05:00:00+08:00",
+      "endAt": "2027-01-08T05:00:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/hyrz.json",
+      "imageUrl": ""
+    },
+    {
+      "id": "989b5f1e7572b9f430ed",
+      "gameId": "hyrz",
+      "title": "旗木卡卡西·宇智波带土[神威连结]",
+      "startAt": "2026-12-04T05:00:00+08:00",
+      "endAt": "2026-12-25T05:00:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/hyrz.json",
+      "imageUrl": ""
+    },
+    {
+      "id": "ac6f203ebcfcf2197fe8",
+      "gameId": "hyrz",
+      "title": "无畏之战",
+      "startAt": "2026-12-04T05:00:00+08:00",
+      "endAt": "2026-12-07T05:00:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/hyrz.json",
+      "imageUrl": ""
+    },
+    {
+      "id": "d1064831d401fd5d8273",
+      "gameId": "hyrz",
+      "title": "高招乱斗",
+      "startAt": "2026-12-04T05:00:00+08:00",
+      "endAt": "2026-12-18T05:00:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/hyrz.json",
+      "imageUrl": ""
+    },
+    {
+      "id": "95853468f621e2650f7d",
+      "gameId": "hyrz",
+      "title": "十一周年：千亿补贴",
+      "startAt": "2026-12-04T12:00:00+08:00",
+      "endAt": "2027-03-17T22:00:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/hyrz.json",
+      "imageUrl": ""
+    },
+    {
       "recurring": false,
       "dailyCheckin": false,
       "checkinTarget": 1,
@@ -7446,6 +7554,30 @@
       "sourceName": "game-schedule",
       "sourceUrl": "https://www.gamekee.com/ba/730766.html",
       "imageUrl": "//cdnimg-v2.gamekee.com/wiki2.0/pro/829/images/w_1920/h_1080/492704/2026/10/24/31388024mwuqcwg2.webp"
+    },
+    {
+      "id": "4377dddf09cb992067c3",
+      "gameId": "fgo",
+      "title": "【限时】「Final Order Project『第2部 终章』即将到来！第2部回顾纪念活动 ～奏章IV篇～」举办！",
+      "startAt": "2026-12-08T19:00:00+08:00",
+      "endAt": "2026-12-15T18:59:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://game.bilibili.com/fgo/news.html#!news/1/1/18666",
+      "imageUrl": "//i0.hdslb.com/bfs/game/9f773f591e56bd1236ee9b5ea619b9de1cda952a.png"
+    },
+    {
+      "id": "594c99668fc59be9e1f6",
+      "gameId": "fgo",
+      "title": "【限时】『Fate/Grand Order「Road to 终章」奏章IV篇纪念 莉莉丝推荐召唤』！",
+      "startAt": "2026-12-08T19:00:00+08:00",
+      "endAt": "2026-12-15T13:59:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://game.bilibili.com/fgo/news.html#!news/1/1/18667",
+      "imageUrl": "//i0.hdslb.com/bfs/game/bd490809f017015e9d3115c84d49efa09b9f7a97.png"
     },
     {
       "id": "6a98f2314c9bc809810c",
