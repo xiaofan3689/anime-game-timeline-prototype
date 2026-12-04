@@ -137,7 +137,7 @@
     }
   ],
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T12:21:51+00:00",
+  "generatedAt": "2026-12-04T12:24:48+00:00",
   "games": [
     {
       "id": "ys",
@@ -526,9 +526,9 @@
       "id": "hyrz",
       "name": "火影忍者",
       "iconUrl": "https://hyrz.qq.com/favicon.ico",
-      "version": "2026-11-27",
-      "versionName": "11周年庆倒计时",
-      "bannerUrl": null,
+      "version": "2026-12-04",
+      "versionName": "十一周年福利活动",
+      "bannerUrl": "https://static.gametalk.qq.com/image/25/1796286001_5697eba91e30725eea8a741b531bce5d.png",
       "versionNoticeAt": null,
       "nextVersionAt": null,
       "nextVersionEstimated": false,
@@ -3789,6 +3789,18 @@
       "imageUrl": "//cdnimg-v2.gamekee.com/wiki2.0/pro/829/images/w_1920/h_1080/492704/2026/6/28/91493513ms4p2voy.webp"
     },
     {
+      "id": "65951df5de05ec2dd5a6",
+      "gameId": "hyrz",
+      "title": "百战试炼：送神秘面具男",
+      "startAt": "2026-08-07T05:00:00+08:00",
+      "endAt": "2026-12-25T05:00:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/hyrz.json",
+      "imageUrl": ""
+    },
+    {
       "id": "0c1af4d034559147c340",
       "gameId": "ba-jp",
       "title": "日程表掉落3倍",
@@ -6081,7 +6093,7 @@
       "gameId": "end",
       "title": "烟火生缘",
       "startAt": "2026-11-25T06:00:00+08:00",
-      "endAt": "2031-12-03T19:33:00+08:00",
+      "endAt": "2031-12-04T10:00:00+08:00",
       "category": "活动",
       "sourceType": "community",
       "sourceName": "game-schedule",
@@ -6351,6 +6363,18 @@
       "imageUrl": ""
     },
     {
+      "id": "d2ca6bce1e7e130bb143",
+      "gameId": "hyrz",
+      "title": "幸运贩售屋",
+      "startAt": "2026-11-27T00:00:00+08:00",
+      "endAt": "2026-12-24T23:59:59+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/hyrz.json",
+      "imageUrl": ""
+    },
+    {
       "id": "d97d8b3ce5a89f4aa49d",
       "gameId": "xtlr",
       "title": "「紧急悬赏」",
@@ -6366,18 +6390,6 @@
       "id": "f1cc7bfbbddc418cea00",
       "gameId": "hyrz",
       "title": "丁次烤肉",
-      "startAt": "2026-11-27T05:00:00+08:00",
-      "endAt": "2026-12-04T05:00:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "SRA 社区整理",
-      "sourceUrl": "https://starrailassistant.top/api/v1/activity/hyrz.json",
-      "imageUrl": ""
-    },
-    {
-      "id": "3bd76033923242166aa2",
-      "gameId": "hyrz",
-      "title": "十一周年：倒计时",
       "startAt": "2026-11-27T05:00:00+08:00",
       "endAt": "2026-12-04T05:00:00+08:00",
       "category": "活动",
@@ -7285,6 +7297,54 @@
       "sourceName": "SRA 社区整理",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/nikke.json",
       "imageUrl": "https://media.9game.cn/gamebase/ieu-gdc-pre-process/images/20261130/13/13/9552c50a2d8f8850fa598091f63b6943.jpg"
+    },
+    {
+      "id": "d76a8fe289ed1eb71286",
+      "gameId": "hyrz",
+      "title": "十一周年：决斗补给站",
+      "startAt": "2026-12-04T05:00:00+08:00",
+      "endAt": "2027-01-22T05:00:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/hyrz.json",
+      "imageUrl": ""
+    },
+    {
+      "id": "70f997e4dae84634bf4b",
+      "gameId": "hyrz",
+      "title": "十一周年：周年倍倍倍",
+      "startAt": "2026-12-04T05:00:00+08:00",
+      "endAt": "2026-12-21T05:00:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/hyrz.json",
+      "imageUrl": ""
+    },
+    {
+      "id": "e627f2e6e9289e754769",
+      "gameId": "hyrz",
+      "title": "十一周年：超级决斗周",
+      "startAt": "2026-12-04T05:00:00+08:00",
+      "endAt": "2026-12-21T05:00:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/hyrz.json",
+      "imageUrl": ""
+    },
+    {
+      "id": "44bfd18af8a382ab8c69",
+      "gameId": "hyrz",
+      "title": "十一周年：送S忍 任务领300抽",
+      "startAt": "2026-12-04T05:00:00+08:00",
+      "endAt": "2027-03-17T22:00:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/hyrz.json",
+      "imageUrl": ""
     },
     {
       "recurring": false,
