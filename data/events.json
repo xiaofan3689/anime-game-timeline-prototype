@@ -137,7 +137,7 @@
     }
   ],
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T12:26:10+00:00",
+  "generatedAt": "2026-12-04T12:30:38+00:00",
   "games": [
     {
       "id": "ys",
@@ -154,7 +154,8 @@
       "previewAt": "2026-12-04T20:00:00+08:00",
       "codesExpireAt": null,
       "previewCodes": [
-        "她所眷爱的世界"
+        "她所眷爱的世界",
+        "冰之女皇安娜丝塔夏"
       ],
       "previousVersionAt": null,
       "updateReferenceAt": null,
