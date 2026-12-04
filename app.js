@@ -17,6 +17,7 @@ const fmt=new Intl.DateTimeFormat("zh-CN",{month:"numeric",day:"numeric",hour:"2
 function n(tag,cls,value){const el=document.createElement(tag);if(cls)el.className=cls;if(value!==undefined)el.textContent=value;return el}
 let todayDynamicsFilter="all";
 let todayEndedOpenOn="";
+const collapsedTodayGroups=new Set();
 function renderTodayDynamics(){
  const root=$("today-dynamics");if(!root)return;root.replaceChildren();
  if(!S.feed){root.append(n("p","today-empty","正在读取今日动态…"));return}
@@ -55,7 +56,17 @@ function renderTodayDynamics(){
   if(event){const open=n("button","today-open","查看活动");open.type="button";open.onclick=()=>window.openActivity?.(event);card.append(open)}else{const href=group==="previews"?game.previewUrl:game.officialUrl;if(href&&/^https:\/\//i.test(href)){const link=n("a","today-open","官方来源 ↗");link.href=href;link.target="_blank";link.rel="noopener noreferrer";card.append(link)}else if(group==="updates"||group==="codes"){const link=n("a","today-open","查看版本与兑换码");link.href="#version-events";card.append(link)}}return card};
  for(const [key,label,items] of groups){
   if(todayDynamicsFilter!=="all"&&todayDynamicsFilter!==key)continue;
-  const section=n("section","today-group"),title=n("h3","",label),list=n("div","today-list");
+  const collapsible=key==="starts"||key==="ends";
+  const section=n(collapsible?"details":"section","today-group");
+  const title=n(collapsible?"summary":"h3","",label),list=n("div","today-list");
+  if(collapsible){
+   section.open=!collapsedTodayGroups.has(key);
+   section.ontoggle=()=>{
+    if(!section.isConnected)return;
+    if(section.open)collapsedTodayGroups.delete(key);
+    else collapsedTodayGroups.add(key);
+   };
+  }
   title.append(n("span","today-count",String(items.length)));
   section.append(title,list);
   if(items.length)for(const entry of items)list.append(item(key,entry));
