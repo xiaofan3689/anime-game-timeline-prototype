@@ -137,7 +137,7 @@
     }
   ],
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T15:09:01+00:00",
+  "generatedAt": "2026-12-04T15:15:09+00:00",
   "games": [
     {
       "id": "ys",
@@ -162,7 +162,7 @@
       "updateReferenceAt": null,
       "preDownloadAt": null,
       "officialUrl": "https://ys.mihoyo.com",
-      "previewRecapUrl": null,
+      "previewRecapUrl": "https://www.bilibili.com/opus/1277971472491479077",
       "syncWithSra": true
     },
     {
@@ -175,15 +175,15 @@
       "versionNoticeAt": "2026-11-05T11:00:00+08:00",
       "nextVersionAt": "2026-12-17T11:00:00+08:00",
       "nextVersionEstimated": true,
-      "previewBannerUrl": null,
+      "previewBannerUrl": "https://i1.hdslb.com/bfs/new_dyn/f1ecec9ab1803838cd61d76615127e613546636978489848.png@1052w_!web-dynamic.webp",
       "previewUrl": null,
-      "previewAt": null,
+      "previewAt": "2026-12-09T19:30:00+08:00",
       "codesExpireAt": null,
       "previewCodes": [],
       "previousVersionAt": null,
       "updateReferenceAt": null,
       "preDownloadAt": null,
-      "officialUrl": null,
+      "officialUrl": "https://yh.wanmei.com",
       "previewRecapUrl": null,
       "syncWithSra": true
     },
