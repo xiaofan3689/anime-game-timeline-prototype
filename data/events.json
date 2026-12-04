@@ -137,7 +137,7 @@
     }
   ],
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T12:16:31+00:00",
+  "generatedAt": "2026-12-04T12:21:51+00:00",
   "games": [
     {
       "id": "ys",
@@ -149,15 +149,17 @@
       "versionNoticeAt": "2026-11-04T11:00:00+08:00",
       "nextVersionAt": "2026-12-16T11:00:00+08:00",
       "nextVersionEstimated": true,
-      "previewBannerUrl": "/assets/games/banner/yys.webp",
-      "previewUrl": null,
-      "previewAt": null,
+      "previewBannerUrl": "https://i1.hdslb.com/bfs/new_dyn/4af0b5d2cb355d26bb9206fb6c6fbdba401742377.jpg@1052w_!web-dynamic.webp",
+      "previewUrl": "https://live.bilibili.com/21987615",
+      "previewAt": "2026-12-04T20:00:00+08:00",
       "codesExpireAt": null,
-      "previewCodes": [],
+      "previewCodes": [
+        "她所眷爱的世界"
+      ],
       "previousVersionAt": null,
       "updateReferenceAt": null,
       "preDownloadAt": null,
-      "officialUrl": null,
+      "officialUrl": "https://ys.mihoyo.com",
       "previewRecapUrl": null,
       "syncWithSra": true
     },
