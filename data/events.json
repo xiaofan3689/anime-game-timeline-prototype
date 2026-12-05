@@ -137,7 +137,7 @@
     }
   ],
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T05:28:18+00:00",
+  "generatedAt": "2026-12-05T05:38:15+00:00",
   "games": [
     {
       "id": "ys",
@@ -175,8 +175,8 @@
       "versionNoticeAt": "2026-11-05T11:00:00+08:00",
       "nextVersionAt": "2026-12-17T11:00:00+08:00",
       "nextVersionEstimated": true,
-      "previewBannerUrl": "https://i1.hdslb.com/bfs/new_dyn/f1ecec9ab1803838cd61d76615127e613546636978489848.png@1052w_!web-dynamic.webp",
-      "previewUrl": null,
+      "previewBannerUrl": "/assets/games/1209.webp",
+      "previewUrl": "https://live.bilibili.com/1890951177",
       "previewAt": "2026-12-09T19:30:00+08:00",
       "codesExpireAt": null,
       "previewCodes": [],
@@ -215,7 +215,7 @@
       "iconUrl": "https://zzz.mihoyo.com/favicon.ico",
       "version": "3.4",
       "versionName": "长日终尽",
-      "bannerUrl": "https://fastcdn.mihoyo.com/content-v2/nap/167406/9e4d2d8d7ed8c05fa3474db53506b3dc_8263826884873435525.png",
+      "bannerUrl": "/assets/games/ZZZ/3.4.webp",
       "versionNoticeAt": "2026-10-21T11:00:00+08:00",
       "nextVersionAt": "2026-12-02T11:00:00+08:00",
       "nextVersionEstimated": false,
@@ -231,7 +231,7 @@
       "preDownloadAt": "2026-12-01T09:00:00+08:00",
       "officialUrl": "https://zzz.mihoyo.com",
       "previewRecapUrl": "https://www.bilibili.com/opus/1272753926875119625",
-      "syncWithSra": true
+      "syncWithSra": false
     },
     {
       "id": "ww",
@@ -360,9 +360,7 @@
       "previewUrl": "https://live.bilibili.com/21987615",
       "previewAt": "2026-12-04T20:00:00+08:00",
       "codesExpireAt": null,
-      "previewCodes": [
-        "她所眷爱的世界"
-      ],
+      "previewCodes": [],
       "previousVersionAt": null,
       "updateReferenceAt": null,
       "preDownloadAt": null,
@@ -609,7 +607,7 @@
       "versionNoticeAt": null,
       "nextVersionAt": "2026-12-14T12:00:00+08:00",
       "nextVersionEstimated": false,
-      "previewBannerUrl": "https://fcupload.happyelements.com/official/image/20261030/5b1563e3a59f3bb6a1a06412316b453e.png",
+      "previewBannerUrl": "/assets/games/1205.webp",
       "previewUrl": "https://live.bilibili.com/1722167546",
       "previewAt": "2026-12-05T19:00:00+08:00",
       "codesExpireAt": null,
@@ -5162,7 +5160,7 @@
       "gameId": "ba-global",
       "title": "出航！万魔船～真琴议长的华丽避暑～",
       "startAt": "2026-11-10T10:00:00+08:00",
-      "endAt": "2026-11-24T10:00:59+08:00",
+      "endAt": "2026-11-24T10:00:00+08:00",
       "category": "活动",
       "sourceType": "manual",
       "sourceName": "人工录入",
