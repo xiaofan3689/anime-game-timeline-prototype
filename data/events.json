@@ -137,7 +137,7 @@
     }
   ],
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T15:15:09+00:00",
+  "generatedAt": "2026-12-05T05:28:18+00:00",
   "games": [
     {
       "id": "ys",
@@ -610,8 +610,8 @@
       "nextVersionAt": "2026-12-14T12:00:00+08:00",
       "nextVersionEstimated": false,
       "previewBannerUrl": "https://fcupload.happyelements.com/official/image/20261030/5b1563e3a59f3bb6a1a06412316b453e.png",
-      "previewUrl": null,
-      "previewAt": null,
+      "previewUrl": "https://live.bilibili.com/1722167546",
+      "previewAt": "2026-12-05T19:00:00+08:00",
       "codesExpireAt": null,
       "previewCodes": [],
       "previousVersionAt": null,
