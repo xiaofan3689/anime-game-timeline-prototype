@@ -485,14 +485,16 @@
       "syncWithSra": false,
       "previousVersionAt": null,
       "updateReferenceAt": null,
-      "preDownloadAt": null,
+      "preDownloadAt": "2026-12-11T11:00:00+08:00",
       "officialUrl": "https://fcupload.happyelements.com",
       "previewRecapUrl": null,
       "previewBannerUrl": "/assets/games/1205.webp",
       "previewUrl": "https://live.bilibili.com/1722167546",
       "previewAt": "2026-12-05T19:00:00+08:00",
-      "codesExpireAt": null,
-      "previewCodes": []
+      "codesExpireAt": "2026-12-21T12:00:00+08:00",
+      "previewCodes": [
+        "SILVERPALACE1214"
+      ]
     },
     {
       "disabled": false,
