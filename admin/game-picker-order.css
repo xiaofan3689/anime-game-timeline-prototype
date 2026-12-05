@@ -1,0 +1,4 @@
+#picker-order-list { padding-inline-start: 1.75rem; }
+#picker-order-list li { padding-block: .4rem; border-bottom: 1px solid var(--ui-border, #45405e); }
+#picker-order .picker-order-controls { display: inline-flex; flex-wrap: wrap; gap: .4rem; margin-inline-start: .6rem; }
+#picker-order button { min-height: 44px; }
