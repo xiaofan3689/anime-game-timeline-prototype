@@ -8,6 +8,27 @@ from urllib.error import HTTPError
 from urllib.parse import urlparse
 
 
+RESEND_ERROR_HINTS = {
+    "invalid_api_key": "检查 Actions Secret RESEND_API_KEY 是否为当前 Resend 项目的有效密钥。",
+    "restricted_api_key": "检查密钥是否有发信权限，并允许使用 RESEND_FROM_EMAIL 对应的域名。",
+    "validation_error": "检查发件地址的域名是否已验证且属于该密钥所在的 Resend 项目。若使用测试发件地址，请检查测试收件限制。",
+}
+
+
+def resend_error(error):
+    try:
+        body = json.loads(error.read(8192))
+        name = body.get("name") if isinstance(body, dict) else None
+    except (ValueError, OSError):
+        name = None
+    prefix = f"审批邮件发送失败（HTTP {error.code}）"
+    if isinstance(name, str) and name in RESEND_ERROR_HINTS:
+        return f"{prefix} {name}。{RESEND_ERROR_HINTS[name]}"
+    if error.code == 403:
+        return f"{prefix} 检查 Resend 密钥的发信权限及发件域验证状态。"
+    return prefix
+
+
 def main():
     state = json.loads((Path(__file__).resolve().parents[1] / "data/SRA.json").read_text(encoding="utf-8"))
     pending = state["pending"]
@@ -41,7 +62,7 @@ def main():
             if not json.load(response).get("id"):
                 raise SystemExit("审批邮件未收到发送确认")
     except HTTPError as exc:
-        raise SystemExit(f"审批邮件发送失败（HTTP {exc.code}）") from None
+        raise SystemExit(resend_error(exc)) from None
 
 
 if __name__ == "__main__":
