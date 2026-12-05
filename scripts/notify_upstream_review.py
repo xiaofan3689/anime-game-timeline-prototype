@@ -14,8 +14,10 @@ def main():
     if not pending or datetime.now(timezone.utc) >= datetime.fromisoformat(pending["deadlineAt"]):
         return
     keys = ("UPSTREAM_REVIEW_EMAIL", "RESEND_FROM_EMAIL", "RESEND_API_KEY")
-    if any(not os.environ.get(key, "").strip() for key in keys):
-        raise SystemExit("缺少上游审批邮件配置，请检查 GitHub Actions Secrets 和 Variables")
+    config = {key: os.environ.get(key, "").strip() for key in keys}
+    missing = [key for key in keys if not config[key]]
+    if missing:
+        raise SystemExit("缺少上游审批邮件配置：" + ", ".join(missing))
     site = os.environ.get("SITE_URL", "").strip() or "https://ops.xiaofan3689.top"
     if urlparse(site).scheme != "https" or not urlparse(site).hostname:
         raise SystemExit("SITE_URL 必须是有效的 HTTPS 网址")
@@ -24,13 +26,13 @@ def main():
             f"批次：{pending['id']}\n抓取开始：{pending['startedAt']}\n截止：{pending['deadlineAt']}\n"
             f"打开协作者修改审批：{url}\n到期未处理的差异只在后台暂时生效，下一周期将继续与 GitHub 比对。")
     payload = json.dumps({
-        "from": os.environ["RESEND_FROM_EMAIL"],
-        "to": [os.environ["UPSTREAM_REVIEW_EMAIL"]],
+        "from": config["RESEND_FROM_EMAIL"],
+        "to": [config["UPSTREAM_REVIEW_EMAIL"]],
         "subject": "次元时刻：上游数据待审批",
         "text": text,
     }, ensure_ascii=False).encode("utf-8")
     request = Request("https://api.resend.com/emails", data=payload, method="POST", headers={
-        "Authorization": "Bearer " + os.environ["RESEND_API_KEY"],
+        "Authorization": "Bearer " + config["RESEND_API_KEY"],
         "Content-Type": "application/json",
         "Idempotency-Key": "upstream-review/" + pending["id"],
     })
