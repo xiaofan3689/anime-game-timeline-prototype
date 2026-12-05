@@ -137,7 +137,7 @@
     }
   ],
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T05:38:15+00:00",
+  "generatedAt": "2026-12-05T07:00:27+00:00",
   "games": [
     {
       "id": "ys",
@@ -353,14 +353,16 @@
       "version": "2026-11",
       "versionName": "国际服活动",
       "bannerUrl": "https://resource.starrailassistant.top/ba/activity/e6460b8402226ae0801765ad89806525972c61b1.webp",
-      "versionNoticeAt": null,
-      "nextVersionAt": null,
+      "versionNoticeAt": "2026-12-01T14:59:00+08:00",
+      "nextVersionAt": "2027-01-12T14:59:00+08:00",
       "nextVersionEstimated": false,
       "previewBannerUrl": "https://i1.hdslb.com/bfs/new_dyn/4af0b5d2cb355d26bb9206fb6c6fbdba401742377.jpg@1052w_!web-dynamic.webp",
       "previewUrl": "https://live.bilibili.com/21987615",
-      "previewAt": "2026-12-04T20:00:00+08:00",
-      "codesExpireAt": null,
-      "previewCodes": [],
+      "previewAt": "2026-11-12T14:59:00+08:00",
+      "codesExpireAt": "2026-11-21T14:59:00+08:00",
+      "previewCodes": [
+        "123"
+      ],
       "previousVersionAt": null,
       "updateReferenceAt": null,
       "preDownloadAt": null,
