@@ -137,7 +137,7 @@
     }
   ],
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T02:45:13+00:00",
+  "generatedAt": "2026-12-06T03:06:31+00:00",
   "games": [
     {
       "id": "ys",
@@ -7445,23 +7445,6 @@
       "sourceName": "SRA 社区整理",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/hyrz.json",
       "imageUrl": ""
-    },
-    {
-      "recurring": false,
-      "dailyCheckin": false,
-      "checkinTarget": 1,
-      "activityUrl": "",
-      "featured": false,
-      "id": "77ba51f8-9df5-4548-a37f-3a91b4d5c291",
-      "gameId": "planet",
-      "title": "公测前瞻兑换码",
-      "startAt": "2026-12-04T12:00:00+08:00",
-      "endAt": "2027-01-03T00:00:00+08:00",
-      "category": "奖励",
-      "sourceType": "manual",
-      "sourceName": "人工录入",
-      "sourceUrl": "",
-      "imageUrl": "/assets/games/planet/XBGD1204.webp"
     },
     {
       "id": "9dced3c1f390d08093bc",
