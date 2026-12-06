@@ -1,7 +1,17 @@
 function activityBucket(e){if(status(e)==="ended")return 2;return window.activityDone?.(e.id,e)?1:0}
 function gameOrderRank(id){const i=gameOrder.indexOf(id);return i<0?100000:i}
-let gameOrder=[];try{const saved=JSON.parse(localStorage.getItem("timeline-game-order-v1"));if(Array.isArray(saved))gameOrder=saved.filter(x=>typeof x==="string")}catch{}
-function compareTimeline(a,b){if(S.sortMode==="time")return Date.parse(a.startAt)-Date.parse(b.startAt)||a.gameId.localeCompare(b.gameId)||a.title.localeCompare(b.title);const bucket=e=>status(e)==="ended"?2:(window.activityDone?.(e.id,e)?1:0);const section=bucket(a)-bucket(b);if(section)return section;const ended=activityBucket(a)-activityBucket(b);if(ended)return ended;if(status(a)==="ended")return Date.parse(b.endAt)-Date.parse(a.endAt);const rank=id=>{const i=gameOrder.indexOf(id);return i<0?100000:i};return rank(a.gameId)-rank(b.gameId)||a.gameId.localeCompare(b.gameId)||({live:0,upcoming:1}[status(a)]-{live:0,upcoming:1}[status(b)])||Date.parse(a.startAt)-Date.parse(b.startAt)}
+const PERSONAL_GAME_ORDER_KEY="timeline-personal-game-order-v1";
+let gameOrder=[],personalGameOrder=readGameOrder(PERSONAL_GAME_ORDER_KEY);
+let legacyGameOrder=personalGameOrder===null?readGameOrder("timeline-game-order-v1"):null;
+
+function readGameOrder(key){
+ try{
+  const saved=JSON.parse(localStorage.getItem(key));
+  if(Array.isArray(saved))return [...new Set(saved.filter(id=>typeof id==="string"))];
+ }catch{}
+ return null;
+}
+function compareTimeline(a,b){if(S.sortMode==="time")return Date.parse(a.startAt)-Date.parse(b.startAt)||a.gameId.localeCompare(b.gameId)||a.title.localeCompare(b.title);const bucket=e=>status(e)==="ended"?2:(window.activityDone?.(e.id,e)?1:0);const section=bucket(a)-bucket(b);if(section)return section;const ended=activityBucket(a)-activityBucket(b);if(ended)return ended;if(status(a)==="ended")return Date.parse(b.endAt)-Date.parse(a.endAt);return gameOrderRank(a.gameId)-gameOrderRank(b.gameId)||a.gameId.localeCompare(b.gameId)||({live:0,upcoming:1}[status(a)]-{live:0,upcoming:1}[status(b)])||Date.parse(a.startAt)-Date.parse(b.startAt)}
 const TIMELINE_PREFS_KEY="timeline-filter-view-v1";let timelinePrefs={};try{timelinePrefs=JSON.parse(localStorage.getItem(TIMELINE_PREFS_KEY))||{}}catch{}
 const S={feed:null,status:["all","live","upcoming","ended"].includes(timelinePrefs.status)?timelinePrefs.status:"all",game:typeof timelinePrefs.game==="string"?timelinePrefs.game:"all",query:typeof timelinePrefs.query==="string"?timelinePrefs.query:"",progressFilter:["all","uncompleted","followed"].includes(timelinePrefs.progressFilter)?timelinePrefs.progressFilter:"all",selected:new Set(),scroll:null,followedOnly:timelinePrefs.followedOnly===true,endingSoon:timelinePrefs.endingSoon===true,horizonDays:[7,30].includes(Number(timelinePrefs.horizonDays))?Number(timelinePrefs.horizonDays):0,region:["cn","jp","global","unknown"].includes(timelinePrefs.region)?timelinePrefs.region:"all",sortMode:timelinePrefs.sortMode==="time"?"time":"game",view:timelinePrefs.view==="calendar"?"calendar":"timeline"};
 const $=id=>document.getElementById(id),DW=64,DAY=86400000,KEY="anime-timeline-games-v1";
@@ -102,9 +112,10 @@ function remain(end,now=Date.now()){
 function load(ids){$("choose-games").disabled=!ids.length;if(!ids.length)return true;try{const saved=JSON.parse(localStorage.getItem(KEY));if(Array.isArray(saved)){S.selected=new Set(saved.filter(id=>ids.includes(id)));enforceRegionSelection();return true}}catch{}return false}
 function save(){const ids=[...document.querySelectorAll("#game-options input:checked")].map(x=>x.value);if(!ids.length){$("picker-message").textContent="请至少选择一个游戏";return}S.selected=new Set(ids);window.dispatchEvent(new Event("timeline-preferences-changed"));try{localStorage.setItem(KEY,JSON.stringify(ids))}catch{}$("game-modal").hidden=true;normalizeGameOrder();render();openGameOrder()}
 function icon(g){const box=n("span","game-art"),src=url(g.iconUrl);if(src){const img=n("img");img.src=src;img.alt="";img.onload=()=>box.classList.add("has-image");img.onerror=()=>img.remove();box.append(img)}return box}
-let pickerOrder=[],pickerOrderRequest;
-function fetchPickerOrder(){
- if(pickerOrderRequest)return;
+let pickerOrder=[],pickerOrderRequest,pickerOrderLoading=false;
+function fetchPickerOrder({reload=false}={}){
+ if(pickerOrderRequest&&(!reload||pickerOrderLoading))return;
+ pickerOrderLoading=true;
  pickerOrderRequest=fetch("/data/game-picker-order.json",{cache:"no-store",signal:AbortSignal.timeout(5000)})
   .then(response=>{
    if(!response.ok)throw Error("选择游戏排序不可用");
@@ -113,6 +124,7 @@ function fetchPickerOrder(){
   .then(data=>{
    if(!Array.isArray(data.order))throw Error("选择游戏排序格式无效");
    pickerOrder=data.order;
+   if(S.feed&&normalizeGameOrder())render();
    if($("game-modal").hidden)return;
    const root=$("game-options"),focus=document.activeElement,scroll=$("game-modal").querySelector(".game-picker");
    const scrollTop=scroll?.scrollTop;
@@ -123,7 +135,8 @@ function fetchPickerOrder(){
    if(root.contains(focus))focus.focus({preventScroll:true});
    if(scroll)scroll.scrollTop=scrollTop;
   })
-  .catch(()=>{pickerOrderRequest=undefined});
+  .catch(()=>{pickerOrderRequest=undefined})
+  .finally(()=>{pickerOrderLoading=false});
 }
 function picker(){
  if(!S.feed?.games?.length)return;
@@ -395,6 +408,7 @@ async function refresh(options={}){
  const background=options.background===true;if(feedRefreshing||(background&&(document.hidden||homeHotBusy())))return;
  feedRefreshing=true;$('refresh').disabled=true;feedRetry.disabled=true;
  if(!S.feed)showFeedNotice('正在加载活动数据…');
+ fetchPickerOrder({reload:!background});
  try{
   const response=await fetch('/data/events.json',{cache:'no-store',signal:AbortSignal.timeout(15000)});if(!response.ok)throw Error('HTTP '+response.status);
   const incoming=validHotFeed(await response.json());
@@ -405,6 +419,7 @@ async function refresh(options={}){
   // Replace the authoritative snapshot, never union deleted activities back into it.
   S.feed=incoming;
   if(first){const ids=incoming.games.map(g=>g.id),saved=load(ids);if(ids.length&&!saved){S.selected=new Set();picker()}}
+  normalizeGameOrder();
   const stale=incoming.sources.filter(x=>x?.status!=='ok'),time=Number.isFinite(Date.parse(incoming.generatedAt))?fmt.format(new Date(incoming.generatedAt)):'未知';
   const fetched=incoming.sources.map(x=>Date.parse(x?.fetchedAt)).filter(Number.isFinite),latestFetch=fetched.length?Math.max(...fetched):NaN;
   $('updated-at').textContent='数据生成于 '+time;$('side-updated').textContent=time;
@@ -427,11 +442,84 @@ document.querySelectorAll("[data-status]").forEach(button=>button.onclick=()=>{s
 document.getElementById("admin-entry").addEventListener("dblclick",()=>location.assign(window.timelineSite?.opsPath("/admin/") || "/admin/"));
 
 const orderButton=n("button","","游戏排序");orderButton.type="button";document.querySelector(".top-actions").append(orderButton);
-const orderDialog=document.createElement("dialog");orderDialog.className="theme-dialog order-dialog";document.body.append(orderDialog);let orderDraft=[];
-function drawOrder(){orderDialog.replaceChildren();orderDialog.append(n("h2","","游戏分组排序"),n("p","","仅显示已选择的游戏，可上下调整顺序。未选游戏自动隐藏，重新选择后会显示回来。"));const list=n("div","order-list");orderDialog.append(list);if(!orderDraft.length)list.append(n("p","","暂无已选游戏，请先在“选择游戏”中勾选。"));for(const [i,id] of orderDraft.entries()){const row=n("div","order-row"),name=n("span","",S.feed.games.find(g=>g.id===id)?.name||id);if(!S.selected.has(id)){row.classList.add("unselected");name.textContent+="（未选择）"}row.append(name);for(const [label,delta] of [["上移",-1],["下移",1]]){const b=n("button","",label);b.type="button";b.disabled=i+delta<0||i+delta>=orderDraft.length||S.selected.has(id)!==S.selected.has(orderDraft[i+delta]);b.setAttribute("aria-label",name.textContent+label);b.onclick=()=>{[orderDraft[i],orderDraft[i+delta]]=[orderDraft[i+delta],orderDraft[i]];drawOrder()};row.append(b)}list.append(row)}const save=n("button","","保存排序"),cancel=n("button","","取消");save.onclick=()=>{gameOrder=[...orderDraft,...gameOrder.filter(id=>!orderDraft.includes(id))];try{localStorage.setItem("timeline-game-order-v1",JSON.stringify(gameOrder))}catch{alert("浏览器禁止保存，排序仅在本次访问有效")}render();orderDialog.close()};cancel.onclick=()=>orderDialog.close();const actions=n("div","order-actions");actions.append(save,cancel);orderDialog.append(actions)}
-function normalizedGameIds(ids,selected,previous){const unique=[...new Set(ids)],base=[...previous.filter(id=>unique.includes(id)),...unique.filter(id=>!previous.includes(id))];return [...base.filter(id=>selected.has(id)),...base.filter(id=>!selected.has(id))]}
-function normalizeGameOrder(){gameOrder=normalizedGameIds(S.feed.games.map(g=>g.id),S.selected,gameOrder);try{localStorage.setItem("timeline-game-order-v1",JSON.stringify(gameOrder))}catch{}}
-function openGameOrder(){if(!S.feed)return;orderDraft=normalizedGameIds(allowedGames().filter(g=>S.selected.has(g.id)).map(g=>g.id),S.selected,gameOrder);drawOrder();if(!orderDialog.open)orderDialog.showModal()}
+const orderDialog=document.createElement("dialog");
+orderDialog.className="theme-dialog order-dialog";
+document.body.append(orderDialog);
+let orderDraft=[],orderAtOpen=[];
+
+function sameGameOrder(a,b){return a.length===b.length&&a.every((id,i)=>id===b[i])}
+
+function normalizeGameOrder(){
+ const games=S.feed.games;
+ if(legacyGameOrder&&games.length){
+  // V1 also persisted automatic ordering. Migrate only a different order
+  // among games present in both the saved order and the current selection.
+  const catalogIds=new Set(games.map(game=>game.id));
+  const previous=legacyGameOrder.filter(id=>S.selected.has(id)&&catalogIds.has(id));
+  const previousIds=new Set(previous);
+  const catalogOrder=games.map(game=>game.id).filter(id=>previousIds.has(id));
+  personalGameOrder=sameGameOrder(previous,catalogOrder)?[]:legacyGameOrder;
+  legacyGameOrder=null;
+  try{localStorage.setItem(PERSONAL_GAME_ORDER_KEY,JSON.stringify(personalGameOrder))}catch{}
+ }
+ const order=personalGameOrder?.length?personalGameOrder:pickerOrder;
+ const next=window.orderGamePickerRows(games,order).map(game=>game.id);
+ const changed=!sameGameOrder(gameOrder,next);
+ gameOrder=next;
+ return changed;
+}
+
+function saveGameOrder(){
+ if(!sameGameOrder(orderDraft,orderAtOpen)){
+  const editedIds=new Set(orderDraft);
+  let index=0;
+  personalGameOrder=gameOrder.map(id=>editedIds.has(id)?orderDraft[index++]:id);
+  try{localStorage.setItem(PERSONAL_GAME_ORDER_KEY,JSON.stringify(personalGameOrder))}
+  catch{alert("浏览器禁止保存，排序仅在本次访问有效")}
+  normalizeGameOrder();
+  render();
+ }
+ orderDialog.close();
+}
+
+function drawOrder(){
+ orderDialog.replaceChildren();
+ orderDialog.append(n("h2","","游戏分组排序"),n("p","","仅显示已选游戏。调整并保存后，将使用你的个人顺序。"));
+ const list=n("div","order-list");
+ orderDialog.append(list);
+ if(!orderDraft.length)list.append(n("p","","暂无已选游戏，请先在“选择游戏”中勾选。"));
+ for(const [i,id] of orderDraft.entries()){
+  const row=n("div","order-row"),name=n("span","",S.feed.games.find(g=>g.id===id)?.name||id);
+  row.append(name);
+  for(const [label,delta] of [["上移",-1],["下移",1]]){
+   const button=n("button","",label);
+   button.type="button";
+   button.disabled=i+delta<0||i+delta>=orderDraft.length;
+   button.setAttribute("aria-label",name.textContent+label);
+   button.onclick=()=>{
+    [orderDraft[i],orderDraft[i+delta]]=[orderDraft[i+delta],orderDraft[i]];
+    drawOrder();
+   };
+   row.append(button);
+  }
+  list.append(row);
+ }
+ const save=n("button","","保存排序"),cancel=n("button","","取消");
+ save.onclick=saveGameOrder;
+ cancel.onclick=()=>orderDialog.close();
+ const actions=n("div","order-actions");
+ actions.append(save,cancel);
+ orderDialog.append(actions);
+}
+
+function openGameOrder(){
+ if(!S.feed)return;
+ const selectedIds=new Set(allowedGames().filter(g=>S.selected.has(g.id)).map(g=>g.id));
+ orderAtOpen=gameOrder.filter(id=>selectedIds.has(id));
+ orderDraft=[...orderAtOpen];
+ drawOrder();
+ if(!orderDialog.open)orderDialog.showModal();
+}
 orderButton.onclick=openGameOrder;
 
 // Update text only; do not rebuild cards or move the timeline every second.

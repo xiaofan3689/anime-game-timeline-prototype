@@ -1,0 +1,155 @@
+{
+  "aliases": {
+    "ba-cn": "bluearchive",
+    "ba-jp": "bluearchive",
+    "ba-global": "bluearchive"
+  },
+  "games": {
+    "ys": {
+      "cn": "https://ys.mihoyo.com/",
+      "global": "https://genshin.hoyoverse.com/",
+      "bilibili": "https://space.bilibili.com/401742377",
+      "x": "https://x.com/GenshinImpact"
+    },
+    "sr": {
+      "cn": "https://sr.mihoyo.com/",
+      "global": "https://hsr.hoyoverse.com/",
+      "bilibili": "https://space.bilibili.com/1340190821",
+      "x": "https://x.com/honkaistarrail"
+    },
+    "zzz": {
+      "cn": "https://zzz.mihoyo.com/",
+      "global": "https://zenless.hoyoverse.com/",
+      "bilibili": "https://space.bilibili.com/1636034895",
+      "x": "https://x.com/ZZZ_EN"
+    },
+    "hna": {
+      "cn": "https://yyjl.mihoyo.com/",
+      "global":"https://hna.hoyoverse.com",
+      "bilibili":"https://space.bilibili.com/3546886017387331",
+      "x":"https://x.com/HonkaiNA"
+    },
+    "nte": {
+      "cn": "https://yh.wanmei.com/",
+      "global": "https://nte.perfectworld.com/",
+      "bilibili":"https://space.bilibili.com/3546636978489848",
+      "x": "https://x.com/NTE_GL"
+    },
+    "sliver": {
+      "cn": "https://silverpalace.leyuansu.com/",
+      "global": "https://silverpalace.elementa.com/",
+      "bilibili":"https://space.bilibili.com/3546879304403742",
+      "x": "https://x.com/SilverPalace_EN"
+    },
+    "planet": {
+      "cn": "https://planet.mihoyo.com/",
+      "global": "https://petitplanet.hoyoverse.com/",
+      "bilibili":"https://space.bilibili.com/3546622923377024",
+      "x":"https://x.com/PetitPlanetGame"
+    },
+    "ak": {
+      "cn": "https://ak.hypergryph.com/",
+      "global": "https://www.arknights.global/",
+      "jp": "https://www.arknights.jp/",
+      "kr": "https://arknights.kr/",
+      "bilibili": "https://space.bilibili.com/161775300",
+      "x": "https://x.com/ArknightsEN"
+    },
+    "end": {
+      "cn": "https://endfield.hypergryph.com/",
+      "global": "https://endfield.gryphline.com/",
+      "bilibili":"https://space.bilibili.com/1265652806",
+      "x": "https://x.com/EndfieldEN"
+    },
+    "ap": {
+      "cn": "https://azurpromilia.manjuu.com/",
+      "global":"https://azurpromilia.juumy-pte.com/",
+      "bilibili":"https://space.bilibili.com/3546569016085336",
+      "x": "https://x.com/AzurPromilia_EN"
+    },
+    "bluearchive": {
+      "name": "蔚蓝档案",
+      "cn": "https://bluearchive-cn.com/",
+      "global": "https://bluearchive.nexon.com/",
+      "bilibili":"https://space.bilibili.com/3493265644980448",
+      "jp": "https://bluearchive.jp/",
+      "x": "https://x.com/Blue_ArchiveJP"
+    },
+    "infinitynikki": {
+      "cn": "https://infinitynikki.papegames.com/",
+      "global": "https://infinitynikki.infoldgames.com/",
+      "bilibili":"https://space.bilibili.com/3461576715667734",
+      "x": "https://x.com/InfinityNikkiEN"
+    },
+    "ananta": {
+      "cn":"https://ananta.163.com/",
+      "global": "https://www.anantagame.com/",
+      "bilibili":"https://space.bilibili.com/3494379073309365",
+      "x": "https://x.com/Ananta_EN"
+    },
+    "xtlr": {
+      "cn":"https://stellasora.yostar.cn/",
+      "global": "https://stellasora.global/",
+      "bilibili":"https://space.bilibili.com/3546645778139206",
+      "x": "https://x.com/StellaSoraEN"
+    },
+    "ww": {
+      "cn": "https://mc.kurogames.com/",
+      "global": "https://wutheringwaves.kurogames.com/",
+      "bilibili":"https://space.bilibili.com/1955897084",
+      "x": "https://x.com/Wuthering_Waves"
+    },
+    "pgr": {
+      "cn": "https://pns.kurogames.com/",
+      "global": "https://pgr.kurogame.net/",
+      "bilibili":"https://space.bilibili.com/382651856",
+      "jp": "https://grayraven.jp/",
+      "x": "https://x.com/PGR_GLOBAL"
+    },
+    "gf2": {
+      "cn": "https://gf2.sunborngame.com/",
+      "global": "https://gf2exilium.sunborngame.com/",
+      "bilibili":"https://space.bilibili.com/697654195",
+      "x": "https://x.com/GFL2EXILIUM_EN"
+    },
+    "bd2": {
+      "global": "https://www.browndust2.com/",
+      "x": "https://x.com/BrownDust2_EN"
+    },
+    "czn": {
+      "cn":"https://czn.qq.com/",
+      "global": "https://chaoszeronightmare.onstove.com/",
+      "bilibili":"https://space.bilibili.com/3546720799557898",
+      "x":"https://x.com/CZN_Official_EN"
+    },
+    "nikke": {
+      "cn": "https://nikke.qq.com/",
+      "global": "https://nikke-en.com/",
+      "bilibili":"https://space.bilibili.com/3546733590087876",
+      "jp": "https://nikke-jp.com/",
+      "kr": "https://nikke-kr.com/",
+      "x": "https://x.com/NIKKE_en"
+    },
+    "hyrz": {
+      "cn": "https://hyrz.qq.com/"
+    },
+    "shuilingmiao": {
+      "cn": "https://www.shuilingmiao.com/",
+      "bilibili":"https://space.bilibili.com/3707011178957484"
+    },
+    "fgo": {
+      "cn": "https://game.bilibili.com/fgo/",
+      "global": "https://fate-go.us/",
+      "bilibili":"https://space.bilibili.com/233108841",
+      "jp": "https://www.fate-go.jp/",
+      "kr": "https://fgo.netmarble.com/",
+      "x": "https://x.com/FateGO_USA"
+    },
+    "snowbreak": {
+      "cn": "https://www.cbjq.com/",
+      "global": "https://snowbreak.amazingseasun.com/",
+      "bilibili":"https://space.bilibili.com/1409863611",
+      "x": "https://x.com/SnowbreakEN"
+    }
+  }
+}

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>游戏官网与 B 站 · 次元时刻</title>
+  <link rel="stylesheet" href="/game-links/style.css?v=3">
+  <script src="/lib/game-picker-order.js?v=1" defer></script>
+  <script src="/game-links/page.js?v=3" defer></script>
+</head>
+<body>
+  <a class="skip" href="#directory">跳到游戏目录</a>
+  <header class="masthead">
+    <a href="/">次元时刻</a>
+    <a class="return-link" href="/">返回活动时刻表</a>
+  </header>
+  <main id="directory">
+    <header class="intro">
+      <div class="intro-copy">
+        <h1>游戏官网<br><span>与 B 站主页</span></h1>
+        <p>按游戏查找各区服官网、国服 B 站和国际服 X（推特）主页。</p>
+      </div>
+    </header>
+    <section aria-labelledby="list-title">
+      <div class="toolbar">
+        <div>
+          <h2 id="list-title">游戏目录</h2>
+          <p id="link-note">首次收录 · 链接待逐条复核。未收录表示暂无可用记录。</p>
+        </div>
+        <div class="controls" id="controls" hidden>
+          <label>
+            <span>按游戏名称查找</span>
+            <input type="search" id="game-search" placeholder="例如 原神、蔚蓝档案" autocomplete="off">
+          </label>
+          <label class="selection"><input type="checkbox" id="selected-only"> 仅看已选</label>
+        </div>
+      </div>
+      <p id="status" role="status">正在读取游戏目录…</p>
+      <button type="button" id="retry" hidden>重新加载</button>
+      <noscript><p>请启用 JavaScript 以加载最新的游戏名单。</p></noscript>
+      <ul class="directory" id="game-list" aria-describedby="link-note"></ul>
+    </section>
+  </main>
+</body>
+</html>
