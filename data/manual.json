@@ -870,7 +870,7 @@
       "dailyCheckin": false,
       "checkinTarget": 1,
       "activityUrl": "",
-      "disabled": false,
+      "disabled": true,
       "featured": false,
       "id": "77ba51f8-9df5-4548-a37f-3a91b4d5c291",
       "gameId": "planet",
