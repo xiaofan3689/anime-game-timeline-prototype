@@ -137,7 +137,7 @@
     }
   ],
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T12:14:11+00:00",
+  "generatedAt": "2026-12-06T02:45:13+00:00",
   "games": [
     {
       "id": "ys",
@@ -6091,18 +6091,6 @@
       "sourceName": "人工录入",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/zzz.json",
       "imageUrl": ""
-    },
-    {
-      "id": "878d36d0d7539b74757e",
-      "gameId": "end",
-      "title": "烟火生缘",
-      "startAt": "2026-11-25T06:00:00+08:00",
-      "endAt": "2031-12-04T10:00:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://fz.wiki/wiki/%E6%B4%BB%E5%8A%A8/%E7%83%9F%E7%81%AB%E7%94%9F%E7%BC%98%C2%B711%E6%9C%8825%E6%97%A5",
-      "imageUrl": "https://assets.fz.wiki/27a62342d7861270/9415b09695597f5e.png"
     },
     {
       "id": "47151365205a75a26874",
