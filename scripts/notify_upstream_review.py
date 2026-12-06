@@ -9,23 +9,43 @@ from urllib.parse import urlparse
 
 
 RESEND_ERROR_HINTS = {
+    "missing_api_key": "检查 Actions Secret RESEND_API_KEY 是否传入发信步骤。",
     "invalid_api_key": "检查 Actions Secret RESEND_API_KEY 是否为当前 Resend 项目的有效密钥。",
-    "restricted_api_key": "检查密钥是否有发信权限，并允许使用 RESEND_FROM_EMAIL 对应的域名。",
-    "validation_error": "检查发件地址的域名是否已验证且属于该密钥所在的 Resend 项目。若使用测试发件地址，请检查测试收件限制。",
+    "invalid_permission": "检查 RESEND_API_KEY 的发信权限和域名限制。",
+    "restricted_api_key": "检查密钥是否有效、是否有发信权限，以及是否允许使用 RESEND_FROM_EMAIL 对应的域名。",
+    "suspended_api_key": "Resend 已暂停此密钥，请在对应团队的 API Keys 页面确认状态。",
+    "validation_error": "请在 Resend Logs 查看该请求的字段校验详情。",
+    "rate_limit_exceeded": "Resend 请求频率已达上限。",
+    "daily_quota_exceeded": "Resend 当日发信额度已用完。",
+    "monthly_quota_exceeded": "Resend 当月发信额度已用完。",
 }
 
 
 def resend_error(error):
     try:
         body = json.loads(error.read(8192))
-        name = body.get("name") if isinstance(body, dict) else None
     except (ValueError, OSError):
-        name = None
+        body = None
     prefix = f"审批邮件发送失败（HTTP {error.code}）"
-    if isinstance(name, str) and name in RESEND_ERROR_HINTS:
-        return f"{prefix} {name}。{RESEND_ERROR_HINTS[name]}"
+    if isinstance(body, dict):
+        # Resend 的原始错误文本可能含有收件地址，只输出预设提示。
+        for field in ("name", "code", "error"):
+            name = body.get(field)
+            if not isinstance(name, str) or name not in RESEND_ERROR_HINTS:
+                continue
+            hint = RESEND_ERROR_HINTS[name]
+            if name == "validation_error":
+                message = body.get("message")
+                message = message.lower() if isinstance(message, str) else ""
+                if "domain is not verified" in message:
+                    hint = "Resend 拒绝了未验证的发件域。检查密钥对应团队中 RESEND_FROM_EMAIL 的完整域名是否已验证。"
+                elif "only send testing emails" in message:
+                    hint = "Resend 启用了测试收件限制。请使用已验证域名的发件地址。"
+                elif "api key is invalid" in message:
+                    hint = RESEND_ERROR_HINTS["invalid_api_key"]
+            return f"{prefix} {name}。{hint}"
     if error.code == 403:
-        return f"{prefix} 检查 Resend 密钥的发信权限及发件域验证状态。"
+        return f"{prefix} 未识别返回的错误类型。请在 Resend Logs 按运行时间查找 POST /emails 的拒绝详情。"
     return prefix
 
 
