@@ -137,7 +137,7 @@
     }
   ],
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T03:06:31+00:00",
+  "generatedAt": "2026-12-06T04:23:00+00:00",
   "games": [
     {
       "id": "ys",
@@ -620,7 +620,7 @@
       "updateReferenceAt": null,
       "preDownloadAt": "2026-12-11T11:00:00+08:00",
       "officialUrl": "https://fcupload.happyelements.com",
-      "previewRecapUrl": null,
+      "previewRecapUrl": "https://www.bilibili.com/opus/1278330448005562423",
       "syncWithSra": false,
       "dataMaintenance": "manual"
     },
