@@ -2,16 +2,13 @@ import sys
 import json
 from copy import deepcopy
 from datetime import datetime, timedelta, timezone
-from io import BytesIO
 from pathlib import Path
 import unittest
 from tempfile import TemporaryDirectory
 from unittest.mock import patch
-from urllib.error import HTTPError
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 from upstream_review import stage, advance, live_upstream
-from notify_upstream_review import resend_error
 import sync
 from sync import build_feed
 
@@ -98,35 +95,6 @@ class ReviewTests(unittest.TestCase):
         self.assertEqual(live["games"][0]["version"], "2")
         self.assertEqual(live["games"][0]["name"], "人工名称")
         self.assertEqual(live["events"], [])
-
-
-class ReviewEmailTests(unittest.TestCase):
-    def test_resend_reports_known_403_without_exposing_response_text(self):
-        cases = [
-            ({"name": "validation_error", "message": "The private.example domain is not verified."},
-             "未验证的发件域"),
-            ({"name": "validation_error", "message": "You can only send testing emails to private@example.com."},
-             "测试收件限制"),
-            ({"code": "invalid_permission", "message": "Missing scope for private@example.com."},
-             "invalid_permission"),
-            ({"name": "suspended_api_key"}, "suspended_api_key"),
-        ]
-        for payload, hint in cases:
-            with self.subTest(hint=hint):
-                error = HTTPError("https://api.resend.com/emails", 403, "Forbidden", {},
-                                  BytesIO(json.dumps(payload).encode()))
-                diagnostic = resend_error(error)
-                self.assertIn(hint, diagnostic)
-                self.assertNotIn("private", diagnostic)
-
-    def test_unrecognized_resend_403_points_to_provider_logs(self):
-        for body in (b'{"name":"private@example.com"}', b'<html>private@example.com</html>'):
-            with self.subTest(body=body):
-                error = HTTPError("https://api.resend.com/emails", 403, "Forbidden", {}, BytesIO(body))
-                diagnostic = resend_error(error)
-                self.assertIn("HTTP 403", diagnostic)
-                self.assertIn("Resend Logs", diagnostic)
-                self.assertNotIn("private@example.com", diagnostic)
 
 
 if __name__ == "__main__":

@@ -3,6 +3,44 @@ import {file, mainRepo} from '../../../lib/collaborator-github.js';
 import {createDataPR} from '../../../lib/github-data-pr.js';
 
 const path = 'data/SRA.json';
+const FETCH_INTERVAL = 8 * 60 * 60 * 1000;
+const SCHEDULE_INTERVAL = 15 * 60 * 1000;
+
+function nextScheduledRun(now) {
+  return Math.floor(now / SCHEDULE_INTERVAL) * SCHEDULE_INTERVAL + SCHEDULE_INTERVAL;
+}
+
+export function reviewNotice(state, now = Date.now()) {
+  const pending = state.pending;
+  if (pending) {
+    const deadlineAt = Date.parse(pending.deadlineAt);
+    if (now < deadlineAt) {
+      return {
+        status:'pending',
+        batchId:pending.id,
+        changeCount:pending.changes.length,
+        startedAt:Date.parse(pending.startedAt),
+        deadlineAt
+      };
+    }
+    return {
+      status:'expired',
+      batchId:pending.id,
+      changeCount:pending.changes.length,
+      deadlineAt,
+      nextReviewAt:nextScheduledRun(now)
+    };
+  }
+  if (!state.lastReview?.timedOut) return null;
+  const lastFetchAt = Date.parse(state.lastFetchAt);
+  const dueAt = Number.isFinite(lastFetchAt) ? lastFetchAt + FETCH_INTERVAL : now;
+  return {
+    status:'expired',
+    batchId:state.lastReview.id,
+    deadlineAt:Date.parse(state.lastReview.resolvedAt),
+    nextReviewAt:dueAt > now ? dueAt : nextScheduledRun(now)
+  };
+}
 
 export function applyDecisions(state, input, now) {
   const pending = state.pending;
@@ -37,7 +75,12 @@ export const onRequest = endpoint(async ({request, env}) => {
   if (!['GET','PUT'].includes(request.method)) return json({error:'方法不支持'},405);
   const current = await file(env.GH_TOKEN, mainRepo(env), env.GH_BRANCH || 'main', path);
   const state = current.data;
-  if (request.method === 'GET') return json({sha:current.sha, pending:state.pending, lastReview:state.lastReview});
+  if (request.method === 'GET') return json({
+    sha:current.sha,
+    pending:state.pending,
+    lastReview:state.lastReview,
+    reviewNotice:reviewNotice(state)
+  });
   const input = await body(request);
   if (input.sha !== current.sha) throw fail('审批已更新，请重新加载后提交',409);
   const data = applyDecisions(state,input,Date.now());
