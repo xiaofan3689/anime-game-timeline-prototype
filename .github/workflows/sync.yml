@@ -284,7 +284,7 @@ jobs:
       - name: Notify admin of pending upstream review
         env:
           UPSTREAM_REVIEW_EMAIL: ${{ secrets.UPSTREAM_REVIEW_EMAIL || secrets.ALERT_EMAIL }}
-          RESEND_FROM_EMAIL: ${{ vars.RESEND_FROM_EMAIL || secrets.RESEND_FROM_EMAIL || 'remind@aaa.reminds.xiaofan3689.top' }}
+          RESEND_FROM_EMAIL: ${{ vars.RESEND_FROM_EMAIL || secrets.RESEND_FROM_EMAIL || 'admin@aaa.reminds.xiaofan3689.top' }}
           RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
           SITE_URL: ${{ vars.SITE_URL }}
         run: python scripts/notify_upstream_review.py
