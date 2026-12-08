@@ -137,7 +137,7 @@
     }
   ],
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T15:34:52+00:00",
+  "generatedAt": "2026-12-08T16:12:48+00:00",
   "games": [
     {
       "id": "ys",
@@ -179,7 +179,9 @@
       "previewUrl": "https://live.bilibili.com/1890951177",
       "previewAt": "2026-12-09T19:30:00+08:00",
       "codesExpireAt": null,
-      "previewCodes": [],
+      "previewCodes": [
+        "YHDOUYIN1217"
+      ],
       "previousVersionAt": null,
       "updateReferenceAt": null,
       "preDownloadAt": null,
