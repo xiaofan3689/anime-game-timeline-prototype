@@ -16,7 +16,6 @@ on:
       - '.github/workflows/sync.yml'
 
   schedule:
-    # Refresh upstream every eight hours, and check deadline every fifteen minutes.
     - cron: '30 4,12,20 * * *'
 
 permissions:
