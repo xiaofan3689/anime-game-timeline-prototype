@@ -137,7 +137,7 @@
     }
   ],
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T07:41:45+00:00",
+  "generatedAt": "2026-12-08T15:34:52+00:00",
   "games": [
     {
       "id": "ys",
@@ -4934,14 +4934,19 @@
       "imageUrl": "https://i0.hdslb.com/bfs/new_dyn/5a7270904dae97fb073e3858f976cb493546636978489848.jpg"
     },
     {
+      "recurring": false,
+      "dailyCheckin": true,
+      "checkinTarget": 7,
+      "activityUrl": "",
+      "featured": false,
       "id": "1cc33a7dd9a1e65f7020",
       "gameId": "pgr",
       "title": "7日登录签到奖励",
       "startAt": "2026-11-05T11:00:00+08:00",
       "endAt": "2026-12-16T05:00:00+08:00",
       "category": "活动",
-      "sourceType": "community",
-      "sourceName": "SRA 社区整理",
+      "sourceType": "manual",
+      "sourceName": "人工录入",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/pgr.json",
       "imageUrl": ""
     },
@@ -5454,18 +5459,6 @@
       "sourceName": "人工录入",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/ww.json",
       "imageUrl": "https://prod-alicdn-community.kurobbs.com/forum/d03c6285c8aa45499c09d47c9f046ade20261111.png"
-    },
-    {
-      "id": "fa3789d381e10f03de2c",
-      "gameId": "ww",
-      "title": "第二索拉：为名之梦",
-      "startAt": "2026-11-12T11:00:00+08:00",
-      "endAt": "2026-12-21T11:59:59+08:00",
-      "category": "休闲活动",
-      "sourceType": "community",
-      "sourceName": "SRA 社区整理",
-      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ww.json",
-      "imageUrl": "https://prod-alicdn-community.kurobbs.com/forum/43b0d7169ece4880836058eebdf7c1a220261111.png"
     },
     {
       "id": "0fefa80a366faab6eb82",
@@ -6259,54 +6252,6 @@
       "imageUrl": "https://webcnstatic.yostar.net/ba_cn_web/prod/upload/news/GzTI9p3a.jpeg"
     },
     {
-      "id": "964e209b3aadfdc727dd",
-      "gameId": "ba-cn",
-      "title": "【预告】限时招募：冬",
-      "startAt": "2026-11-26T04:00:00+08:00",
-      "endAt": "2026-12-10T13:59:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://bluearchive-cn.com/news/2023",
-      "imageUrl": "https://webcnstatic.yostar.net/ba_cn_web/prod/upload/news/D4l4b0R6.png"
-    },
-    {
-      "id": "ac642e89b5fe133aad09",
-      "gameId": "ba-cn",
-      "title": "【预告】限时招募：时雨",
-      "startAt": "2026-11-26T04:00:00+08:00",
-      "endAt": "2026-12-10T13:59:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://bluearchive-cn.com/news/2022",
-      "imageUrl": "https://webcnstatic.yostar.net/ba_cn_web/prod/upload/news/oLa4hYvU.png"
-    },
-    {
-      "id": "1b84ca090d2ce025ac57",
-      "gameId": "ba-cn",
-      "title": "【预告】限时招募：美代",
-      "startAt": "2026-11-26T04:00:00+08:00",
-      "endAt": "2026-12-10T13:59:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://bluearchive-cn.com/news/2024",
-      "imageUrl": "https://webcnstatic.yostar.net/ba_cn_web/prod/upload/news/dnxIlxYu.png"
-    },
-    {
-      "id": "05a6d5bca1adaae8dd10",
-      "gameId": "ba-cn",
-      "title": "【预告】限时招募：美游",
-      "startAt": "2026-11-26T04:00:00+08:00",
-      "endAt": "2026-12-10T13:59:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://bluearchive-cn.com/news/2021",
-      "imageUrl": "https://webcnstatic.yostar.net/ba_cn_web/prod/upload/news/a1qe7Q3o.png"
-    },
-    {
       "id": "adfe534f3809b09a19d8",
       "gameId": "ww",
       "title": "回音盈域",
@@ -6667,30 +6612,6 @@
       "imageUrl": "https://i0.hdslb.com/bfs/new_dyn/13e21e998566cef8e41f4ae287c17fc11340190821.jpg"
     },
     {
-      "id": "cf935fea357204952e9b",
-      "gameId": "zzz",
-      "title": "3.4版本限时频段",
-      "startAt": "2026-11-30T12:10:00+08:00",
-      "endAt": "2027-01-12T14:59:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/zzz",
-      "imageUrl": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/11/18/b37fd809097eae961219fd7e1431b039_637600861530154627_transformed.jpg"
-    },
-    {
-      "id": "41bfb0cf0d779a695609",
-      "gameId": "zzz",
-      "title": "「点映返礼」活动说明",
-      "startAt": "2026-11-30T14:00:00+08:00",
-      "endAt": "2027-01-13T05:59:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/zzz",
-      "imageUrl": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/11/30/39d650d57005f446904098e4efc63443_8562958246357934451_transformed.png"
-    },
-    {
       "id": "113a3a08e273c15e9ee6",
       "gameId": "zzz",
       "title": "新剧情：主线第三季第五章 「长日终尽」",
@@ -6799,28 +6720,21 @@
       "imageUrl": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/11/30/606b4b1dda0910b6bfad3fa0681525a3_7964491332666985241_transformed.png"
     },
     {
+      "recurring": false,
+      "dailyCheckin": false,
+      "checkinTarget": 1,
+      "activityUrl": "",
+      "featured": false,
       "id": "113801eae489375ba9dc",
       "gameId": "zzz",
       "title": "「全新放送」活动说明",
       "startAt": "2026-12-01T16:10:00+08:00",
       "endAt": "2027-01-12T03:59:00+08:00",
       "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
+      "sourceType": "manual",
+      "sourceName": "人工录入",
       "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/zzz",
       "imageUrl": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/11/30/bdd285b6385e780c72e1fd17b5962dec_8267247028037065159_transformed.png"
-    },
-    {
-      "id": "7e73df0649aa89874bde",
-      "gameId": "zzz",
-      "title": "「潜能预演·惊雷飞羽」活动说明",
-      "startAt": "2026-12-01T16:40:00+08:00",
-      "endAt": "2027-01-13T05:59:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/zzz",
-      "imageUrl": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/11/30/9fee5d74b66a1b393f36a808e793fa1d_3801116279264471665_transformed.png"
     },
     {
       "id": "ff4a9d2769b3daf67617",
@@ -6845,18 +6759,6 @@
       "sourceName": "game-schedule",
       "sourceUrl": "https://www.gamekee.com/ba/730766.html",
       "imageUrl": "//cdnimg-v2.gamekee.com/wiki2.0/pro/829/images/w_1280/h_720/492704/2026/10/24/19270302mwuqat94.webp"
-    },
-    {
-      "id": "654c0b46696bd2bb3e03",
-      "gameId": "zzz",
-      "title": "「回归丽都 梦现新生」活动说明",
-      "startAt": "2026-12-02T10:00:00+08:00",
-      "endAt": "2027-01-13T05:59:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/zzz",
-      "imageUrl": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/12/01/96642e365e2d780b5ac5001868cf618d_3222976547431215820_transformed.png"
     },
     {
       "id": "6cc79183f46ca97388e0",
@@ -7051,14 +6953,19 @@
       "imageUrl": ""
     },
     {
+      "recurring": false,
+      "dailyCheckin": false,
+      "checkinTarget": 1,
+      "activityUrl": "",
+      "featured": false,
       "id": "8580fb9dde8648fb5f24",
       "gameId": "ba-cn",
       "title": "【预告】限时活动：沙勒总决算",
       "startAt": "2026-12-03T04:00:00+08:00",
       "endAt": "2026-12-17T13:59:00+08:00",
       "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
+      "sourceType": "manual",
+      "sourceName": "人工录入",
       "sourceUrl": "https://bluearchive-cn.com/news/2018",
       "imageUrl": "https://webcnstatic.yostar.net/ba_cn_web/prod/upload/news/6kD-uYgU.png"
     },
@@ -7265,18 +7172,6 @@
       "sourceName": "game-schedule",
       "sourceUrl": "https://bluearchive-cn.com/news/2019",
       "imageUrl": "https://webcnstatic.yostar.net/ba_cn_web/prod/upload/news/E886_emA.png"
-    },
-    {
-      "id": "dc790beb799aedf66b15",
-      "gameId": "ba-cn",
-      "title": "沙勒总决算",
-      "startAt": "2026-12-03T14:00:00+08:00",
-      "endAt": "2026-12-17T14:00:59+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "SRA 社区整理",
-      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ba-cn.json",
-      "imageUrl": "https://resource.starrailassistant.top/ba/activity/9166afb38aaebf5080ef5a7d35f2991bf14e7795.webp"
     },
     {
       "id": "e4e3981ff6c5926ed142",
