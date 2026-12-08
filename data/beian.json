@@ -7,9 +7,17 @@
     "text": "甘公网安备62010302001882号",
     "url": "https://beian.mps.gov.cn/#/query/webSearch?code=62010302001882"
   },
-  "custom": [],
+  "custom": [
+    {
+      "id": "3621eae8b5ac4b3cad06abd7d6742fbe",
+      "name": "萌备",
+      "text": "萌ICP备20263689号",
+      "url": "https://icp.gov.moe/?keyword=20263689"
+    }
+  ],
   "order": [
     "icp",
-    "police"
+    "police",
+    "custom:3621eae8b5ac4b3cad06abd7d6742fbe"
   ]
 }
