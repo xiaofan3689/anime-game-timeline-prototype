@@ -11,7 +11,7 @@
 </head>
 <body class="ops-ui beian-settings">
   <main>
-    <header><div><h1>备案展示设置</h1><p>分别设置首页最下方的 ICP 备案与公安联网备案。未填写的项目不会显示。</p></div></header>
+    <header><div><h1>备案展示设置</h1><p>管理首页最下方的固定备案与自定义备案项目。未填写的项目不会显示。</p></div></header>
     <section class="editor" aria-label="备案编辑">
       <form id="beian-form">
         <fieldset>
@@ -24,10 +24,22 @@
           <label>展示文字<input name="policeText" maxlength="100" autocomplete="off" placeholder="例如：京公网安备 XXXXXXXXXXXXXX号"></label>
           <label>跳转链接<input name="policeUrl" type="url" maxlength="2048" autocomplete="off" placeholder="https://www.beian.gov.cn/portal/registerSystemInfo?recordcode=..."></label>
         </fieldset>
+        <section class="beian-custom" aria-labelledby="beian-custom-title">
+          <div class="beian-custom-heading">
+            <div><h2 id="beian-custom-title">自定义备案项目</h2><p>项目名称仅用于后台识别；主站显示备案文字并链接到指定页面。</p></div>
+            <button type="button" id="beian-custom-add">添加项目</button>
+          </div>
+          <div id="beian-custom-list"></div>
+          <p id="beian-custom-empty">尚未添加自定义备案项目。</p>
+        </section>
+        <section class="beian-order" aria-labelledby="beian-order-title">
+          <div><h2 id="beian-order-title">主站显示顺序</h2><p>使用上移、下移调整全部备案项目的排列。未填写的项目仍会隐藏。</p></div>
+          <ol id="beian-order-list"></ol>
+        </section>
         <section class="beian-preview" aria-labelledby="beian-preview-title">
           <h2 id="beian-preview-title">主站页脚预览</h2>
           <p class="site-beian" id="beian-preview-link" hidden></p>
-          <p id="beian-preview-empty">填写任一备案的文字和链接后可预览。两项备案都留空时，首页隐藏备案信息。</p>
+          <p id="beian-preview-empty">填写任一固定或自定义备案项目后可预览。所有项目留空时，首页隐藏备案信息。</p>
         </section>
         <div class="actions">
           <button type="submit" id="beian-save" disabled>保存并发布</button>

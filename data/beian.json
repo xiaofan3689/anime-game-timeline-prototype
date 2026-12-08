@@ -6,5 +6,10 @@
   "police": {
     "text": "甘公网安备62010302001882号",
     "url": "https://beian.mps.gov.cn/#/query/webSearch?code=62010302001882"
-  }
+  },
+  "custom": [],
+  "order": [
+    "icp",
+    "police"
+  ]
 }

@@ -1,4 +1,8 @@
 .site-beian {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .65rem 1.5rem;
   margin: .6rem 0 0;
   font-size: .875rem;
   line-height: 1.6;
@@ -12,15 +16,42 @@
 .site-beian-link-police { display: inline-flex; align-items: center; gap: .35rem; }
 .site-beian-police-icon { width: 18px; height: 20px; flex: 0 0 auto; object-fit: contain; }
 .site-beian a:focus-visible { outline: 2px solid #c6abfc; outline-offset: 4px; }
-.site-beian-separator { display: inline-block; margin: 0 .75rem; color: var(--ui-muted, #a7b0c4); }
-@media (max-width: 34rem) {
-  .site-beian-separator { display: block; height: .5rem; margin: 0; font-size: 0; }
-}
 .beian-settings main { width: min(100%, 44rem); }
 .beian-settings #beian-form { grid-template-columns: minmax(0, 1fr); }
 .beian-settings fieldset { display: grid; gap: .85rem; margin: 0; padding: 1rem; border: 1px solid #4a415e; border-radius: 12px; }
 .beian-settings legend { padding: 0 .35rem; color: #eef0f7; font-size: 1rem; font-weight: 700; }
+.beian-settings .beian-custom { display: grid; gap: 1rem; border-top: 1px solid #4a415e; padding-top: 1rem; }
+.beian-settings .beian-custom-heading { display: flex; align-items: flex-start; justify-content: space-between; gap: 1rem; }
+.beian-settings .beian-custom-heading h2 { margin: 0; font-size: 1rem; }
+.beian-settings .beian-custom-heading p { margin: .35rem 0 0; }
+.beian-settings #beian-custom-add,
+.beian-settings .beian-custom-remove { flex: 0 0 auto; border: 0; border-radius: 7px; padding: 9px 13px; color: #fff; cursor: pointer; }
+.beian-settings #beian-custom-add { background: #6756aa; }
+.beian-settings #beian-custom-add:disabled { opacity: .5; cursor: default; }
+.beian-settings #beian-custom-list { display: grid; gap: 1rem; }
+.beian-settings .beian-custom-item { position: relative; padding-right: 8.5rem; }
+.beian-settings .beian-custom-remove { position: absolute; top: .65rem; right: 1rem; background: #633344; }
+.beian-settings #beian-custom-empty { margin: 0; }
+.beian-settings .beian-order { display: grid; gap: 1rem; border-top: 1px solid #4a415e; padding-top: 1rem; }
+.beian-settings .beian-order h2 { margin: 0; font-size: 1rem; }
+.beian-settings .beian-order p { margin: .35rem 0 0; }
+.beian-settings #beian-order-list { display: grid; gap: .55rem; margin: 0; padding: 0; list-style: none; counter-reset: beian-order; }
+.beian-settings #beian-order-list li { display: flex; align-items: center; gap: 1rem; min-height: 44px; padding: .55rem .65rem; border: 1px solid #4a415e; border-radius: 10px; counter-increment: beian-order; }
+.beian-settings #beian-order-list li::before { content: counter(beian-order); color: #a7b0c4; font-variant-numeric: tabular-nums; }
+.beian-settings #beian-order-list li > span:first-of-type { margin-right: auto; }
+.beian-settings .beian-order-actions { display: flex; gap: .45rem; }
+.beian-settings .beian-order-actions button { border: 0; border-radius: 7px; padding: 7px 10px; background: #6756aa; color: #fff; cursor: pointer; }
+.beian-settings .beian-order-actions button:disabled { opacity: .4; cursor: default; }
 .beian-settings .beian-preview { border-top: 1px solid #4a415e; padding-top: 1rem; }
 .beian-settings .beian-preview h2 { font-size: 1rem; margin: 0; }
 .beian-settings .beian-preview p { margin: .5rem 0 0; }
 .beian-settings #beian-status:empty { display: none; }
+@media (max-width: 34rem) {
+  .site-beian { align-items: flex-start; gap: .7rem; }
+  .site-beian-link { flex-basis: 100%; }
+  .beian-settings .beian-custom-heading { display: grid; }
+  .beian-settings .beian-custom-item { padding-right: 1rem; }
+  .beian-settings .beian-custom-remove { position: static; justify-self: start; }
+  .beian-settings #beian-order-list li { align-items: flex-start; flex-wrap: wrap; }
+  .beian-settings .beian-order-actions { flex-basis: 100%; padding-left: 1.25rem; }
+}
