@@ -55,6 +55,10 @@ async function setup({offline = false} = {}) {
   });
   const evaluate = script => runInContext(script, context);
   evaluate(source.slice(0, source.indexOf(';(()=>')).replace('\nload();', ''));
+  // Both scripts run as classic scripts in the same page, in this order.
+  const picker = readFileSync(new URL('../admin/game-picker-order.js', import.meta.url), 'utf8');
+  evaluate(picker);
+  assert.equal(typeof elements.get('load-picker-order').onclick, 'function');
   await evaluate('load()');
   return {gameId, elements, evaluate};
 }
