@@ -3,13 +3,15 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {createContext, runInContext} from 'node:vm';
 
-test('admin activity editor selects a game for new activities and preserves the game on existing activities', async () => {
+async function setup({offline = false} = {}) {
   const source = readFileSync(new URL('../admin/app.js', import.meta.url), 'utf8');
   const elements = new Map();
   function node() {
+    let value = '';
     return {
       options: [],
-      value: '',
+      get value() { return value; },
+      set value(next) { value = this.options.some(option => option.value === next) ? next : ''; },
       replaceChildren() { this.options = []; this.value = ''; },
       add(option) {
         this.options.push(option);
@@ -20,10 +22,16 @@ test('admin activity editor selects a game for new activities and preserves the 
     };
   }
   const gameId = Object.assign(node(), {name: 'gameId', type: 'select-one'});
-  elements.set('event-form', {elements: Object.assign([gameId], {gameId}), reset() {}});
+  elements.set('event-form', {
+    elements: Object.assign([gameId], {gameId}),
+    reset() { gameId.value = gameId.options[0]?.value ?? ''; }
+  });
   const data = {
     games: [{id: 'manual', name: '人工游戏'}],
-    events: [{id: 'existing', gameId: 'archived-game', title: '历史活动'}]
+    events: [
+      {id: 'existing', gameId: 'archived-game', title: '历史活动'},
+      {id: 'planet-event', gameId: 'planet', title: '星布谷地活动'}
+    ]
   };
   const context = createContext({
     document: {
@@ -33,20 +41,47 @@ test('admin activity editor selects a game for new activities and preserves the 
       },
       createElement: node
     },
-    window: {},
+    window: {addEventListener() {}},
     location: {hash: ''},
     Option: function (label, value) { Object.assign(this, {label, value}); },
     fetch: async path => path === '/api/admin/manual'
       ? Response.json({sha: 'test', data})
-      : new Response('temporarily unavailable', {status: 503})
+      : offline
+        ? new Response('temporarily unavailable', {status: 503})
+        : Response.json({
+          games: [{id: 'planet', name: '星布谷地'}, {id: 'ananta', name: '无限大'}],
+          events: []
+        })
   });
-  // Exercise the real load, render, and edit functions without the unrelated page integrations.
-  runInContext(source.slice(0, source.indexOf('function saveForm(')) + '\n' +
-    source.slice(source.indexOf('async function normalizeEventIds('), source.indexOf(';(()=>')), context);
-  await runInContext('load()', context);
-  runInContext('edit("event", -1)', context);
+  const evaluate = script => runInContext(script, context);
+  evaluate(source.slice(0, source.indexOf(';(()=>')).replace('\nload();', ''));
+  await evaluate('load()');
+  return {gameId, elements, evaluate};
+}
+
+test('admin activity editor uses manual games during a feed failure and preserves historical game IDs', async () => {
+  const {gameId, evaluate} = await setup({offline: true});
+  evaluate('edit("event", -1)');
   assert.equal(gameId.value, 'manual');
-  runInContext('edit("event", 0)', context);
+  evaluate('edit("event", 0)');
   assert.equal(gameId.value, 'archived-game');
   assert.deepEqual(gameId.options.map(option => option.value), ['manual', 'archived-game']);
+});
+
+test('both new-activity buttons use the currently selected catalog game even with no events', async () => {
+  const {gameId, elements, evaluate} = await setup();
+  evaluate('$("manage-events").onclick()');
+  const filter = elements.get('manage-game-filter');
+  assert.equal(filter.value, 'planet');
+  filter.value = 'ananta';
+  filter.onchange();
+  assert.match(elements.get('managed-events').textContent, /暂无活动/);
+  elements.get('add-selected-event').onclick();
+  assert.equal(gameId.value, 'ananta');
+  elements.get('new-event').onclick();
+  assert.equal(gameId.value, 'ananta');
+  assert.equal(gameId.options.find(option => option.value === 'ananta')?.label, '无限大（ananta）');
+  evaluate('edit("event", 1)');
+  assert.equal(gameId.value, 'planet');
+  assert.equal(gameId.options.find(option => option.value === 'planet')?.label, '星布谷地（planet）');
 });

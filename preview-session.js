@@ -15,6 +15,11 @@ async function buildPreviewHTML(html,feed,id){
  const script=doc.createElement('script');script.textContent='('+previewBootstrap.toString()+')('+JSON.stringify(feed).replace(/</g,()=>String.fromCharCode(92)+'u003c')+','+JSON.stringify(id)+','+JSON.stringify(location.origin)+');';
  const sources=[...doc.querySelectorAll('script')];const scripts=[];
  for(const old of sources){const src=old.getAttribute('src');if(src&&(/cdn-cgi\/|cloudflareinsights|rocket-loader/.test(src))){old.remove();continue}const type=old.getAttribute('type');if(type&& !['text/javascript','application/javascript','text/rocketscript','module'].includes(type))continue;
+ // The filing footer reads live site data and is outside the activity draft preview.
+ if(type==='module'&&src){
+  const url=new URL(src,location.origin+'/');
+  if(url.origin===location.origin&&url.pathname==='/beian.js'){old.remove();continue}
+ }
  const copy=doc.createElement('script');if(type==='module')throw Error('预览尚不支持此页面的模块脚本，请检查首页资源');if(src){const url=new URL(src,location.origin+'/');if(url.origin!==location.origin)throw Error('预览外部脚本需要适配：'+url.hostname);const response=await fetch(url,{cache:'no-store'});if(!response.ok||response.redirected||(response.headers.get('content-type')||'').includes('text/html'))throw Error('预览脚本读取失败：'+url.pathname);copy.textContent=await response.text()}else copy.textContent=old.textContent;old.remove();scripts.push(copy)}
  for(const copy of scripts)doc.body.append(copy);
  doc.head.prepend(base,script);return '<!doctype html>'+doc.documentElement.outerHTML;
