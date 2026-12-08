@@ -137,7 +137,7 @@
     }
   ],
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T16:12:48+00:00",
+  "generatedAt": "2026-12-08T16:23:01+00:00",
   "games": [
     {
       "id": "ys",
@@ -4737,6 +4737,23 @@
       "sourceName": "game-schedule",
       "sourceUrl": "https://www.tajiduo.com/bbs/index.html#/post?postId=526328",
       "imageUrl": "https://bbs-upload.tajiduo.com/20261029/10100006/M6MPO0DIV1QR8QJO74122MKMOH83FOBR.jpeg"
+    },
+    {
+      "recurring": false,
+      "dailyCheckin": false,
+      "checkinTarget": 1,
+      "activityUrl": "https://ba-account-migration.yostar.co.jp/",
+      "featured": true,
+      "id": "a40a2289-f3f2-483a-880e-d707bc55d2fc",
+      "gameId": "ba-jp",
+      "title": "发行商变更-账号迁移手续",
+      "startAt": "2026-11-01T00:17:00+08:00",
+      "endAt": "2027-01-15T00:01:00+08:00",
+      "category": "公告",
+      "sourceType": "manual",
+      "sourceName": "人工录入",
+      "sourceUrl": "",
+      "imageUrl": "https://static.nexon.co.jp/cmn-jp/transfer/bluearchive/common/logo.png"
     },
     {
       "id": "1f900b79b27a2deb07e7",
