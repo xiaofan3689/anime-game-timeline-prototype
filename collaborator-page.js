@@ -12,14 +12,46 @@ function renderEvents(){const root=$('event-list');root.replaceChildren();const 
 for(const e of state.events.filter(e=>e.gameId===current&&!e.disabled)){const box=document.createElement('article');box.className='collab-event';box.dataset.eventId=e.id;for(const [label,name,type] of [['隐藏活动（首页和邮件均排除）','hidden','checkbox'],['循环活动（仅日签达标可完成）','recurring','checkbox'],['日签活动','dailyCheckin','checkbox'],['所需签到次数','checkinTarget','number'],['活动网址','activityUrl'],['活动名称','title'],['分类','category'],['精华活动','featured','checkbox'],['开始时间','startAt','datetime-local'],['结束时间','endAt','datetime-local'],['Banner URL','imageUrl'],['官方公告 URL','sourceUrl']])box.append(field(label,name,type,e[name]));const remove=document.createElement('button');remove.type='button';remove.textContent='删除此人工活动 / 覆盖';remove.onclick=()=>{collect();e.disabled=true;dirty=true;renderEvents();renderSources()};box.append(remove);if(Date.parse(e.endAt)<=Date.now()){archived.append(box);ended++}else root.append(box)}if(ended)root.append(archived)}
 function renderSources(){const root=$('source-events');root.replaceChildren();for(const e of catalog.filter(e=>e.gameId===current)){const b=document.createElement('button');b.type='button';b.textContent=e.title+' · '+local(e.endAt);b.disabled=state.events.some(x=>x.id===e.id&&!x.disabled);b.onclick=()=>{collect();state.events=state.events.filter(x=>x.id!==e.id);state.events.push(Object.fromEntries(['id','gameId','title','category','featured','hidden','recurring','dailyCheckin','checkinTarget','activityUrl','startAt','endAt','imageUrl','sourceUrl'].filter(k=>e[k]!==undefined).map(k=>[k,e[k]])));dirty=true;renderEvents();renderSources()};root.append(b)}}
 function drawHistory(){const root=$('history');root.replaceChildren();const groups=[['pending','待审核'],['preparing','创建中'],['merging','合并中'],['failed','创建失败'],['returned','已退回'],['rejected','已拒绝'],['merged','已通过']];for(const [status,title] of groups){const rows=history.filter(x=>x.status===status);if(!rows.length)continue;const details=document.createElement('details');details.open=status==='pending';const summary=document.createElement('summary');summary.textContent=title+'（'+rows.length+'）';details.append(summary);for(const p of rows){const row=document.createElement('article');row.className='feedback-record';row.append(Object.assign(document.createElement('p'),{textContent:p.id+' · '+(p.note||'')}));if(p.pr_url){const a=document.createElement('a');a.href=p.pr_url;a.target='_blank';a.rel='noopener noreferrer';a.textContent='查看 GitHub PR';row.append(a)}if(status==='pending'){const withdraw=document.createElement('button');withdraw.textContent='撤回并修改';withdraw.onclick=()=>run(async()=>{if(!confirm('撤回将关闭当前PR并载入草稿，是否继续？'))return;await api('collaborator/data','POST',{action:'withdraw',id:p.id});await load();message('已撤回，请修改后保存、预览并重新提交；沿用原编号')});row.append(withdraw)}if(status==='returned'){const b=document.createElement('button');b.textContent='重新修改';b.onclick=()=>run(async()=>{await api('collaborator/data','POST',{action:'restore',id:p.id});await load();message('已载入退回前数据，请修改后重新保存并提交')});row.append(b)}if(['returned','rejected'].includes(status)){const b=document.createElement('button');b.textContent='删除提案记录';b.onclick=()=>run(async()=>{await api('collaborator/data','POST',{action:'delete',id:p.id});await load()});row.append(b)}details.append(row)}root.append(details)}}
-async function load(){const b=await api('collaborator/data');state=b.data;revision=b.revision;catalog=b.sourceEvents;history=b.items;dirty=false;stale=!!b.stale;if(stale){message('当前草稿基于旧版本，主仓库已有更新。请点击“放弃草稿并加载最新数据”更新数据。');$('save').disabled=true;$('submit').disabled=true}$('identity').textContent=b.email+' · 分配游戏：'+b.games.join('、');$('game-select').replaceChildren(...state.games.map(g=>new Option(g.name,g.id)));current=$('game-select').value;renderGame();drawHistory();$('save').disabled=stale;$('submit').disabled=stale;await connection()}
+async function load(){
+ const select=$('game-select');
+ const addEvent=$('add-event');
+ select.disabled=addEvent.disabled=true;
+ let b;
+ try{
+  b=await api('collaborator/data');
+ }catch(error){
+  state=null;
+  $('save').disabled=$('submit').disabled=$('estimate').disabled=true;
+  select.replaceChildren(new Option('游戏列表加载失败，请重新加载',''));
+  for(const id of ['game-fields','event-list','source-events'])$(id).replaceChildren();
+  throw error;
+ }
+ state=b.data;
+ revision=b.revision;
+ catalog=b.sourceEvents;
+ history=b.items;
+ dirty=false;
+ stale=!!b.stale;
+ $('identity').textContent=b.email+' · 分配游戏：'+b.games.join('、');
+ select.replaceChildren(...state.games.map(game=>new Option(game.name,game.id)));
+ if(!state.games.length)select.add(new Option('尚未分配可维护的游戏',''));
+ if(state.games.some(game=>game.id===current))select.value=current;
+ current=select.value;
+ select.disabled=addEvent.disabled=$('estimate').disabled=!current;
+ renderGame();
+ drawHistory();
+ $('save').disabled=$('submit').disabled=!current||stale;
+ if(!current)message('请联系管理员分配要维护的游戏。');
+ else if(stale)message('当前草稿基于旧版本，主仓库已有更新。请点击“放弃草稿并加载最新数据”更新数据。');
+ await connection();
+}
 async function connection(){ $('fork-form').hidden=true;$('app-install').hidden=true;$('github-form').elements.forkRepo.required=false;$('github-form').elements.forkRepo.closest('label').hidden=true;const b=await api('collaborator/github');$('oauth-start').disabled=false;$('oauth-start').textContent=b.appConfigured?'使用 GitHub App 授权':'配置未完成，点击查看原因';$('app-connect').closest('.collab-card').hidden=!b.useGithub;$('submit-mode').value=b.useGithub?'personal':'robot';$('submit-mode').disabled=true;$('app-install').hidden=true;if(b.installUrl)$('app-install').href=b.installUrl;$('connection').textContent=b.connection?'已授权：'+b.connection.login+' · '+(b.connection.fork_repo||'尚未验证 Fork'):'尚未绑定 GitHub'}
 async function save(){collect();const b=await api('collaborator/data','PUT',{data:state,revision});revision=b.revision;dirty=false;message('草稿已保存，请预览验证后提交');if(confirm('是否进入草稿主页预览？'))await window.launchContentPreview({})}
-async function run(fn){if(busy)return;busy=true;$('save').disabled=true;$('submit').disabled=true;try{await fn()}catch(e){message(e.message)}finally{busy=false;$('save').disabled=!state||stale;$('submit').disabled=!state||stale}}
+async function run(fn){if(busy)return;busy=true;$('save').disabled=true;$('submit').disabled=true;try{await fn()}catch(e){message(e.message)}finally{busy=false;$('save').disabled=!state||!current||stale;$('submit').disabled=!state||!current||stale}}
 $('game-select').onchange=()=>{collect();current=$('game-select').value;renderGame()};
-$('add-event').onclick=()=>{if(!state)return;collect();state.events.push({id:crypto.randomUUID(),gameId:current,title:'',category:'活动',startAt:'',endAt:'',imageUrl:'',sourceUrl:'',featured:false});dirty=true;renderEvents()};
+$('add-event').onclick=()=>{if(!state||!current)return;collect();state.events.push({id:crypto.randomUUID(),gameId:current,title:'',category:'活动',startAt:'',endAt:'',imageUrl:'',sourceUrl:'',featured:false});dirty=true;renderEvents()};
 $('save').onclick=()=>run(save);$('submit').onclick=()=>run(async()=>{if(dirty)await save();message($('submit-mode').value==='robot'?'正在创建管理员代提交 PR…':'正在创建本人署名 Commit 与 App PR…');const b=await api('collaborator/submit','POST',{revision,mode:$('submit-mode').value});await load();message('提案已提交：'+b.id+'。PR已创建，等待管理员审批。')});
-$('reload').onclick=()=>run(async()=>{if(!confirm('放弃当前草稿，重新读取主仓库最新数据？已提交提案不会删除。'))return;await api('collaborator/data','DELETE');await load();message('已加载最新数据')});
+$('reload').onclick=()=>run(async()=>{if(!confirm('放弃当前草稿，重新读取主仓库最新数据？已提交提案不会删除。'))return;await api('collaborator/data','DELETE');await load();if(current&&!stale)message('已加载最新数据')});
 $('history-refresh').onclick=()=>run(async()=>{const b=await api('collaborator/data');history=b.items;drawHistory();message('处理结果已更新')});
 $('estimate').onclick=()=>{const root=$('game-fields'),notice=root.querySelector('[name=versionNoticeAt]').value;if(!notice){message('请先填写版本公告时间');return}root.querySelector('[name=nextVersionAt]').value=local(new Date(Date.parse(notice+':00+08:00')+42*86400000).toISOString());root.querySelector('[name=nextVersionEstimated]').checked=true;dirty=true};
 $('github-form').onsubmit=e=>{e.preventDefault();const form=e.currentTarget;run(async()=>{try{const b=await api('collaborator/github','POST',{forkRepo:form.elements.forkRepo.value.trim(),token:form.elements.token.value.trim()});message('GitHub 本人身份已验证：'+b.login);await connection()}finally{form.elements.token.value=''}})};

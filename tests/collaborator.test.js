@@ -17,7 +17,7 @@ const root=fileURLToPath(new URL('../',import.meta.url));
 const temp=mkdtempSync(join(tmpdir(),'collab-v79-test-')),dbfile=join(temp,'test.sqlite');
 const sqlite=new DatabaseSync(':memory:');
 function sql(query,args=[],mode='run',script=false){if(script){sqlite.exec(query);return {}}const q=sqlite.prepare(query);if(mode==='first')return q.get(...args)||null;if(mode==='all')return {results:q.all(...args)};return {meta:{changes:Number(q.run(...args).changes)}}}
-const db={prepare(q){return {bind(...args){return {async first(){return sql(q,args,'first')},async all(){return sql(q,args,'all')},async run(){return sql(q,args)}}},async all(){return sql(q,[],'all')}}}};
+const db={prepare(q){return {bind(...args){return {async first(){return sql(q,args,'first')},async all(){return sql(q,args,'all')},async run(){return sql(q,args)}}},async all(){return sql(q,[],'all')},async run(){return sql(q)}}}};
 const env={APPLICATION_DB:db,ACCESS_TEAM_DOMAIN:'https://test.cloudflareaccess.com',ACCESS_AUD:'admin-aud',COLLABORATOR_ACCESS_AUD:'collab-aud',ADMIN_EMAIL:'admin@test.example',GH_OWNER:'owner',GH_REPO:'timeline',GH_BRANCH:'main',GH_TOKEN:'admin-fake',TOKEN_ENCRYPTION_KEY:'ab'.repeat(32)};
 const alice='alice@test.example',base='1'.repeat(40),head='2'.repeat(40);
 const baseData={games:[{id:'aa',name:'A',iconUrl:''},{id:'bb',name:'B',iconUrl:''}],events:[]};
@@ -38,7 +38,11 @@ before(async()=>{
   if(path==='/repos/owner/timeline')return response({private:false,permissions:{push:options.headers.Authorization==='Bearer admin-fake'}});
   if(path==='/repos/alice/timeline')return response({fork:true,full_name:'alice/timeline',owner:{id:42},parent:{full_name:'owner/timeline'},permissions:{push:true}});
   if(path.endsWith('/branches/main'))return response({commit:{sha:base}});
-  if(path.endsWith('/contents/data/events.json'))return response({sha:'events',content:encodeText(JSON.stringify(catalog))});
+  if(path.endsWith('/contents/data/events.json')){
+   assert.equal(options.headers.Accept,'application/vnd.github.object+json');
+   return response({sha:'a'.repeat(40),type:'file',encoding:'none',content:''});
+  }
+  if(path.endsWith('/git/blobs/'+'a'.repeat(40)))return response({sha:'a'.repeat(40),encoding:'base64',content:encodeText(JSON.stringify(catalog))});
   if(path.endsWith('/git/refs')&&method==='POST'){ref=b.sha;return response({object:{sha:ref}},201)}
   if(path.includes('/git/ref/heads/'))return ref?response({object:{sha:ref}}):response({message:'Not Found'},404);
   if(path.endsWith('/contents/data/manual.json')){
@@ -59,10 +63,21 @@ before(async()=>{
 after(()=>{globalThis.fetch=fetchOriginal;rmSync(temp,{recursive:true,force:true})});
 async function request(fn,path,method='GET',input,who='alice',extra={}){const headers={'Cf-Access-Jwt-Assertion':tokens[who],...extra};if(method!=='GET')headers.Origin='https://site.test';if(input)headers['Content-Type']='application/json';const r=await fn({env,request:new Request('https://site.test'+path,{method,headers,body:input?JSON.stringify(input):undefined})});return {status:r.status,body:await r.json()}}
 test('GET succeeds without Origin; forged email headers and wrong audience do not authenticate',async()=>{
- const a=await request(dataAPI,'/api/collaborator/data');assert.equal(a.status,200);assert.equal(a.body.data.games.length,1);assert.equal(a.body.data.games[0].id,'aa');
+ const a=await request(dataAPI,'/api/collaborator/data');assert.equal(a.status,200,JSON.stringify(a.body));assert.equal(a.body.data.games.length,1);assert.equal(a.body.data.games[0].id,'aa');
  assert.equal((await request(dataAPI,'/api/collaborator/data','GET',null,'outsider',{'X-Collaborator-Email':alice})).status,403);
  assert.equal((await request(dataAPI,'/api/collaborator/data','GET',null,'admin')).status,401);
  const bad=await dataAPI({env,request:new Request('https://site.test/api/collaborator/data',{headers:{'X-Collaborator-Email':alice,'Cf-Access-Authenticated-User-Email':alice}})});assert.equal(bad.status,401);
+});
+test('an expanded game assignment is detected even when a previous draft has no games',async()=>{
+ const draft=sql('SELECT data FROM collaborator_drafts_v79 WHERE email=?',[alice],'first');
+ sql('UPDATE collaborator_drafts_v79 SET data=? WHERE email=?',[JSON.stringify({games:[],events:[]}),alice]);
+ try{
+  const result=await request(dataAPI,'/api/collaborator/data');
+  assert.equal(result.status,409);
+  assert.match(result.body.error,/重新|加载最新数据/);
+ }finally{
+  sql('UPDATE collaborator_drafts_v79 SET data=? WHERE email=?',[draft.data,alice]);
+ }
 });
 test('scope rejects foreign games, stolen event IDs, disabled changes, unknown fields; encryption binds email',async()=>{
  const data=scoped(baseData,catalog,['aa']);data.games[0].disabled=true;assert.throws(()=>mergeScoped(baseData,catalog,data,['aa']));data.games[0].disabled=false;
