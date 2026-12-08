@@ -1800,6 +1800,23 @@
       "endAt": "2026-12-16T05:00:00+08:00",
       "imageUrl": "",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/pgr.json"
+    },
+    {
+      "hidden": false,
+      "recurring": false,
+      "dailyCheckin": false,
+      "checkinTarget": 1,
+      "activityUrl": "https://ba-account-migration.yostar.co.jp/",
+      "disabled": false,
+      "featured": true,
+      "id": "a40a2289-f3f2-483a-880e-d707bc55d2fc",
+      "gameId": "ba-jp",
+      "title": "发行商变更-账号迁移手续",
+      "category": "公告",
+      "startAt": "2026-11-01T00:17:00+08:00",
+      "endAt": "2027-01-15T00:01:00+08:00",
+      "imageUrl": "https://static.nexon.co.jp/cmn-jp/transfer/bluearchive/common/logo.png",
+      "sourceUrl": ""
     }
   ]
 }
