@@ -1,0 +1,21 @@
+.site-beian {
+  margin: .6rem 0 0;
+  font-size: .875rem;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+.site-beian a {
+  color: var(--ui-text, #e8def8);
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+.site-beian a:focus-visible { outline: 2px solid #c6abfc; outline-offset: 4px; }
+.site-beian-separator { color: var(--ui-muted, #a7b0c4); }
+.beian-settings main { width: min(100%, 44rem); }
+.beian-settings #beian-form { grid-template-columns: minmax(0, 1fr); }
+.beian-settings fieldset { display: grid; gap: .85rem; margin: 0; padding: 1rem; border: 1px solid #4a415e; border-radius: 12px; }
+.beian-settings legend { padding: 0 .35rem; color: #eef0f7; font-size: 1rem; font-weight: 700; }
+.beian-settings .beian-preview { border-top: 1px solid #4a415e; padding-top: 1rem; }
+.beian-settings .beian-preview h2 { font-size: 1rem; margin: 0; }
+.beian-settings .beian-preview p { margin: .5rem 0 0; }
+.beian-settings #beian-status:empty { display: none; }
