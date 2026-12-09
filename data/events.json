@@ -137,7 +137,7 @@
     }
   ],
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T04:32:59+00:00",
+  "generatedAt": "2026-12-09T04:46:21+00:00",
   "games": [
     {
       "id": "ys",
@@ -332,7 +332,7 @@
       "iconUrl": "https://bluearchive.nexon.com/favicon.ico",
       "version": "2026-12",
       "versionName": "日服活动",
-      "bannerUrl": "https://resource.starrailassistant.top/ba/activity/40abca2464469bdd0009ae686851bbed96153abc.webp",
+      "bannerUrl": "https://resource.starrailassistant.top/ba/activity/e260649cbf1a82ac059abc15efbba9c012b63458.webp",
       "versionNoticeAt": null,
       "nextVersionAt": null,
       "nextVersionEstimated": false,
@@ -7529,18 +7529,6 @@
       "imageUrl": "//i0.hdslb.com/bfs/game/bd490809f017015e9d3115c84d49efa09b9f7a97.png"
     },
     {
-      "id": "7707cc6235d36e99bcd0",
-      "gameId": "ba-jp",
-      "title": "【复刻】「魔法少女Heavy Caliber～艾拉的野心与正义的资格～」",
-      "startAt": "2026-12-09T02:00:00+08:00",
-      "endAt": "2026-12-23T02:00:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://www.gamekee.com/ba/735509.html",
-      "imageUrl": "//cdnimg-v2.gamekee.com/wiki2.0/pro/829/images/w_1280/h_720/492704/2026/11/8/26511287mxejflq8.webp"
-    },
-    {
       "id": "e2c97278e5f57546dd9c",
       "gameId": "ba-jp",
       "title": "合同火力演习「突破演习」",
@@ -7563,6 +7551,18 @@
       "sourceName": "SRA 社区整理",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/end.json",
       "imageUrl": "https://data.akedata.wiki/public/images/assets/beyond/dynamicassets/gameplay/ui/sprites/activity/activity_tab_bg_stamina.png"
+    },
+    {
+      "id": "7707cc6235d36e99bcd0",
+      "gameId": "ba-jp",
+      "title": "【复刻】「魔法少女Heavy Caliber～艾拉的野心与正义的资格～」",
+      "startAt": "2026-12-09T10:00:00+08:00",
+      "endAt": "2026-12-23T10:00:59+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ba-jp.json",
+      "imageUrl": "https://resource.starrailassistant.top/ba/activity/e260649cbf1a82ac059abc15efbba9c012b63458.webp"
     },
     {
       "id": "a0558648dd264b60b3f8",
