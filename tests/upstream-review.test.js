@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {applyDecisions} from '../functions/api/admin/upstream-review.js';
+import {applyDecisions,reviewNotice} from '../functions/api/admin/upstream-review.js';
 
 const pending = {
   id:'batch', deadlineAt:'2026-12-01T20:00:00Z', decisions:{},
@@ -16,4 +16,25 @@ test('admin can save individual choices while rejecting non-event hides, wrong b
   assert.throws(()=>applyDecisions(state,{...input,id:'old'},now));
   assert.throws(()=>applyDecisions(state,input,now+1000));
   assert.throws(()=>applyDecisions(state,{...input,decisions:[{id:'games:a:bannerUrl',decision:'hide'}]},now));
+});
+
+test('upstream review notice reports active deadline and overdue next review time', () => {
+  const active=reviewNotice({pending:{...pending,startedAt:'2026-12-01T12:00:00Z'}},Date.parse('2026-12-01T19:00:00Z'));
+  assert.equal(active.status,'pending');
+  assert.equal(active.changeCount,2);
+  assert.equal(active.deadlineAt,Date.parse(pending.deadlineAt));
+
+  const expired=reviewNotice({pending:{...pending,startedAt:'2026-12-01T12:00:00Z'}},Date.parse('2026-12-01T20:01:00Z'));
+  assert.equal(expired.status,'expired');
+  assert.equal(expired.nextReviewAt,Date.parse('2026-12-01T20:30:00Z'));
+});
+
+test('timed out review keeps an in-site estimate until the next batch exists', () => {
+  const state={
+    pending:null,
+    lastFetchAt:'2026-12-01T16:00:00Z',
+    lastReview:{id:'old',timedOut:true,resolvedAt:'2026-12-01T20:00:00Z'}
+  };
+  assert.equal(reviewNotice(state,Date.parse('2026-12-01T21:00:00Z')).nextReviewAt,Date.parse('2026-12-02T04:30:00Z'));
+  assert.equal(reviewNotice({...state,lastReview:{...state.lastReview,timedOut:false}},Date.now()),null);
 });
