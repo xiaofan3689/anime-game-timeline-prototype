@@ -137,7 +137,7 @@
     }
   ],
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T11:50:30+00:00",
+  "generatedAt": "2026-12-09T11:59:44+00:00",
   "games": [
     {
       "id": "ys",
@@ -182,7 +182,8 @@
       "previewCodes": [
         "YHDOUYIN1217",
         "CRAZYPUKALAND",
-        "RVROMANCE"
+        "RVROMANCE",
+        "FINALE1217"
       ],
       "previousVersionAt": null,
       "updateReferenceAt": null,
