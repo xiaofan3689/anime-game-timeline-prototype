@@ -137,7 +137,7 @@
     }
   ],
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T16:23:01+00:00",
+  "generatedAt": "2026-12-09T04:32:59+00:00",
   "games": [
     {
       "id": "ys",
@@ -7445,6 +7445,30 @@
       "imageUrl": ""
     },
     {
+      "id": "8a92a0e435dae3e64167",
+      "gameId": "pgr",
+      "title": "【七周年快乐】时轨迹记",
+      "startAt": "2026-12-06T10:00:00+08:00",
+      "endAt": "2027-01-27T05:00:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/pns",
+      "imageUrl": "https://prod-alicdn-community.kurobbs.com/forum/eb80876a73434c7ebd16f19827c4edcc20261207.png"
+    },
+    {
+      "id": "4838912832401bd87055",
+      "gameId": "ys",
+      "title": "地脉移涌",
+      "startAt": "2026-12-07T04:00:00+08:00",
+      "endAt": "2026-12-14T03:59:59+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ys.json",
+      "imageUrl": "https://sdk.hoyoverse.com/upload/ann/2022/12/07/e2c3f903679858d612bab9b391191da7_4620723103386718323.jpg"
+    },
+    {
       "id": "3d5fcf84f72d9875e7d5",
       "gameId": "zzz",
       "title": "「畅所欲言茶话会!」活动说明",
@@ -7505,6 +7529,30 @@
       "imageUrl": "//i0.hdslb.com/bfs/game/bd490809f017015e9d3115c84d49efa09b9f7a97.png"
     },
     {
+      "id": "7707cc6235d36e99bcd0",
+      "gameId": "ba-jp",
+      "title": "【复刻】「魔法少女Heavy Caliber～艾拉的野心与正义的资格～」",
+      "startAt": "2026-12-09T02:00:00+08:00",
+      "endAt": "2026-12-23T02:00:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://www.gamekee.com/ba/735509.html",
+      "imageUrl": "//cdnimg-v2.gamekee.com/wiki2.0/pro/829/images/w_1280/h_720/492704/2026/11/8/26511287mxejflq8.webp"
+    },
+    {
+      "id": "e2c97278e5f57546dd9c",
+      "gameId": "ba-jp",
+      "title": "合同火力演习「突破演习」",
+      "startAt": "2026-12-09T02:00:00+08:00",
+      "endAt": "2026-12-15T19:00:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://www.gamekee.com/ba/735509.html",
+      "imageUrl": "//cdnimg-v2.gamekee.com/wiki2.0/pro/829/images/w_1920/h_1080/492704/2026/11/8/38819434mxejgcst.webp"
+    },
+    {
       "id": "6a98f2314c9bc809810c",
       "gameId": "end",
       "title": "理智补给",
@@ -7515,6 +7563,30 @@
       "sourceName": "SRA 社区整理",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/end.json",
       "imageUrl": "https://data.akedata.wiki/public/images/assets/beyond/dynamicassets/gameplay/ui/sprites/activity/activity_tab_bg_stamina.png"
+    },
+    {
+      "id": "a0558648dd264b60b3f8",
+      "gameId": "fgo",
+      "title": "【限时】『「第2部 终章」开幕前夕纪念活动』举办！",
+      "startAt": "2026-12-10T04:00:00+08:00",
+      "endAt": "2026-12-20T04:00:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://game.bilibili.com/fgo/news.html#!news/1/1/18688",
+      "imageUrl": "//i0.hdslb.com/bfs/game/b03fd4d518c8a2649b83cdb729b288301e2b2be3.png"
+    },
+    {
+      "id": "02fb59bd05a28d6b81c2",
+      "gameId": "fgo",
+      "title": "【限时】『全「冠位戴冠战」风暴罐消耗0！纪念活动』举办！",
+      "startAt": "2026-12-10T04:00:00+08:00",
+      "endAt": "2026-12-20T04:00:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://game.bilibili.com/fgo/news.html#!news/1/1/18687",
+      "imageUrl": "//i0.hdslb.com/bfs/game/64e6bb555c24d58057983f0c546af41f5f4d0a69.png"
     },
     {
       "id": "d60b8faf85746f90a249",
@@ -7563,6 +7635,18 @@
       "sourceName": "game-schedule",
       "sourceUrl": "https://www.gamekee.com/ba/730766.html",
       "imageUrl": "//cdnimg-v2.gamekee.com/wiki2.0/pro/829/images/w_1920/h_1080/492704/2026/10/24/31105256mwuqddm0.webp"
+    },
+    {
+      "id": "33904893bd4a47495234",
+      "gameId": "ba-jp",
+      "title": "大决战「街区战・KAITEN FX Mk.0」",
+      "startAt": "2026-12-16T02:00:00+08:00",
+      "endAt": "2026-12-22T19:00:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://www.gamekee.com/ba/735509.html",
+      "imageUrl": "//cdnimg-v2.gamekee.com/wiki2.0/pro/829/images/w_1280/h_720/492704/2026/11/8/56405158mxejj2nx.webp"
     },
     {
       "id": "970796b263f6ddecf0b2",
