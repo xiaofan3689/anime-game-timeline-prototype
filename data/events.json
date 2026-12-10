@@ -137,7 +137,7 @@
     }
   ],
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T13:01:35+00:00",
+  "generatedAt": "2026-12-10T12:52:13+00:00",
   "games": [
     {
       "id": "ys",
@@ -7602,6 +7602,18 @@
       "sourceName": "SRA 社区整理",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/bd2.json",
       "imageUrl": ""
+    },
+    {
+      "id": "1e0c4db09b47fe926372",
+      "gameId": "nte",
+      "title": "轨外之境「铸心环线」特别路线即将开启",
+      "startAt": "2026-12-11T05:00:00+08:00",
+      "endAt": "2026-12-25T04:59:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://www.tajiduo.com/bbs/index.html#/post?postId=556867",
+      "imageUrl": "https://bbs-upload.tajiduo.com/20261210/10100006/FGJTM6JH4N749O3UULG1MPEDFVSBE2RK.jpeg"
     },
     {
       "id": "feeeaa25af1ed405a103",
