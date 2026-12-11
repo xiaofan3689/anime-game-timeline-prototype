@@ -137,7 +137,7 @@
     }
   ],
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T04:32:59+00:00",
+  "generatedAt": "2026-12-11T12:05:03+00:00",
   "games": [
     {
       "id": "ys",
@@ -178,15 +178,18 @@
       "previewBannerUrl": "/assets/games/1209.webp",
       "previewUrl": "https://live.bilibili.com/1890951177",
       "previewAt": "2026-12-09T19:30:00+08:00",
-      "codesExpireAt": null,
+      "codesExpireAt": "2026-12-13T23:59:00+08:00",
       "previewCodes": [
-        "YHDOUYIN1217"
+        "YHDOUYIN1217",
+        "CRAZYPUKALAND",
+        "RVROMANCE",
+        "FINALE1217"
       ],
       "previousVersionAt": null,
       "updateReferenceAt": null,
       "preDownloadAt": null,
       "officialUrl": "https://yh.wanmei.com",
-      "previewRecapUrl": null,
+      "previewRecapUrl": "https://www.bilibili.com/opus/1279812467280576535",
       "syncWithSra": true
     },
     {
@@ -202,8 +205,12 @@
       "previewBannerUrl": "/assets/games/1211.webp",
       "previewUrl": "https://live.bilibili.com/27263119",
       "previewAt": "2026-12-11T19:30:00+08:00",
-      "codesExpireAt": null,
-      "previewCodes": [],
+      "codesExpireAt": "2026-12-14T00:00:00+08:00",
+      "previewCodes": [
+        "7EBJM6NXLB28",
+        "6WTK4PNELT4C",
+        "UWTJ4N7W5SLG"
+      ],
       "previousVersionAt": null,
       "updateReferenceAt": null,
       "preDownloadAt": null,
@@ -332,7 +339,7 @@
       "iconUrl": "https://bluearchive.nexon.com/favicon.ico",
       "version": "2026-12",
       "versionName": "日服活动",
-      "bannerUrl": "https://resource.starrailassistant.top/ba/activity/40abca2464469bdd0009ae686851bbed96153abc.webp",
+      "bannerUrl": "https://resource.starrailassistant.top/ba/activity/e260649cbf1a82ac059abc15efbba9c012b63458.webp",
       "versionNoticeAt": null,
       "nextVersionAt": null,
       "nextVersionEstimated": false,
@@ -530,9 +537,9 @@
       "id": "hyrz",
       "name": "火影忍者",
       "iconUrl": "https://hyrz.qq.com/favicon.ico",
-      "version": "2026-12-04",
-      "versionName": "十一周年福利活动",
-      "bannerUrl": "https://static.gametalk.qq.com/image/25/1796286001_5697eba91e30725eea8a741b531bce5d.png",
+      "version": "2026-12-10",
+      "versionName": "「神威连结」主题活动进行中",
+      "bannerUrl": "https://static.gametalk.qq.com/image/25/1796893810_5697eba91e30725eea8a741b531bce5d.png",
       "versionNoticeAt": null,
       "nextVersionAt": null,
       "nextVersionEstimated": false,
@@ -6105,6 +6112,18 @@
       "imageUrl": ""
     },
     {
+      "id": "878d36d0d7539b74757e",
+      "gameId": "end",
+      "title": "烟火生缘",
+      "startAt": "2026-11-25T06:00:00+08:00",
+      "endAt": "2031-12-11T06:05:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://fz.wiki/wiki/%E6%B4%BB%E5%8A%A8/%E7%83%9F%E7%81%AB%E7%94%9F%E7%BC%98%C2%B711%E6%9C%8825%E6%97%A5",
+      "imageUrl": "https://assets.fz.wiki/27a62342d7861270/9415b09695597f5e.png"
+    },
+    {
       "id": "47151365205a75a26874",
       "gameId": "end",
       "title": "作战演练",
@@ -7529,18 +7548,6 @@
       "imageUrl": "//i0.hdslb.com/bfs/game/bd490809f017015e9d3115c84d49efa09b9f7a97.png"
     },
     {
-      "id": "7707cc6235d36e99bcd0",
-      "gameId": "ba-jp",
-      "title": "【复刻】「魔法少女Heavy Caliber～艾拉的野心与正义的资格～」",
-      "startAt": "2026-12-09T02:00:00+08:00",
-      "endAt": "2026-12-23T02:00:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://www.gamekee.com/ba/735509.html",
-      "imageUrl": "//cdnimg-v2.gamekee.com/wiki2.0/pro/829/images/w_1280/h_720/492704/2026/11/8/26511287mxejflq8.webp"
-    },
-    {
       "id": "e2c97278e5f57546dd9c",
       "gameId": "ba-jp",
       "title": "合同火力演习「突破演习」",
@@ -7563,6 +7570,18 @@
       "sourceName": "SRA 社区整理",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/end.json",
       "imageUrl": "https://data.akedata.wiki/public/images/assets/beyond/dynamicassets/gameplay/ui/sprites/activity/activity_tab_bg_stamina.png"
+    },
+    {
+      "id": "7707cc6235d36e99bcd0",
+      "gameId": "ba-jp",
+      "title": "【复刻】「魔法少女Heavy Caliber～艾拉的野心与正义的资格～」",
+      "startAt": "2026-12-09T10:00:00+08:00",
+      "endAt": "2026-12-23T10:00:59+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ba-jp.json",
+      "imageUrl": "https://resource.starrailassistant.top/ba/activity/e260649cbf1a82ac059abc15efbba9c012b63458.webp"
     },
     {
       "id": "a0558648dd264b60b3f8",
@@ -7589,6 +7608,42 @@
       "imageUrl": "//i0.hdslb.com/bfs/game/64e6bb555c24d58057983f0c546af41f5f4d0a69.png"
     },
     {
+      "id": "aeb82e4dc99e078b3617",
+      "gameId": "hyrz",
+      "title": "卡卡西·带土：殊途并肩",
+      "startAt": "2026-12-10T05:00:00+08:00",
+      "endAt": "2026-12-18T05:00:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/hyrz.json",
+      "imageUrl": ""
+    },
+    {
+      "id": "105e8da53c6138cb852d",
+      "gameId": "hyrz",
+      "title": "卡卡西·带土：神威疾行",
+      "startAt": "2026-12-10T05:00:00+08:00",
+      "endAt": "2026-12-18T05:00:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/hyrz.json",
+      "imageUrl": ""
+    },
+    {
+      "id": "1148cda0c402d1e83d1c",
+      "gameId": "hyrz",
+      "title": "雪球大作战",
+      "startAt": "2026-12-10T05:00:00+08:00",
+      "endAt": "2026-12-18T05:00:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/hyrz.json",
+      "imageUrl": ""
+    },
+    {
       "id": "d60b8faf85746f90a249",
       "gameId": "bd2",
       "title": "魔物追踪者「GNR-GH01（暗）」狩猎期",
@@ -7599,6 +7654,66 @@
       "sourceName": "SRA 社区整理",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/bd2.json",
       "imageUrl": ""
+    },
+    {
+      "id": "5595b4d6934031cd6a8b",
+      "gameId": "hyrz",
+      "title": "少年忍者的日常",
+      "startAt": "2026-12-10T12:00:00+08:00",
+      "endAt": "2026-12-25T05:00:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/hyrz.json",
+      "imageUrl": ""
+    },
+    {
+      "id": "fd7f55e15bf0a1a260fb",
+      "gameId": "hyrz",
+      "title": "纲手的挑战",
+      "startAt": "2026-12-11T00:00:00+08:00",
+      "endAt": "2026-12-17T23:59:59+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/hyrz.json",
+      "imageUrl": ""
+    },
+    {
+      "id": "265a9509b63c7927c6b5",
+      "gameId": "hyrz",
+      "title": "绝密宝匣",
+      "startAt": "2026-12-11T00:00:00+08:00",
+      "endAt": "2027-01-07T23:59:59+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/hyrz.json",
+      "imageUrl": ""
+    },
+    {
+      "id": "1e0c4db09b47fe926372",
+      "gameId": "nte",
+      "title": "轨外之境「铸心环线」特别路线即将开启",
+      "startAt": "2026-12-11T05:00:00+08:00",
+      "endAt": "2026-12-25T04:59:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://www.tajiduo.com/bbs/index.html#/post?postId=556867",
+      "imageUrl": "https://bbs-upload.tajiduo.com/20261210/10100006/FGJTM6JH4N749O3UULG1MPEDFVSBE2RK.jpeg"
+    },
+    {
+      "id": "892ce14879517d282b05",
+      "gameId": "zzz",
+      "title": "「先遣赏金-区域巡防」活动说明",
+      "startAt": "2026-12-11T12:00:00+08:00",
+      "endAt": "2026-12-19T03:59:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/zzz",
+      "imageUrl": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/12/11/06e9cffff8a539d3195d26e5fd2cca93_144028588770723027_transformed.png"
     },
     {
       "id": "feeeaa25af1ed405a103",
