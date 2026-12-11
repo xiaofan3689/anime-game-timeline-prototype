@@ -553,7 +553,8 @@
       "codeGroups": [
         {
           "codes": [
-            "XBGDGOGO"
+            "XBGDGOGO",
+            "2"
           ],
           "expiresAt": "2027-01-05T00:00:00+08:00"
         }
