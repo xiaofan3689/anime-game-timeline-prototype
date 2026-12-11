@@ -75,8 +75,12 @@
       "previewBannerUrl": "/assets/games/1211.webp",
       "previewUrl": "https://live.bilibili.com/27263119",
       "previewAt": "2026-12-11T19:30:00+08:00",
-      "codesExpireAt": null,
-      "previewCodes": []
+      "codesExpireAt": "2026-12-14T00:00:00+08:00",
+      "previewCodes": [
+        "7EBJM6NXLB28",
+        "6WTK4PNELT4C",
+        "UWTJ4N7W5SLG"
+      ]
     },
     {
       "disabled": false,
