@@ -8,7 +8,7 @@ function renderCodeGroups(game){
  const previewLabel=$("game-form").elements.previewCodes?.closest("label");if(previewLabel)previewLabel.firstChild.textContent="前瞻兑换码（原窗口）";
  const expiryLabel=$("game-form").elements.codesExpireAt?.closest("label");if(expiryLabel)expiryLabel.firstChild.textContent="前瞻兑换码截止时间（原窗口）";
  if(!root){root=document.createElement("fieldset");root.id="code-groups";root.className="code-groups";const legend=document.createElement("legend");legend.textContent="通用兑换码组";const help=document.createElement("p");help.textContent="每组可填写多个兑换码，并设置独立截止时间。前瞻兑换码仍使用原窗口。";const add=document.createElement("button");add.type="button";add.dataset.addCodeGroup="";add.textContent="添加兑换码组";add.onclick=()=>addCodeGroup(root);root.append(legend,help,add);$("game-form").prepend(root)}
- root.replaceChildren(...[...root.children].filter(child=>child.tagName==="LEGEND"||child.tagName==="P"||child.dataset?.addCodeGroup));
+ root.replaceChildren(...[...root.children].filter(child=>child.tagName==="LEGEND"||child.tagName==="P"||child.hasAttribute("data-add-code-group")));
  const groups=Array.isArray(game?.codeGroups)?game.codeGroups:[];
  groups.forEach(group=>addCodeGroup(root,group));
 }

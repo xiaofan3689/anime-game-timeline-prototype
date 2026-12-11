@@ -89,3 +89,9 @@ test('both new-activity buttons use the currently selected catalog game even wit
   assert.equal(gameId.value, 'planet');
   assert.equal(gameId.options.find(option => option.value === 'planet')?.label, '星布谷地（planet）');
 });
+
+test('admin game editor keeps the general code-group add button after rendering', async () => {
+  const source = readFileSync(new URL('../admin/app.js', import.meta.url), 'utf8');
+  assert.ok(source.includes('hasAttribute("data-add-code-group")'));
+  assert.ok(source.includes('add.textContent="添加兑换码组"'));
+});
