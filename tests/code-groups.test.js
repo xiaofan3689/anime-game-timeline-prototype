@@ -36,6 +36,13 @@ test('协作者收集动态兑换码组时跳过无 name 的控件', () => {
   assert.ok(source.includes('if(!i.name)continue'));
 });
 
+test('版本大事件过滤已过期通用兑换码并显示每组截止时间', () => {
+  const source = readFileSync(new URL('../milestones.js', import.meta.url), 'utf8');
+  assert.ok(source.includes('activeGenericGroups=genericGroups.filter(group=>group.expiresAt>now)'));
+  assert.ok(source.includes('通用兑换码组 ${index+1}'));
+  assert.ok(source.includes('兑换截止：${fmt.format(new Date(group.expiresAt))}'));
+});
+
 test('今日兑换码提醒按组分别返回截止时间', () => {
   const result=collect({games:[base],events:[]},['aa'],{now:'2026-12-01T12:00:00+08:00',timeZone:'Asia/Shanghai'});
   assert.equal(JSON.stringify(result.codes.map(item=>[item.codes,item.at])),JSON.stringify([
