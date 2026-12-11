@@ -137,7 +137,7 @@
     }
   ],
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T12:52:13+00:00",
+  "generatedAt": "2026-12-11T11:53:29+00:00",
   "games": [
     {
       "id": "ys",
@@ -205,8 +205,12 @@
       "previewBannerUrl": "/assets/games/1211.webp",
       "previewUrl": "https://live.bilibili.com/27263119",
       "previewAt": "2026-12-11T19:30:00+08:00",
-      "codesExpireAt": null,
-      "previewCodes": [],
+      "codesExpireAt": "2026-12-14T00:00:00+08:00",
+      "previewCodes": [
+        "7EBJM6NXLB28",
+        "6WTK4PNELT4C",
+        "UWTJ4N7W5SLG"
+      ],
       "previousVersionAt": null,
       "updateReferenceAt": null,
       "preDownloadAt": null,
