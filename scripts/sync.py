@@ -171,6 +171,8 @@ def fetch_candidate(previous, now):
                     games[game_id][field] = feed[field]
             if isinstance(feed.get("previewCodes"), list):
                 games[game_id]["previewCodes"] = [value for value in feed["previewCodes"] if isinstance(value, str) and value.strip()]
+            if isinstance(feed.get("previewCodeGroups"), list):
+                games[game_id]["previewCodeGroups"] = feed["previewCodeGroups"]
             if isinstance(feed.get("nextVersionEstimated"), bool):
                 games[game_id]["nextVersionEstimated"] = feed["nextVersionEstimated"]
             count = 0
@@ -213,7 +215,7 @@ def build_feed(approved, manual, now):
     for game in manual.get("games", []):
         if not all(isinstance(game.get(k), str) and game[k].strip() for k in ("id", "name")):
             raise ValueError("人工游戏需要非空 id、name")
-        manual_game = {k: game.get(k) for k in ("id", "name", "iconUrl", "version", "versionName", "bannerUrl", "versionNoticeAt", "nextVersionAt", "nextVersionEstimated", "previewBannerUrl", "previewUrl", "previewAt", "codesExpireAt", "previewCodes", "previousVersionAt", "updateReferenceAt", "preDownloadAt", "officialUrl", "previewRecapUrl", "syncWithSra")}
+        manual_game = {k: game.get(k) for k in ("id", "name", "iconUrl", "version", "versionName", "bannerUrl", "versionNoticeAt", "nextVersionAt", "nextVersionEstimated", "previewBannerUrl", "previewUrl", "previewAt", "codesExpireAt", "previewCodes", "previewCodeGroups", "previousVersionAt", "updateReferenceAt", "preDownloadAt", "officialUrl", "previewRecapUrl", "syncWithSra")}
         if game["id"] not in upstream_games:
             manual_game["dataMaintenance"] = "manual"
         if game.get("syncWithSra") is True and game["id"] in games:

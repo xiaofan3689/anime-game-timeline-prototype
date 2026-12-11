@@ -12,7 +12,7 @@ SRA_VERSION_FIELDS = ("version", "versionName", "bannerUrl")
 OPTIONAL_VERSION_FIELDS = (
     "versionNoticeAt", "nextVersionAt", "previousVersionAt", "updateReferenceAt",
     "preDownloadAt", "previewAt", "codesExpireAt", "officialUrl", "previewUrl",
-    "previewBannerUrl", "previewRecapUrl", "previewCodes", "nextVersionEstimated",
+    "previewBannerUrl", "previewRecapUrl", "previewCodes", "previewCodeGroups", "nextVersionEstimated",
 )
 SOURCE_PRIORITY = {"SRA 社区整理": 0, "game-schedule": 1}
 
