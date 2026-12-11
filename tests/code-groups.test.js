@@ -8,19 +8,20 @@ const todayModule={exports:{}};
 vm.runInNewContext(readFileSync(new URL('../lib/today-dynamics.js',import.meta.url),'utf8'),{module:todayModule,Intl,Date,console});
 const {collect}=todayModule.exports;
 
-const base = {id:'aa',name:'甲',iconUrl:'',previewCodeGroups:[
+const base = {id:'aa',name:'甲',iconUrl:'',codeGroups:[
   {codes:['A','B'],expiresAt:'2026-12-02T00:00:00+08:00'},
   {codes:['C'],expiresAt:'2026-12-08T00:00:00+08:00'}
 ]};
 
 test('游戏支持多个兑换码组并保留每组截止时间', () => {
   const game=validate({games:[base],events:[]}).games[0];
-  assert.deepEqual(game.previewCodeGroups,base.previewCodeGroups);
+  assert.deepEqual(game.codeGroups,base.codeGroups);
 });
 
-test('旧版兑换码字段自动兼容为单个兑换码组', () => {
+test('前瞻兑换码字段保持旧结构，通用兑换码组不读取前瞻字段', () => {
   const game=validate({games:[{id:'aa',name:'甲',iconUrl:'',previewCodes:['OLD'],codesExpireAt:'2026-12-02T00:00:00+08:00'}],events:[]}).games[0];
-  assert.deepEqual(game.previewCodeGroups,[{codes:['OLD'],expiresAt:'2026-12-02T00:00:00+08:00'}]);
+  assert.deepEqual(game.previewCodes,['OLD']);
+  assert.equal(game.codeGroups.length,0);
 });
 
 test('今日兑换码提醒按组分别返回截止时间', () => {
