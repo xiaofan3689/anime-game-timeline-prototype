@@ -137,7 +137,7 @@
     }
   ],
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T12:05:03+00:00",
+  "generatedAt": "2026-12-11T14:52:35+00:00",
   "games": [
     {
       "id": "ys",
@@ -4799,18 +4799,6 @@
       "imageUrl": "//cdnimg-v2.gamekee.com/wiki2.0/pro/829/images/w_1400/h_787/1609130/2026/9/27/97016815mvqfv6aj.webp"
     },
     {
-      "id": "c963f6ab1e0259e09d3a",
-      "gameId": "zzz",
-      "title": "先遣赏金-区域巡防",
-      "startAt": "2026-11-04T04:00:00+08:00",
-      "endAt": "2026-11-09T03:59:59+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "SRA 社区整理",
-      "sourceUrl": "https://starrailassistant.top/api/v1/activity/zzz.json",
-      "imageUrl": ""
-    },
-    {
       "id": "5ce0b335dac5edbb2be8",
       "gameId": "ys",
       "title": "「晶石如林生长之地」区域探索限时奖励",
@@ -6278,18 +6266,6 @@
       "imageUrl": "https://webcnstatic.yostar.net/ba_cn_web/prod/upload/news/KvDK5alf.png"
     },
     {
-      "id": "e5fb3c320fcd05a8806e",
-      "gameId": "ba-cn",
-      "title": "【预告】掉落量2倍活动即将开启！",
-      "startAt": "2026-11-26T04:00:00+08:00",
-      "endAt": "2026-12-03T03:59:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://bluearchive-cn.com/news/2011",
-      "imageUrl": "https://webcnstatic.yostar.net/ba_cn_web/prod/upload/news/GzTI9p3a.jpeg"
-    },
-    {
       "id": "adfe534f3809b09a19d8",
       "gameId": "ww",
       "title": "回音盈域",
@@ -7740,6 +7716,18 @@
       "imageUrl": "https://i0.hdslb.com/bfs/new_dyn/d28121ede1d524963a69bd0687731d3a1955897084.jpg"
     },
     {
+      "id": "c963f6ab1e0259e09d3a",
+      "gameId": "zzz",
+      "title": "先遣赏金-区域巡防",
+      "startAt": "2026-12-14T04:00:00+08:00",
+      "endAt": "2026-12-19T03:59:59+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/zzz.json",
+      "imageUrl": ""
+    },
+    {
       "id": "a9280f542db166a4f070",
       "gameId": "ba-jp",
       "title": "困难任务2倍",
@@ -7750,6 +7738,18 @@
       "sourceName": "game-schedule",
       "sourceUrl": "https://www.gamekee.com/ba/730766.html",
       "imageUrl": "//cdnimg-v2.gamekee.com/wiki2.0/pro/829/images/w_1920/h_1080/492704/2026/10/24/31105256mwuqddm0.webp"
+    },
+    {
+      "id": "2fec5f26ce4a8ece5152",
+      "gameId": "fgo",
+      "title": "【限时】「Final Order Project『第2部 终章』即将到来！第2部回顾纪念活动 ～第1章~奏章IV篇～」举办！",
+      "startAt": "2026-12-15T19:00:00+08:00",
+      "endAt": "2026-12-20T04:00:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://game.bilibili.com/fgo/news.html#!news/1/1/18704",
+      "imageUrl": "//i0.hdslb.com/bfs/game/faa73ce8bb12ce944ff1e42822e5d527937176c0.png"
     },
     {
       "id": "33904893bd4a47495234",
@@ -7764,6 +7764,18 @@
       "imageUrl": "//cdnimg-v2.gamekee.com/wiki2.0/pro/829/images/w_1280/h_720/492704/2026/11/8/56405158mxejj2nx.webp"
     },
     {
+      "id": "2710c81a456dbeb3fee7",
+      "gameId": "ak",
+      "title": "一、SideStory「未许之地」限时复刻开启",
+      "startAt": "2026-12-16T04:00:00+08:00",
+      "endAt": "2026-12-30T03:59:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/ak",
+      "imageUrl": "https://web.hycdn.cn/announce/images/20261207/400f5f0fd548ffd6d5f8b86753c4c9d5.jpg"
+    },
+    {
       "id": "970796b263f6ddecf0b2",
       "gameId": "end",
       "title": "方兴！竞技大会！",
@@ -7774,6 +7786,30 @@
       "sourceName": "SRA 社区整理",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/end.json",
       "imageUrl": "https://data.akedata.wiki/public/images/assets/beyond/dynamicassets/gameplay/ui/sprites/activity/bg_activity_tab_double_assault_v2.png"
+    },
+    {
+      "id": "c025ada3010b8c7b4f53",
+      "gameId": "ba-cn",
+      "title": "【预告】总力战：耶索德 • 街区战",
+      "startAt": "2026-12-17T04:00:00+08:00",
+      "endAt": "2026-12-24T03:59:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://bluearchive-cn.com/news/2042",
+      "imageUrl": "https://webcnstatic.yostar.net/ba_cn_web/prod/upload/news/Qq22o2JD.png"
+    },
+    {
+      "id": "e5fb3c320fcd05a8806e",
+      "gameId": "ba-cn",
+      "title": "【预告】掉落量2倍活动即将开启！",
+      "startAt": "2026-12-17T04:00:00+08:00",
+      "endAt": "2026-12-24T03:59:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://bluearchive-cn.com/news/2036",
+      "imageUrl": "https://webcnstatic.yostar.net/ba_cn_web/prod/upload/news/tg9sMgCQ.jpeg"
     },
     {
       "id": "a53e3ab869de39855ca4",
@@ -7800,6 +7836,18 @@
       "imageUrl": ""
     },
     {
+      "id": "67cebaf763cf760ee037",
+      "gameId": "ba-cn",
+      "title": "【预告】无限制决战：提翡瑞 • 弹力装甲",
+      "startAt": "2026-12-18T14:00:00+08:00",
+      "endAt": "2027-01-06T03:59:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://bluearchive-cn.com/news/2040",
+      "imageUrl": "https://webcnstatic.yostar.net/ba_cn_web/prod/upload/news/dc0JoteY.jpeg"
+    },
+    {
       "id": "4866622ab8494ce04f95",
       "gameId": "end",
       "title": "分拣吧！管礼员",
@@ -7810,6 +7858,18 @@
       "sourceName": "game-schedule",
       "sourceUrl": "https://fz.wiki/wiki/%E6%B4%BB%E5%8A%A8/%E5%88%86%E6%8B%A3%E5%90%A7%EF%BC%81%E7%AE%A1%E7%A4%BC%E5%91%98",
       "imageUrl": "https://assets.fz.wiki/27a62342d7861270/c93de57e61fd1022.png"
+    },
+    {
+      "id": "f6fdf8099ab1860ec3fc",
+      "gameId": "ba-cn",
+      "title": "【预告】综合战术测试：防御 • 弹力装甲",
+      "startAt": "2026-12-24T14:00:00+08:00",
+      "endAt": "2026-12-31T03:59:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://bluearchive-cn.com/news/2041",
+      "imageUrl": "https://webcnstatic.yostar.net/ba_cn_web/prod/upload/news/LA0Xp2ji.png"
     },
     {
       "id": "4f71f66c46793ddf9e6b",
