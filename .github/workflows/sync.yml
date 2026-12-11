@@ -16,7 +16,7 @@ on:
       - '.github/workflows/sync.yml'
 
   schedule:
-    # Refresh upstream every eight hours.
+    # GitHub cron is UTC. These map to 12:30, 20:30 and 04:30 Asia/Shanghai.
     - cron: '30 4,12,20 * * *'
 
 permissions:

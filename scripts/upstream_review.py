@@ -3,6 +3,7 @@ from copy import deepcopy
 from datetime import datetime, timedelta
 import hashlib
 import json
+import re
 from uuid import uuid4
 
 
@@ -13,6 +14,84 @@ OPTIONAL_VERSION_FIELDS = (
     "preDownloadAt", "previewAt", "codesExpireAt", "officialUrl", "previewUrl",
     "previewBannerUrl", "previewRecapUrl", "previewCodes", "nextVersionEstimated",
 )
+SOURCE_PRIORITY = {"SRA 社区整理": 0, "game-schedule": 1}
+
+
+def event_identity(row):
+    title = re.sub(r"[\W_]+", "", row.get("title", "")).casefold()
+    return row.get("gameId"), title
+
+
+def resolve_source_conflicts(approved, candidate):
+    """Choose the existing source for tracked events and stage new collisions for review."""
+    existing = {}
+    for event in approved.get("events", []):
+        existing.setdefault(event_identity(event), event)
+    source_status = candidate.get("sources", [])
+
+    def source_is_stale(event):
+        source_name = event.get("sourceName", "")
+        matches = [
+            source for source in source_status
+            if source.get("gameId") == event.get("gameId")
+            and (source.get("sourceName", "") == source_name)
+        ]
+        if source_name == "SRA 社区整理":
+            matches = [
+                source for source in source_status
+                if source.get("gameId") == event.get("gameId")
+                and not source.get("sourceName")
+                and "/api/v1/activity/" in source.get("url", "")
+            ]
+        return bool(matches) and all(source.get("status") == "stale" for source in matches)
+
+    groups = {}
+    for event in candidate.get("events", []):
+        groups.setdefault(event_identity(event), []).append(event)
+
+    resolved = []
+    handled = set()
+    for event in candidate.get("events", []):
+        identity = event_identity(event)
+        if identity in handled:
+            continue
+        handled.add(identity)
+        group = groups[identity]
+        by_source = {}
+        for option in group:
+            by_source.setdefault(option.get("sourceName", ""), option)
+        previous = existing.get(identity)
+        if previous:
+            previous_source = previous.get("sourceName", "")
+            selected = [option for option in group if option.get("sourceName", "") == previous_source]
+            if not selected and not previous_source and by_source:
+                preferred_source = min(
+                    by_source,
+                    key=lambda source: (SOURCE_PRIORITY.get(source, 100), source),
+                )
+                selected = [option for option in group if option.get("sourceName", "") == preferred_source]
+            if selected:
+                resolved.extend(selected)
+            elif source_is_stale(previous):
+                resolved.append(previous)
+            elif not previous_source and len(by_source) == 1:
+                resolved.extend(group)
+            # A healthy selected source no longer reports this event. Keep it
+            # absent from the candidate so the removal itself goes through review.
+            continue
+        if len(by_source) < 2:
+            resolved.extend(group)
+            continue
+
+        choices = sorted(
+            ({"sourceName": source, "event": option} for source, option in by_source.items()),
+            key=lambda choice: (SOURCE_PRIORITY.get(choice["sourceName"], 100), choice["sourceName"]),
+        )
+        preferred = dict(choices[0]["event"])
+        preferred["_sourceChoices"] = choices
+        resolved.append(preferred)
+
+    return {**candidate, "events": resolved}
 
 
 def upstream_game_field(manual, field):
@@ -44,20 +123,28 @@ def bootstrap(public, manual, configured_games):
 
 
 def reconcile_event_ids(current, incoming):
-    """An unambiguous date correction keeps the existing activity ID."""
+    """Keep IDs stable for unique title matches from the same source."""
     missing = {}
     added = {}
     for old, new, index in ((current, incoming, missing), (incoming, current, added)):
         for key, row in old.items():
             if key not in new:
-                index.setdefault((row["gameId"], row["title"]), []).append(key)
+                index.setdefault(event_identity(row), []).append(key)
     for title in missing.keys() & added.keys():
         if len(missing[title]) == len(added[title]) == 1:
             old_id, new_id = missing[title][0], added[title][0]
             previous, updated = current[old_id], incoming[new_id]
+            previous_source = previous.get("sourceName")
+            updated_source = updated.get("sourceName")
+            if previous_source or updated_source:
+                if previous_source != updated_source:
+                    continue
+                same_source = True
+            else:
+                same_source = False
             start = max(datetime.fromisoformat(row["startAt"]) for row in (previous, updated))
             end = min(datetime.fromisoformat(row["endAt"]) for row in (previous, updated))
-            if start < end:
+            if same_source or start < end:
                 incoming[old_id] = {**incoming.pop(new_id), "id": old_id, "_upstreamId": new_id}
     return incoming
 
@@ -73,6 +160,10 @@ def differences(approved, candidate, manual):
         for key in dict.fromkeys((*current, *incoming)):
             before, after = current.get(key), incoming.get(key)
             upstream_id = None
+            source_choices = None
+            if section == "events" and after is not None and "_sourceChoices" in after:
+                after = dict(after)
+                source_choices = after.pop("_sourceChoices")
             if section == "events" and after is not None and "_upstreamId" in after:
                 after = dict(after)
                 upstream_id = after.pop("_upstreamId")
@@ -106,6 +197,8 @@ def differences(approved, candidate, manual):
             if before != after:
                 title = row.get("name") or row.get("title") or key
                 extra = {"upstreamId": upstream_id} if upstream_id else {}
+                if source_choices:
+                    extra["sourceChoices"] = source_choices
                 yield change(section, key, None, title, before, after, **extra)
 
 
@@ -119,6 +212,7 @@ def stage(state, candidate, manual, started):
         raise ValueError("Previous review is still pending")
     # Keep source health and fetch timestamps outside the moderation diff.
     approved = state["approved"]
+    candidate = resolve_source_conflicts(approved, candidate)
     rejected = state["rejected"]
     changes = [
         item for item in differences(approved, candidate, manual)
@@ -143,9 +237,10 @@ def stage(state, candidate, manual, started):
     }
 
 
-def apply_change(indexed, item):
+def apply_change(indexed, item, value_override=None):
     target = indexed[item["section"]]
-    key, field, value = item["key"], item["field"], item["after"]
+    key, field = item["key"], item["field"]
+    value = item["after"] if value_override is None else value_override
     if field:
         target.setdefault(key, deepcopy(item.get("seed") or {"id": key}))[field] = value
     elif value is None:
@@ -166,7 +261,7 @@ def live_upstream(state):
 
 
 def advance(state, now, manual=None):
-    """Apply submitted decisions once. Only explicitly accepted items change the GitHub baseline."""
+    """Apply submitted decisions once. At the deadline, accept undecided default candidates."""
     batch = state["pending"]
     if not batch:
         return False
@@ -185,7 +280,7 @@ def advance(state, now, manual=None):
         key = item["id"]
         if key in applied or (key not in decisions and not expired):
             continue
-        decision = decisions.get(key, "temporary")
+        decision = decisions.get(key, "sync" if expired else "temporary")
         temporary.pop(key, None)
         if accepted_scope is not None and (
             key not in accepted_scope or accepted_scope[key]["before"] != item["before"]
@@ -193,11 +288,23 @@ def advance(state, now, manual=None):
             applied[key] = "superseded"
             continue
         applied[key] = decision
-        if decision == "sync":
+        if decision == "sync" or decision.startswith("source:"):
             state["rejected"].pop(key, None)
             if item["section"] == "events":
                 hidden.discard(item["key"])
-            apply_change(indexed, item)
+            selected_event = None
+            if decision.startswith("source:"):
+                source_name = decision.removeprefix("source:")
+                selected_event = next(
+                    (choice["event"] for choice in item.get("sourceChoices", [])
+                     if choice.get("sourceName") == source_name),
+                    None,
+                )
+                if selected_event is None:
+                    raise ValueError("Selected upstream source is no longer available")
+            if selected_event is not None:
+                selected_event = {**selected_event, "id": item["key"]}
+            apply_change(indexed, item, selected_event)
             canonical_changed = True
         elif decision == "temporary":
             temporary[key] = item
@@ -216,7 +323,10 @@ def advance(state, now, manual=None):
         return canonical_changed
     state["sourceStatus"] = {"at": now.isoformat(timespec="seconds"), "sources": batch["sources"]}
     state["lastReview"] = {"id": batch["id"], "resolvedAt": now.isoformat(timespec="seconds"),
-                           "timedOut": expired, "synced": list(applied.values()).count("sync"),
+                           "timedOut": expired, "synced": sum(
+                               value == "sync" or value.startswith("source:")
+                               for value in applied.values()
+                           ),
                            "skipped": list(applied.values()).count("skip"),
                            "hidden": list(applied.values()).count("hide"),
                            "temporary": list(applied.values()).count("temporary")}

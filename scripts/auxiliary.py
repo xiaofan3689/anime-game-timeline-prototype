@@ -1,4 +1,4 @@
-"""Supplemental feeds. SRA wins title conflicts; never infer dates from news."""
+"""Supplemental feeds. Preserve source identity for explicit upstream review."""
 import re
 from concurrent.futures import ThreadPoolExecutor
 
@@ -22,7 +22,9 @@ def collect(get_json, iso, event_id, valid_event, games, events, sources, previo
             return route, rows, upstream_updated_at, None
         except Exception as exc:
             return route, None, None, str(exc)
-    seen = {key(e["gameId"], e["title"]) for e in events}
+    # Keep this source's version of an activity even when SRA has the same title.
+    # The review pipeline compares both and records an explicit source choice.
+    seen_schedule = set()
     with ThreadPoolExecutor(max_workers=4) as pool:
         results = list(pool.map(fetch, ROUTES))
     for route, rows, upstream_updated_at, error in results:
@@ -43,9 +45,9 @@ def collect(get_json, iso, event_id, valid_event, games, events, sources, previo
                     continue
         for e in candidates:
             k = key(game,e["title"])
-            if k in seen:
+            if k in seen_schedule:
                 continue
-            seen.add(k)
+            seen_schedule.add(k)
             events.append(e)
             added += 1
         if added and game not in games:

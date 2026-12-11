@@ -18,6 +18,19 @@ test('admin can save individual choices while rejecting non-event hides, wrong b
   assert.throws(()=>applyDecisions(state,{...input,decisions:[{id:'games:a:bannerUrl',decision:'hide'}]},now));
 });
 
+test('admin may select only a source listed for a conflicting new activity', () => {
+  const conflict = {
+    id:'events:new', section:'events', sourceChoices:[
+      {sourceName:'SRA 社区整理',event:{id:'events:new',sourceName:'SRA 社区整理'}},
+      {sourceName:'game-schedule',event:{id:'events:new',sourceName:'game-schedule'}}
+    ]
+  };
+  const state={pending:{...pending,changes:[conflict]}};
+  const result=applyDecisions(state,{id:'batch',decisions:[{id:conflict.id,decision:'source:game-schedule'}]},Date.parse('2026-12-01T19:00:00Z'));
+  assert.equal(result.pending.decisions[conflict.id],'source:game-schedule');
+  assert.throws(()=>applyDecisions(state,{id:'batch',decisions:[{id:conflict.id,decision:'source:unknown'}]},Date.parse('2026-12-01T19:00:00Z')));
+});
+
 test('upstream review notice reports active deadline and overdue next review time', () => {
   const active=reviewNotice({pending:{...pending,startedAt:'2026-12-01T12:00:00Z'}},Date.parse('2026-12-01T19:00:00Z'));
   assert.equal(active.status,'pending');

@@ -80,7 +80,7 @@ function render(notice) {
   title.textContent = '上游审批时效已过';
   metadata.textContent = `下次预计审核时间：${dateTime.format(notice.nextReviewAt)}`;
   message.textContent = notice.changeCount
-    ? `本批次的 ${notice.changeCount} 项差异已超过审核期限，将在自动同步处理后进入下一审批周期。`
+    ? `本批次的 ${notice.changeCount} 项差异已超过审核期限，未决定项会按默认来源优先级自动同步。`
     : '上一审批批次已超时处理，系统将在下一轮数据同步后生成新的审批内容。';
   launcher.setAttribute('aria-label', '上游审批已过期，查看下次预计审核时间');
   review.hidden = Boolean(!notice.changeCount);

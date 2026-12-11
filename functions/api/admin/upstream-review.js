@@ -4,7 +4,8 @@ import {createDataPR} from '../../../lib/github-data-pr.js';
 
 const path = 'data/SRA.json';
 const FETCH_INTERVAL = 8 * 60 * 60 * 1000;
-const SCHEDULE_OFFSET = (4 * 60 + 30) * 60 * 1000;
+// 04:30 China Standard Time is 20:30 UTC on the preceding day.
+const SCHEDULE_OFFSET = (20 * 60 + 30) * 60 * 1000;
 
 function nextScheduledRun(now) {
   return Math.floor((now - SCHEDULE_OFFSET) / FETCH_INTERVAL) * FETCH_INTERVAL + FETCH_INTERVAL + SCHEDULE_OFFSET;
@@ -52,8 +53,14 @@ export function applyDecisions(state, input, now) {
   const seen = new Set();
   for (const item of input.decisions) {
     const change = changes.get(item?.id);
+    const sourceName = typeof item?.decision === 'string' && item.decision.startsWith('source:')
+      ? item.decision.slice('source:'.length) : null;
+    const validSource = !!change && !!sourceName
+      && change.section === 'events'
+      && change.sourceChoices?.some(choice => choice.sourceName === sourceName);
     if (!change || seen.has(item.id) || !(
-      item.decision === 'sync' || item.decision === 'skip' || (item.decision === 'hide' && change.section === 'events')
+      item.decision === 'sync' || item.decision === 'skip'
+      || (item.decision === 'hide' && change.section === 'events') || validSource
     )) throw fail('差异或选项无效');
     if (Object.hasOwn(pending.applied || {}, item.id)) throw fail('该项决定已生效，请重新加载', 409);
     seen.add(item.id);
@@ -63,7 +70,9 @@ export function applyDecisions(state, input, now) {
     item.section === 'games' && !item.field && item.before === null
   ).map(item => [item.key, item.id]));
   for (const change of pending.changes) {
-    if (change.section !== 'events' || decisions[change.id] !== 'sync') continue;
+    if (change.section !== 'events' || !(
+      decisions[change.id] === 'sync' || decisions[change.id]?.startsWith('source:')
+    )) continue;
     const game = newGames.get(change.after?.gameId);
     if (game && decisions[game] !== 'sync') throw fail('请先同步该活动所属的新游戏，或与该活动一起提交');
   }

@@ -62,12 +62,14 @@ function render() {
   const {pending,lastReview} = current;
   if (!pending) {
     content.append(node('p','没有待审批的上游数据。'));
-    if (lastReview) content.append(node('p',`最近处理于 ${format(lastReview.resolvedAt)} · 写回 GitHub ${lastReview.synced} 项 · 后台临时同步 ${lastReview.temporary || 0} 项 · 保留原值 ${lastReview.skipped} 项 · 隐藏 ${lastReview.hidden} 项`));
+    if (lastReview) content.append(node('p',`最近处理于 ${format(lastReview.resolvedAt)} · 写回 GitHub ${lastReview.synced} 项 · 临时保留 ${lastReview.temporary || 0} 项 · 保留原值 ${lastReview.skipped} 项 · 隐藏 ${lastReview.hidden} 项`));
     return;
   }
   const expired = Date.now() >= Date.parse(pending.deadlineAt);
   content.append(node('p',`抓取开始于 ${format(pending.startedAt)}，截止于 ${format(pending.deadlineAt)}。`));
-  content.append(node('p', expired ? '批次已到期，等待后台临时同步。' : '同步会写回 GitHub。到期未处理项暂在后台生效，下次仍与 GitHub 比对。隐藏只影响后台展示，不同步会恢复 GitHub 原值。'));
+  content.append(node('p', expired
+    ? '审批已到期，未决定项将按默认优先级 SRA → game-schedule 自动写回 GitHub。'
+    : '新活动有多个来源时，可逐项选择来源。已批准活动继续跟随所选来源。默认顺序为 SRA → game-schedule；8 小时内未决定则按默认来源自动写回 GitHub。不同步保留原值，隐藏只影响后台展示。'));
   const counts = node('p');
   const save = button('保存选择', submit);
   function updateCounts() {
@@ -80,6 +82,7 @@ function render() {
     article.className = 'feedback-record';
     const heading = [sections[item.section], item.label, item.field ? fields[item.field] || item.field : item.before === null ? '新增' : item.after === null ? '移除' : '更新'].join(' · ');
     const columns = node('div');
+    let sourceDetails;
     columns.className = 'diff-columns';
     for (const [title,value] of [['GitHub 当前值',item.before],['抓取值',item.after]]) {
       const column = node('div');
@@ -88,8 +91,29 @@ function render() {
     }
     const select = node('select');
     select.setAttribute('aria-label',heading+'审批决定');
-    select.append(new Option('待决定',''),new Option('同步','sync'),new Option('不同步','skip'));
+    select.append(new Option('待决定',''));
+    if (item.sourceChoices?.length) {
+      for (const choice of item.sourceChoices) {
+        select.append(new Option('采用来源：'+choice.sourceName,'source:'+choice.sourceName));
+      }
+    } else {
+      select.append(new Option('同步','sync'));
+    }
+    select.append(new Option('不同步','skip'));
     if (item.section==='events') select.append(new Option('隐藏活动','hide'));
+    if (item.sourceChoices?.length) {
+      sourceDetails = node('details');
+      sourceDetails.append(node('summary','查看各来源活动内容'));
+      for (const choice of item.sourceChoices) {
+        const source = node('section');
+        source.className = 'upstream-source-choice';
+        source.append(node('h4','来源：'+choice.sourceName));
+        const data = node('pre',JSON.stringify(choice.event,null,2));
+        data.className = 'upstream-source-json';
+        source.append(data);
+        sourceDetails.append(source);
+      }
+    }
     const saved = pending.decisions[item.id] || '';
     select.options[0].disabled = !!saved;
     select.value = draft.get(item.id) ?? saved;
@@ -99,7 +123,9 @@ function render() {
       else draft.delete(item.id);
       updateCounts();
     };
-    article.append(node('h3',heading),columns,select);
+    article.append(node('h3',heading),columns);
+    if (sourceDetails) article.append(sourceDetails);
+    article.append(select);
     content.append(article);
   }
   const pages = Math.ceil(pending.changes.length/pageSize);
