@@ -137,7 +137,7 @@
     }
   ],
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T11:53:29+00:00",
+  "generatedAt": "2026-12-11T12:05:03+00:00",
   "games": [
     {
       "id": "ys",
@@ -537,9 +537,9 @@
       "id": "hyrz",
       "name": "火影忍者",
       "iconUrl": "https://hyrz.qq.com/favicon.ico",
-      "version": "2026-12-04",
-      "versionName": "十一周年福利活动",
-      "bannerUrl": "https://static.gametalk.qq.com/image/25/1796286001_5697eba91e30725eea8a741b531bce5d.png",
+      "version": "2026-12-10",
+      "versionName": "「神威连结」主题活动进行中",
+      "bannerUrl": "https://static.gametalk.qq.com/image/25/1796893810_5697eba91e30725eea8a741b531bce5d.png",
       "versionNoticeAt": null,
       "nextVersionAt": null,
       "nextVersionEstimated": false,
@@ -6112,6 +6112,18 @@
       "imageUrl": ""
     },
     {
+      "id": "878d36d0d7539b74757e",
+      "gameId": "end",
+      "title": "烟火生缘",
+      "startAt": "2026-11-25T06:00:00+08:00",
+      "endAt": "2031-12-11T06:05:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://fz.wiki/wiki/%E6%B4%BB%E5%8A%A8/%E7%83%9F%E7%81%AB%E7%94%9F%E7%BC%98%C2%B711%E6%9C%8825%E6%97%A5",
+      "imageUrl": "https://assets.fz.wiki/27a62342d7861270/9415b09695597f5e.png"
+    },
+    {
       "id": "47151365205a75a26874",
       "gameId": "end",
       "title": "作战演练",
@@ -7596,6 +7608,42 @@
       "imageUrl": "//i0.hdslb.com/bfs/game/64e6bb555c24d58057983f0c546af41f5f4d0a69.png"
     },
     {
+      "id": "aeb82e4dc99e078b3617",
+      "gameId": "hyrz",
+      "title": "卡卡西·带土：殊途并肩",
+      "startAt": "2026-12-10T05:00:00+08:00",
+      "endAt": "2026-12-18T05:00:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/hyrz.json",
+      "imageUrl": ""
+    },
+    {
+      "id": "105e8da53c6138cb852d",
+      "gameId": "hyrz",
+      "title": "卡卡西·带土：神威疾行",
+      "startAt": "2026-12-10T05:00:00+08:00",
+      "endAt": "2026-12-18T05:00:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/hyrz.json",
+      "imageUrl": ""
+    },
+    {
+      "id": "1148cda0c402d1e83d1c",
+      "gameId": "hyrz",
+      "title": "雪球大作战",
+      "startAt": "2026-12-10T05:00:00+08:00",
+      "endAt": "2026-12-18T05:00:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/hyrz.json",
+      "imageUrl": ""
+    },
+    {
       "id": "d60b8faf85746f90a249",
       "gameId": "bd2",
       "title": "魔物追踪者「GNR-GH01（暗）」狩猎期",
@@ -7605,6 +7653,42 @@
       "sourceType": "community",
       "sourceName": "SRA 社区整理",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/bd2.json",
+      "imageUrl": ""
+    },
+    {
+      "id": "5595b4d6934031cd6a8b",
+      "gameId": "hyrz",
+      "title": "少年忍者的日常",
+      "startAt": "2026-12-10T12:00:00+08:00",
+      "endAt": "2026-12-25T05:00:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/hyrz.json",
+      "imageUrl": ""
+    },
+    {
+      "id": "fd7f55e15bf0a1a260fb",
+      "gameId": "hyrz",
+      "title": "纲手的挑战",
+      "startAt": "2026-12-11T00:00:00+08:00",
+      "endAt": "2026-12-17T23:59:59+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/hyrz.json",
+      "imageUrl": ""
+    },
+    {
+      "id": "265a9509b63c7927c6b5",
+      "gameId": "hyrz",
+      "title": "绝密宝匣",
+      "startAt": "2026-12-11T00:00:00+08:00",
+      "endAt": "2027-01-07T23:59:59+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/hyrz.json",
       "imageUrl": ""
     },
     {
@@ -7618,6 +7702,18 @@
       "sourceName": "game-schedule",
       "sourceUrl": "https://www.tajiduo.com/bbs/index.html#/post?postId=556867",
       "imageUrl": "https://bbs-upload.tajiduo.com/20261210/10100006/FGJTM6JH4N749O3UULG1MPEDFVSBE2RK.jpeg"
+    },
+    {
+      "id": "892ce14879517d282b05",
+      "gameId": "zzz",
+      "title": "「先遣赏金-区域巡防」活动说明",
+      "startAt": "2026-12-11T12:00:00+08:00",
+      "endAt": "2026-12-19T03:59:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/zzz",
+      "imageUrl": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/12/11/06e9cffff8a539d3195d26e5fd2cca93_144028588770723027_transformed.png"
     },
     {
       "id": "feeeaa25af1ed405a103",
