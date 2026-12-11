@@ -24,6 +24,18 @@ test('前瞻兑换码字段保持旧结构，通用兑换码组不读取前瞻�
   assert.equal(game.codeGroups.length,0);
 });
 
+test('协作者兼容旧版 previewCodeGroups 字段并归一化为 codeGroups', () => {
+  const game=validate({games:[{id:'aa',name:'甲',iconUrl:'',previewCodeGroups:[
+    {codes:['OLD-GROUP'],expiresAt:'2026-12-03T00:00:00+08:00'}
+  ]}],events:[]}).games[0];
+  assert.deepEqual(game.codeGroups,[{codes:['OLD-GROUP'],expiresAt:'2026-12-03T00:00:00+08:00'}]);
+});
+
+test('协作者收集动态兑换码组时跳过无 name 的控件', () => {
+  const source = readFileSync(new URL('../collaborator-page.js', import.meta.url), 'utf8');
+  assert.ok(source.includes('if(!i.name)continue'));
+});
+
 test('今日兑换码提醒按组分别返回截止时间', () => {
   const result=collect({games:[base],events:[]},['aa'],{now:'2026-12-01T12:00:00+08:00',timeZone:'Asia/Shanghai'});
   assert.equal(JSON.stringify(result.codes.map(item=>[item.codes,item.at])),JSON.stringify([
