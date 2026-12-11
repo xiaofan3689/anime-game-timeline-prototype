@@ -25,7 +25,8 @@
         "她所眷爱的世界",
         "冰之女皇安娜丝塔夏",
         "冬宫侍影达妮卡"
-      ]
+      ],
+      "codeGroups": []
     },
     {
       "disabled": false,
@@ -53,7 +54,8 @@
         "CRAZYPUKALAND",
         "RVROMANCE",
         "FINALE1217"
-      ]
+      ],
+      "codeGroups": []
     },
     {
       "disabled": false,
@@ -80,7 +82,8 @@
         "7EBJM6NXLB28",
         "6WTK4PNELT4C",
         "UWTJ4N7W5SLG"
-      ]
+      ],
+      "codeGroups": []
     },
     {
       "disabled": false,
@@ -105,7 +108,8 @@
       "codesExpireAt": "2026-11-22T23:59:00+08:00",
       "previewCodes": [
         "WANZHOU1202"
-      ]
+      ],
+      "codeGroups": []
     },
     {
       "disabled": false,
@@ -128,7 +132,8 @@
       "previewUrl": null,
       "previewAt": null,
       "codesExpireAt": null,
-      "previewCodes": []
+      "previewCodes": [],
+      "codeGroups": []
     },
     {
       "disabled": false,
@@ -151,7 +156,8 @@
       "previewUrl": null,
       "previewAt": null,
       "codesExpireAt": null,
-      "previewCodes": []
+      "previewCodes": [],
+      "codeGroups": []
     },
     {
       "disabled": false,
@@ -177,7 +183,8 @@
       "previewCodes": [
         "https://endfield.hypergryph.com/version_briefing/latest?source_from=live",
         "上面网站领"
-      ]
+      ],
+      "codeGroups": []
     },
     {
       "disabled": false,
@@ -200,7 +207,8 @@
       "previewUrl": null,
       "previewAt": null,
       "codesExpireAt": null,
-      "previewCodes": []
+      "previewCodes": [],
+      "codeGroups": []
     },
     {
       "disabled": false,
@@ -223,7 +231,8 @@
       "previewUrl": null,
       "previewAt": null,
       "codesExpireAt": null,
-      "previewCodes": []
+      "previewCodes": [],
+      "codeGroups": []
     },
     {
       "disabled": false,
@@ -248,7 +257,8 @@
       "codesExpireAt": "2026-11-21T14:59:00+08:00",
       "previewCodes": [
         "123"
-      ]
+      ],
+      "codeGroups": []
     },
     {
       "disabled": false,
@@ -271,7 +281,8 @@
       "previewUrl": null,
       "previewAt": null,
       "codesExpireAt": null,
-      "previewCodes": []
+      "previewCodes": [],
+      "codeGroups": []
     },
     {
       "disabled": false,
@@ -294,7 +305,8 @@
       "previewUrl": null,
       "previewAt": null,
       "codesExpireAt": null,
-      "previewCodes": []
+      "previewCodes": [],
+      "codeGroups": []
     },
     {
       "disabled": false,
@@ -317,7 +329,8 @@
       "previewUrl": null,
       "previewAt": null,
       "codesExpireAt": null,
-      "previewCodes": []
+      "previewCodes": [],
+      "codeGroups": []
     },
     {
       "disabled": false,
@@ -340,7 +353,8 @@
       "previewUrl": null,
       "previewAt": null,
       "codesExpireAt": null,
-      "previewCodes": []
+      "previewCodes": [],
+      "codeGroups": []
     },
     {
       "disabled": false,
@@ -363,7 +377,8 @@
       "previewUrl": null,
       "previewAt": null,
       "codesExpireAt": null,
-      "previewCodes": []
+      "previewCodes": [],
+      "codeGroups": []
     },
     {
       "disabled": false,
@@ -386,7 +401,8 @@
       "previewUrl": null,
       "previewAt": null,
       "codesExpireAt": null,
-      "previewCodes": []
+      "previewCodes": [],
+      "codeGroups": []
     },
     {
       "disabled": false,
@@ -409,7 +425,8 @@
       "previewUrl": null,
       "previewAt": null,
       "codesExpireAt": null,
-      "previewCodes": []
+      "previewCodes": [],
+      "codeGroups": []
     },
     {
       "disabled": false,
@@ -432,7 +449,8 @@
       "previewUrl": null,
       "previewAt": null,
       "codesExpireAt": null,
-      "previewCodes": []
+      "previewCodes": [],
+      "codeGroups": []
     },
     {
       "disabled": false,
@@ -455,7 +473,8 @@
       "previewUrl": null,
       "previewAt": null,
       "codesExpireAt": null,
-      "previewCodes": []
+      "previewCodes": [],
+      "codeGroups": []
     },
     {
       "disabled": false,
@@ -478,7 +497,8 @@
       "previewUrl": "https://live.bilibili.com/1731831751",
       "previewAt": "2026-11-20T19:00:00+08:00",
       "codesExpireAt": "2026-11-22T01:16:00+08:00",
-      "previewCodes": []
+      "previewCodes": [],
+      "codeGroups": []
     },
     {
       "disabled": false,
@@ -503,7 +523,8 @@
       "codesExpireAt": "2026-12-21T12:00:00+08:00",
       "previewCodes": [
         "SILVERPALACE1214"
-      ]
+      ],
+      "codeGroups": []
     },
     {
       "disabled": false,
@@ -528,6 +549,14 @@
       "codesExpireAt": "2027-01-03T00:00:00+08:00",
       "previewCodes": [
         "XBGD1204"
+      ],
+      "codeGroups": [
+        {
+          "codes": [
+            "XBGDGOGO"
+          ],
+          "expiresAt": "2027-01-05T00:00:00+08:00"
+        }
       ]
     },
     {
@@ -551,7 +580,8 @@
       "previewUrl": null,
       "previewAt": "2026-11-21T01:20:00+08:00",
       "codesExpireAt": "2026-11-23T01:17:00+08:00",
-      "previewCodes": []
+      "previewCodes": [],
+      "codeGroups": []
     },
     {
       "disabled": false,
@@ -574,7 +604,8 @@
       "previewUrl": null,
       "previewAt": "2026-11-22T01:14:00+08:00",
       "codesExpireAt": "2026-11-23T01:22:00+08:00",
-      "previewCodes": []
+      "previewCodes": [],
+      "codeGroups": []
     },
     {
       "disabled": false,
@@ -597,7 +628,8 @@
       "previewUrl": null,
       "previewAt": null,
       "codesExpireAt": null,
-      "previewCodes": []
+      "previewCodes": [],
+      "codeGroups": []
     }
   ],
   "events": [
