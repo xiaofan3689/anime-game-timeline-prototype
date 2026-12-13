@@ -137,7 +137,7 @@
     }
   ],
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T17:24:39+00:00",
+  "generatedAt": "2026-12-13T04:49:03+00:00",
   "games": [
     {
       "id": "ys",
@@ -6137,7 +6137,7 @@
       "gameId": "end",
       "title": "烟火生缘",
       "startAt": "2026-11-25T06:00:00+08:00",
-      "endAt": "2031-12-11T06:05:00+08:00",
+      "endAt": "2031-12-12T06:02:00+08:00",
       "category": "活动",
       "sourceType": "community",
       "sourceName": "game-schedule",
@@ -7593,30 +7593,6 @@
       "imageUrl": "https://resource.starrailassistant.top/ba/activity/e260649cbf1a82ac059abc15efbba9c012b63458.webp"
     },
     {
-      "id": "a0558648dd264b60b3f8",
-      "gameId": "fgo",
-      "title": "【限时】『「第2部 终章」开幕前夕纪念活动』举办！",
-      "startAt": "2026-12-10T04:00:00+08:00",
-      "endAt": "2026-12-20T04:00:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://game.bilibili.com/fgo/news.html#!news/1/1/18688",
-      "imageUrl": "//i0.hdslb.com/bfs/game/b03fd4d518c8a2649b83cdb729b288301e2b2be3.png"
-    },
-    {
-      "id": "02fb59bd05a28d6b81c2",
-      "gameId": "fgo",
-      "title": "【限时】『全「冠位戴冠战」风暴罐消耗0！纪念活动』举办！",
-      "startAt": "2026-12-10T04:00:00+08:00",
-      "endAt": "2026-12-20T04:00:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://game.bilibili.com/fgo/news.html#!news/1/1/18687",
-      "imageUrl": "//i0.hdslb.com/bfs/game/64e6bb555c24d58057983f0c546af41f5f4d0a69.png"
-    },
-    {
       "id": "aeb82e4dc99e078b3617",
       "gameId": "hyrz",
       "title": "卡卡西·带土：殊途并肩",
@@ -7771,18 +7747,6 @@
       "sourceName": "game-schedule",
       "sourceUrl": "https://www.gamekee.com/ba/730766.html",
       "imageUrl": "//cdnimg-v2.gamekee.com/wiki2.0/pro/829/images/w_1920/h_1080/492704/2026/10/24/31105256mwuqddm0.webp"
-    },
-    {
-      "id": "2fec5f26ce4a8ece5152",
-      "gameId": "fgo",
-      "title": "【限时】「Final Order Project『第2部 终章』即将到来！第2部回顾纪念活动 ～第1章~奏章IV篇～」举办！",
-      "startAt": "2026-12-15T19:00:00+08:00",
-      "endAt": "2026-12-20T04:00:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://game.bilibili.com/fgo/news.html#!news/1/1/18704",
-      "imageUrl": "//i0.hdslb.com/bfs/game/faa73ce8bb12ce944ff1e42822e5d527937176c0.png"
     },
     {
       "id": "33904893bd4a47495234",
