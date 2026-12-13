@@ -120,19 +120,23 @@
       "versionName": "旧梦凋零的百合",
       "bannerUrl": "/assets/games/banner/ww.webp",
       "versionNoticeAt": "2026-11-12T11:00:00+08:00",
-      "nextVersionAt": "2026-12-24T11:00:00+08:00",
-      "nextVersionEstimated": true,
+      "nextVersionAt": "2026-12-22T11:00:00+08:00",
+      "nextVersionEstimated": false,
       "syncWithSra": true,
       "previousVersionAt": null,
       "updateReferenceAt": null,
       "preDownloadAt": null,
-      "officialUrl": null,
+      "officialUrl": "https://mc.kurogames.com",
       "previewRecapUrl": null,
       "previewBannerUrl": null,
       "previewUrl": null,
-      "previewAt": null,
-      "codesExpireAt": null,
-      "previewCodes": [],
+      "previewAt": "2026-12-11T19:00:00+08:00",
+      "codesExpireAt": "2026-12-14T00:00:00+08:00",
+      "previewCodes": [
+        "NEWFEDERATION",
+        "CHAPTEROFTHEYEAR",
+        "MECHREADY"
+      ],
       "codeGroups": []
     },
     {
@@ -553,8 +557,7 @@
       "codeGroups": [
         {
           "codes": [
-            "XBGDGOGO",
-            "2"
+            "XBGDGOGO"
           ],
           "expiresAt": "2027-01-05T00:00:00+08:00"
         }
