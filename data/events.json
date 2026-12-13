@@ -137,7 +137,7 @@
     }
   ],
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T17:24:39+00:00",
+  "generatedAt": "2026-12-13T15:28:13+00:00",
   "games": [
     {
       "id": "ys",
@@ -254,18 +254,22 @@
       "versionName": "旧梦凋零的百合",
       "bannerUrl": "/assets/games/banner/ww.webp",
       "versionNoticeAt": "2026-11-12T11:00:00+08:00",
-      "nextVersionAt": "2026-12-24T11:00:00+08:00",
-      "nextVersionEstimated": true,
+      "nextVersionAt": "2026-12-22T11:00:00+08:00",
+      "nextVersionEstimated": false,
       "previewBannerUrl": null,
       "previewUrl": null,
-      "previewAt": null,
-      "codesExpireAt": null,
-      "previewCodes": [],
+      "previewAt": "2026-12-11T19:00:00+08:00",
+      "codesExpireAt": "2026-12-14T00:00:00+08:00",
+      "previewCodes": [
+        "NEWFEDERATION",
+        "CHAPTEROFTHEYEAR",
+        "MECHREADY"
+      ],
       "codeGroups": [],
       "previousVersionAt": null,
       "updateReferenceAt": null,
       "preDownloadAt": null,
-      "officialUrl": null,
+      "officialUrl": "https://mc.kurogames.com",
       "previewRecapUrl": null,
       "syncWithSra": true
     },
@@ -674,8 +678,7 @@
       "codeGroups": [
         {
           "codes": [
-            "XBGDGOGO",
-            "2"
+            "XBGDGOGO"
           ],
           "expiresAt": "2027-01-05T00:00:00+08:00"
         }
@@ -6137,7 +6140,7 @@
       "gameId": "end",
       "title": "烟火生缘",
       "startAt": "2026-11-25T06:00:00+08:00",
-      "endAt": "2031-12-11T06:05:00+08:00",
+      "endAt": "2031-12-12T06:02:00+08:00",
       "category": "活动",
       "sourceType": "community",
       "sourceName": "game-schedule",
