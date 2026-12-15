@@ -137,7 +137,7 @@
     }
   ],
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T07:00:29+00:00",
+  "generatedAt": "2026-12-15T23:31:14+00:00",
   "games": [
     {
       "id": "ys",
@@ -174,8 +174,8 @@
       "versionName": "致电，空想迷数",
       "bannerUrl": "https://yh.wanmei.com/resources/jpg/20261028/1143e95213edf3e640a992e3cee5bb82d695.jpg",
       "versionNoticeAt": "2026-11-05T11:00:00+08:00",
-      "nextVersionAt": "2026-12-17T11:00:00+08:00",
-      "nextVersionEstimated": true,
+      "nextVersionAt": "2026-12-16T11:00:00+08:00",
+      "nextVersionEstimated": false,
       "previewBannerUrl": "/assets/games/1209.webp",
       "previewUrl": "https://live.bilibili.com/1890951177",
       "previewAt": "2026-12-09T19:30:00+08:00",
@@ -6140,7 +6140,7 @@
       "gameId": "end",
       "title": "烟火生缘",
       "startAt": "2026-11-25T06:00:00+08:00",
-      "endAt": "2031-12-12T06:02:00+08:00",
+      "endAt": "2031-12-14T21:26:00+08:00",
       "category": "活动",
       "sourceType": "community",
       "sourceName": "game-schedule",
@@ -7762,6 +7762,18 @@
       "sourceName": "SRA 社区整理",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/zzz.json",
       "imageUrl": ""
+    },
+    {
+      "id": "b507dc7c5bf3e69c6f96",
+      "gameId": "zzz",
+      "title": "「心意不可思议！」活动说明",
+      "startAt": "2026-12-14T12:00:00+08:00",
+      "endAt": "2027-01-04T03:59:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/zzz",
+      "imageUrl": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/12/14/4737584454254a4b09f54ca3cc1b33a0_1301133576985773167_transformed.png"
     },
     {
       "id": "a9280f542db166a4f070",
