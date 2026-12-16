@@ -137,7 +137,7 @@
     }
   ],
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T23:31:14+00:00",
+  "generatedAt": "2026-12-16T02:11:21+00:00",
   "games": [
     {
       "id": "ys",
@@ -174,7 +174,7 @@
       "versionName": "致电，空想迷数",
       "bannerUrl": "https://yh.wanmei.com/resources/jpg/20261028/1143e95213edf3e640a992e3cee5bb82d695.jpg",
       "versionNoticeAt": "2026-11-05T11:00:00+08:00",
-      "nextVersionAt": "2026-12-16T11:00:00+08:00",
+      "nextVersionAt": "2026-12-17T11:00:00+08:00",
       "nextVersionEstimated": false,
       "previewBannerUrl": "/assets/games/1209.webp",
       "previewUrl": "https://live.bilibili.com/1890951177",
