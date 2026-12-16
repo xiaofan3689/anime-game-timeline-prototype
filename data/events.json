@@ -137,7 +137,7 @@
     }
   ],
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T02:11:21+00:00",
+  "generatedAt": "2026-12-16T15:34:15+00:00",
   "games": [
     {
       "id": "ys",
@@ -443,8 +443,8 @@
       "id": "gf2",
       "name": "少女前线2：追放",
       "iconUrl": "/assets/games/icon/shaoqian2.webp",
-      "version": "2026-11-24",
-      "versionName": "直播重连世界海",
+      "version": "2026-12-15",
+      "versionName": "天命终轨",
       "bannerUrl": null,
       "versionNoticeAt": null,
       "nextVersionAt": null,
@@ -5667,18 +5667,6 @@
       "imageUrl": "//cdnimg-v2.gamekee.com/wiki2.0/pro/1253/images/w_860/h_364/4408/2026/10/17/09324348mwkduqbk.jpg"
     },
     {
-      "id": "53d0d5bd4ac30359714f",
-      "gameId": "gf2",
-      "title": "「战前补给」七日签到活动",
-      "startAt": "2026-11-17T05:00:00+08:00",
-      "endAt": "2026-11-27T04:59:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "SRA 社区整理",
-      "sourceUrl": "https://starrailassistant.top/api/v1/activity/gf2.json",
-      "imageUrl": ""
-    },
-    {
       "id": "188e337566844b632c26",
       "gameId": "xtlr",
       "title": "「划破黑暗的银枪」复刻纪念活动",
@@ -5951,18 +5939,6 @@
       "imageUrl": "/assets/games/azurpro/ScreenShot_2026-11-20_234236_875.png"
     },
     {
-      "id": "df15bc43758d99f8cec5",
-      "gameId": "gf2",
-      "title": "「情报补给」",
-      "startAt": "2026-11-21T05:00:00+08:00",
-      "endAt": "2026-11-26T04:59:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "SRA 社区整理",
-      "sourceUrl": "https://starrailassistant.top/api/v1/activity/gf2.json",
-      "imageUrl": ""
-    },
-    {
       "id": "1ab363f130a3637abb03",
       "gameId": "ys",
       "title": "「七圣召唤」热斗模式：奇策竞驰",
@@ -6047,18 +6023,6 @@
       "imageUrl": "https://resource.starrailassistant.top/ba/activity/e6460b8402226ae0801765ad89806525972c61b1.webp"
     },
     {
-      "id": "1bdc4af10af3074629f6",
-      "gameId": "gf2",
-      "title": "「直播重连世界海」限时主题活动",
-      "startAt": "2026-11-24T12:00:00+08:00",
-      "endAt": "2026-12-15T08:59:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "SRA 社区整理",
-      "sourceUrl": "https://starrailassistant.top/api/v1/activity/gf2.json",
-      "imageUrl": ""
-    },
-    {
       "id": "0f9d59d586a2f4445c44",
       "gameId": "hyrz",
       "title": "十一周年：十一周年邀请",
@@ -6140,7 +6104,7 @@
       "gameId": "end",
       "title": "烟火生缘",
       "startAt": "2026-11-25T06:00:00+08:00",
-      "endAt": "2031-12-14T21:26:00+08:00",
+      "endAt": "2031-12-16T00:38:00+08:00",
       "category": "活动",
       "sourceType": "community",
       "sourceName": "game-schedule",
@@ -7776,6 +7740,66 @@
       "imageUrl": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/12/14/4737584454254a4b09f54ca3cc1b33a0_1301133576985773167_transformed.png"
     },
     {
+      "id": "432b58622098dda08984",
+      "gameId": "gf2",
+      "title": "「天命终轨·上篇」版本限时活动",
+      "startAt": "2026-12-15T09:00:00+08:00",
+      "endAt": "2027-01-26T08:59:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/gf2.json",
+      "imageUrl": ""
+    },
+    {
+      "id": "941bd018d5bfd7034770",
+      "gameId": "gf2",
+      "title": "「巧思茶歇」限时活动",
+      "startAt": "2026-12-15T09:00:00+08:00",
+      "endAt": "2027-01-26T04:59:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/gf2.json",
+      "imageUrl": ""
+    },
+    {
+      "id": "4e18c0545dfebab9923b",
+      "gameId": "gf2",
+      "title": "「燃力运动·第二期」限时玩法",
+      "startAt": "2026-12-15T09:00:00+08:00",
+      "endAt": "2027-01-26T08:59:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/gf2.json",
+      "imageUrl": ""
+    },
+    {
+      "id": "5854c55aa2073370393f",
+      "gameId": "gf2",
+      "title": "「裂变·心智勘测」限时双倍掉落",
+      "startAt": "2026-12-15T09:00:00+08:00",
+      "endAt": "2026-12-21T04:59:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/gf2.json",
+      "imageUrl": ""
+    },
+    {
+      "id": "6b3ab71ebcfdb824e89d",
+      "gameId": "gf2",
+      "title": "「裂变·补给作战」限时双倍掉落",
+      "startAt": "2026-12-15T09:00:00+08:00",
+      "endAt": "2026-12-21T04:59:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/gf2.json",
+      "imageUrl": ""
+    },
+    {
       "id": "a9280f542db166a4f070",
       "gameId": "ba-jp",
       "title": "困难任务2倍",
@@ -7860,6 +7884,18 @@
       "imageUrl": "https://webcnstatic.yostar.net/ba_cn_web/prod/upload/news/tg9sMgCQ.jpeg"
     },
     {
+      "id": "09f7f97ca5c447657dce",
+      "gameId": "gf2",
+      "title": "「拓界征途·第三期」限时玩法",
+      "startAt": "2026-12-17T05:00:00+08:00",
+      "endAt": "2027-01-04T04:59:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/gf2.json",
+      "imageUrl": ""
+    },
+    {
       "id": "a53e3ab869de39855ca4",
       "gameId": "xtlr",
       "title": "「紧急悬赏」",
@@ -7896,6 +7932,18 @@
       "imageUrl": "https://webcnstatic.yostar.net/ba_cn_web/prod/upload/news/dc0JoteY.jpeg"
     },
     {
+      "id": "f5d7a6e3bda97775856c",
+      "gameId": "gf2",
+      "title": "「天命终轨」挑战模式·上篇",
+      "startAt": "2026-12-22T05:00:00+08:00",
+      "endAt": "2027-01-26T08:59:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/gf2.json",
+      "imageUrl": ""
+    },
+    {
       "id": "4866622ab8494ce04f95",
       "gameId": "end",
       "title": "分拣吧！管礼员",
@@ -7930,6 +7978,30 @@
       "sourceName": "SRA 社区整理",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/end.json",
       "imageUrl": "https://data.akedata.wiki/public/images/assets/beyond/dynamicassets/gameplay/ui/sprites/activity/activity_tab_bg_stamina.png"
+    },
+    {
+      "id": "38fc7024ad6102f8777c",
+      "gameId": "gf2",
+      "title": "「天命终轨·下篇」版本限时活动",
+      "startAt": "2027-01-05T09:00:00+08:00",
+      "endAt": "2027-01-26T08:59:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/gf2.json",
+      "imageUrl": ""
+    },
+    {
+      "id": "d45e06f13e4b0a4e2689",
+      "gameId": "gf2",
+      "title": "「天命终轨」挑战模式·下篇",
+      "startAt": "2027-01-12T05:00:00+08:00",
+      "endAt": "2027-01-26T08:59:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/gf2.json",
+      "imageUrl": ""
     }
   ],
   "sources": [
