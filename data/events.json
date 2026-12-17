@@ -137,7 +137,7 @@
     }
   ],
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T11:11:04+00:00",
+  "generatedAt": "2026-12-17T15:02:08+00:00",
   "games": [
     {
       "id": "ys",
@@ -170,9 +170,9 @@
       "id": "nte",
       "name": "异环",
       "iconUrl": "https://nte.perfectworld.com/favicon.ico",
-      "version": "1.5",
-      "versionName": "致电，空想迷数",
-      "bannerUrl": "https://yh.wanmei.com/resources/jpg/20261028/1143e95213edf3e640a992e3cee5bb82d695.jpg",
+      "version": "1.6",
+      "versionName": "绯愿的终幕曲",
+      "bannerUrl": "https://yh.wanmei.com/resources/jpg/20261216/114326fd0b3785b64f9896321d8a84a8aef8.jpg",
       "versionNoticeAt": "2026-11-05T11:00:00+08:00",
       "nextVersionAt": "2026-12-17T11:00:00+08:00",
       "nextVersionEstimated": false,
@@ -328,7 +328,7 @@
       "iconUrl": "https://bluearchive.nexon.com/favicon.ico",
       "version": "2026-12",
       "versionName": "国服活动",
-      "bannerUrl": "https://resource.starrailassistant.top/ba/activity/9166afb38aaebf5080ef5a7d35f2991bf14e7795.webp",
+      "bannerUrl": "https://resource.starrailassistant.top/ba/activity/1d67c29c81b79347be55735cc46a3a4b66894a67.webp",
       "versionNoticeAt": null,
       "nextVersionAt": null,
       "nextVersionEstimated": false,
@@ -466,9 +466,9 @@
       "id": "pgr",
       "name": "战双帕弥什",
       "iconUrl": "/assets/games/icon/zhanshuang.webp",
-      "version": "2026-11-05",
-      "versionName": "流光抛诸寰宇",
-      "bannerUrl": "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/PkGyFcbugdgskae.jpg",
+      "version": "2026-12-17",
+      "versionName": "愿你生于明日",
+      "bannerUrl": "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/HMHitnbujDbCgBi.jpg",
       "versionNoticeAt": null,
       "nextVersionAt": null,
       "nextVersionEstimated": false,
@@ -512,8 +512,8 @@
       "id": "bd2",
       "name": "棕色尘埃2",
       "iconUrl": "/assets/games/icon/brown.webp",
-      "version": "2026-12-03",
-      "versionName": "Honest Clause",
+      "version": "2026-12-17",
+      "versionName": "Toire Expo",
       "bannerUrl": null,
       "versionNoticeAt": null,
       "nextVersionAt": null,
@@ -7380,6 +7380,18 @@
       "imageUrl": "https://prod-alicdn-community.kurobbs.com/forum/eb80876a73434c7ebd16f19827c4edcc20261207.png"
     },
     {
+      "id": "4b8e78b8f51338600dde",
+      "gameId": "pgr",
+      "title": "时轨迹记",
+      "startAt": "2026-12-06T10:00:00+08:00",
+      "endAt": "2027-01-27T05:00:00+08:00",
+      "category": "叙事活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/pgr.json",
+      "imageUrl": ""
+    },
+    {
       "id": "3d5fcf84f72d9875e7d5",
       "gameId": "zzz",
       "title": "「畅所欲言茶话会!」活动说明",
@@ -7884,6 +7896,198 @@
       "imageUrl": ""
     },
     {
+      "id": "2c35bf59947a6be9632a",
+      "gameId": "pgr",
+      "title": "【愿你生于明日】卡俄斯揍扁了鸭梨54",
+      "startAt": "2026-12-17T10:00:00+08:00",
+      "endAt": "2027-01-28T05:00:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/pns",
+      "imageUrl": "https://prod-alicdn-community.kurobbs.com/forum/baffcabaa12d44bfa183e449c4ab14de20261216.jpeg"
+    },
+    {
+      "id": "1c6d71fbaf186ab736ad",
+      "gameId": "nte",
+      "title": "异象竞逐",
+      "startAt": "2026-12-17T11:00:00+08:00",
+      "endAt": "2027-01-28T05:59:59+08:00",
+      "category": "挑战活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/nte.json",
+      "imageUrl": ""
+    },
+    {
+      "id": "026cd04160fb63353a01",
+      "gameId": "nte",
+      "title": "昔日旧影",
+      "startAt": "2026-12-17T11:00:00+08:00",
+      "endAt": "2027-01-28T05:59:59+08:00",
+      "category": "限时活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/nte.json",
+      "imageUrl": ""
+    },
+    {
+      "id": "f949fb65db00350f9a26",
+      "gameId": "nte",
+      "title": "环期赏令",
+      "startAt": "2026-12-17T11:00:00+08:00",
+      "endAt": "2027-01-27T23:59:00+08:00",
+      "category": "赏令",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/nte.json",
+      "imageUrl": ""
+    },
+    {
+      "id": "4b8615eada5b5d42631d",
+      "gameId": "nte",
+      "title": "环期赠礼",
+      "startAt": "2026-12-17T11:00:00+08:00",
+      "endAt": "2027-01-28T05:59:59+08:00",
+      "category": "登录活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/nte.json",
+      "imageUrl": ""
+    },
+    {
+      "id": "67d96c20100ad8234fd8",
+      "gameId": "pgr",
+      "title": "星间飞驰",
+      "startAt": "2026-12-17T11:00:00+08:00",
+      "endAt": "2027-01-27T05:00:00+08:00",
+      "category": "玩法活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/pgr.json",
+      "imageUrl": ""
+    },
+    {
+      "id": "3020d814f7d5e77d87ca",
+      "gameId": "pgr",
+      "title": "渡梦者烬愿-角色试玩关",
+      "startAt": "2026-12-17T11:00:00+08:00",
+      "endAt": "2027-01-28T05:00:00+08:00",
+      "category": "角色试玩",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/pgr.json",
+      "imageUrl": ""
+    },
+    {
+      "id": "63bd024ebc18242bfbbf",
+      "gameId": "pgr",
+      "title": "疾速追缉",
+      "startAt": "2026-12-17T11:00:00+08:00",
+      "endAt": "2027-01-11T05:00:00+08:00",
+      "category": "挑战活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/pgr.json",
+      "imageUrl": ""
+    },
+    {
+      "id": "186d47f4992115101ba0",
+      "gameId": "pgr",
+      "title": "逐翼成章累计消费活动",
+      "startAt": "2026-12-17T11:00:00+08:00",
+      "endAt": "2027-01-28T05:00:00+08:00",
+      "category": "消费活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/pgr.json",
+      "imageUrl": ""
+    },
+    {
+      "id": "1f29b985bdc480ff9064",
+      "gameId": "bd2",
+      "title": "Toire Expo 赛季通行证",
+      "startAt": "2026-12-17T11:20:00+08:00",
+      "endAt": "2026-12-31T07:50:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/bd2.json",
+      "imageUrl": ""
+    },
+    {
+      "id": "3159a331273c4f84e549",
+      "gameId": "bd2",
+      "title": "「奇迹紫罗兰 帕莱特」Pick Up 活动任务",
+      "startAt": "2026-12-17T11:20:00+08:00",
+      "endAt": "2027-01-14T07:50:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/bd2.json",
+      "imageUrl": ""
+    },
+    {
+      "id": "ec7456bdaf8b01733359",
+      "gameId": "bd2",
+      "title": "【限定】「名人兔女郎 罗安」Pick Up 活动任务",
+      "startAt": "2026-12-17T11:20:00+08:00",
+      "endAt": "2026-12-24T07:59:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/bd2.json",
+      "imageUrl": ""
+    },
+    {
+      "id": "fb3e26e88b0e8c74521d",
+      "gameId": "bd2",
+      "title": "【限定】「禁忌圣诞 斐杰」Pick Up 活动任务",
+      "startAt": "2026-12-17T11:20:00+08:00",
+      "endAt": "2027-01-14T07:50:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/bd2.json",
+      "imageUrl": ""
+    },
+    {
+      "id": "bcad01e354ba4560f526",
+      "gameId": "bd2",
+      "title": "赛季活动「Toire Expo」",
+      "startAt": "2026-12-17T11:20:00+08:00",
+      "endAt": "2026-12-31T07:50:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/bd2.json",
+      "imageUrl": ""
+    },
+    {
+      "id": "8a6f1d7f028c0ae21cfb",
+      "gameId": "bd2",
+      "title": "魔物追踪者「量产型圣诞机器人（光）」准备期",
+      "startAt": "2026-12-17T11:20:00+08:00",
+      "endAt": "2026-12-24T07:59:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/bd2.json",
+      "imageUrl": ""
+    },
+    {
+      "id": "ecee868b13f69904c3b0",
+      "gameId": "ba-cn",
+      "title": "活动【魔法少女Heavy Caliber ～埃拉的野心与正义的资格～】",
+      "startAt": "2026-12-17T14:00:00+08:00",
+      "endAt": "2026-12-31T14:00:59+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ba-cn.json",
+      "imageUrl": "https://resource.starrailassistant.top/ba/activity/7bfa7f8cde1d23f48577fa7acb6f035aab7b7a67.webp"
+    },
+    {
       "id": "a53e3ab869de39855ca4",
       "gameId": "xtlr",
       "title": "「紧急悬赏」",
@@ -7920,6 +8124,18 @@
       "imageUrl": "https://webcnstatic.yostar.net/ba_cn_web/prod/upload/news/dc0JoteY.jpeg"
     },
     {
+      "id": "f9a29779b3cd167420c6",
+      "gameId": "nte",
+      "title": "活力焕能",
+      "startAt": "2026-12-21T05:00:00+08:00",
+      "endAt": "2027-01-04T04:59:59+08:00",
+      "category": "限时活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/nte.json",
+      "imageUrl": ""
+    },
+    {
       "id": "f5d7a6e3bda97775856c",
       "gameId": "gf2",
       "title": "「天命终轨」挑战模式·上篇",
@@ -7944,6 +8160,18 @@
       "imageUrl": "https://assets.fz.wiki/27a62342d7861270/c93de57e61fd1022.png"
     },
     {
+      "id": "0677675a599f76ea5fba",
+      "gameId": "bd2",
+      "title": "魔物追踪者「量产型圣诞机器人（光）」狩猎期",
+      "startAt": "2026-12-24T08:00:00+08:00",
+      "endAt": "2026-12-30T22:59:59+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/bd2.json",
+      "imageUrl": ""
+    },
+    {
       "id": "f6fdf8099ab1860ec3fc",
       "gameId": "ba-cn",
       "title": "【预告】综合战术测试：防御 • 弹力装甲",
@@ -7954,6 +8182,18 @@
       "sourceName": "game-schedule",
       "sourceUrl": "https://bluearchive-cn.com/news/2041",
       "imageUrl": "https://webcnstatic.yostar.net/ba_cn_web/prod/upload/news/LA0Xp2ji.png"
+    },
+    {
+      "id": "5645efd00812956910d6",
+      "gameId": "nte",
+      "title": "零度同行",
+      "startAt": "2026-12-25T10:00:00+08:00",
+      "endAt": "2027-01-28T05:59:59+08:00",
+      "category": "限时活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/nte.json",
+      "imageUrl": ""
     },
     {
       "id": "4f71f66c46793ddf9e6b",
@@ -7968,6 +8208,18 @@
       "imageUrl": "https://data.akedata.wiki/public/images/assets/beyond/dynamicassets/gameplay/ui/sprites/activity/activity_tab_bg_stamina.png"
     },
     {
+      "id": "107cc9ebbd146caa481b",
+      "gameId": "pgr",
+      "title": "绯夜铸色时",
+      "startAt": "2026-12-31T10:00:00+08:00",
+      "endAt": "2027-01-27T05:00:00+08:00",
+      "category": "玩法活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/pgr.json",
+      "imageUrl": ""
+    },
+    {
       "id": "daf9d94daedef349b6bb",
       "gameId": "ys",
       "title": "「风之歌与花之名」主题活动",
@@ -7978,6 +8230,18 @@
       "sourceName": "SRA 社区整理",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/ys.json",
       "imageUrl": ""
+    },
+    {
+      "id": "dd86cff3dbc07e08410a",
+      "gameId": "ba-cn",
+      "title": "复刻活动【月华梦骚】",
+      "startAt": "2026-12-31T14:00:00+08:00",
+      "endAt": "2027-01-07T14:00:59+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ba-cn.json",
+      "imageUrl": "https://resource.starrailassistant.top/ba/activity/bdd0ccbb740b6da3d9bf188ffb084871a8ac7ca0.webp"
     },
     {
       "id": "56ff1e89487dfe75df93",
@@ -8004,6 +8268,30 @@
       "imageUrl": ""
     },
     {
+      "id": "b3721c72714793d139c7",
+      "gameId": "pgr",
+      "title": "战术研析汇编",
+      "startAt": "2027-01-07T10:00:00+08:00",
+      "endAt": "2027-01-27T05:00:00+08:00",
+      "category": "挑战活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/pgr.json",
+      "imageUrl": ""
+    },
+    {
+      "id": "78f40d0006577c12d102",
+      "gameId": "ba-cn",
+      "title": "活动【冬日天空下的文艺复兴 ～关于健全文化交流的探讨～】",
+      "startAt": "2027-01-07T14:00:00+08:00",
+      "endAt": "2027-01-21T14:00:59+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ba-cn.json",
+      "imageUrl": "https://resource.starrailassistant.top/ba/activity/29c7a4d0272d693e2c3f4311c7daebbc8986a3e1.webp"
+    },
+    {
       "id": "d45e06f13e4b0a4e2689",
       "gameId": "gf2",
       "title": "「天命终轨」挑战模式·下篇",
@@ -8026,6 +8314,18 @@
       "sourceName": "SRA 社区整理",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/ys.json",
       "imageUrl": ""
+    },
+    {
+      "id": "f620f3609bf87f571a66",
+      "gameId": "ba-cn",
+      "title": "复刻活动【Serenade Promenade】",
+      "startAt": "2027-01-21T14:00:00+08:00",
+      "endAt": "2027-02-04T14:00:59+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ba-cn.json",
+      "imageUrl": "https://resource.starrailassistant.top/ba/activity/1d67c29c81b79347be55735cc46a3a4b66894a67.webp"
     }
   ],
   "sources": [
