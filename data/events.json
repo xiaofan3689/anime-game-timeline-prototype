@@ -137,7 +137,7 @@
     }
   ],
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T15:02:08+00:00",
+  "generatedAt": "2026-12-17T23:46:39+00:00",
   "games": [
     {
       "id": "ys",
@@ -4999,18 +4999,6 @@
       "sourceName": "game-schedule",
       "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/pns",
       "imageUrl": "https://prod-alicdn-community.kurobbs.com/forum/f55ff57df3834f4b9f6747196542dd1c20261112.png"
-    },
-    {
-      "id": "218a00fc1117db6ba2d8",
-      "gameId": "pgr",
-      "title": "【流光抛诸寰宇】尽心者尽美-角色试玩关",
-      "startAt": "2026-11-05T11:00:00+08:00",
-      "endAt": "2026-12-17T05:00:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/pns",
-      "imageUrl": "https://prod-alicdn-community.kurobbs.com/forum/9f25a184d0c34c3fbec213a2dd4c5c5420261104.jpg"
     },
     {
       "id": "e5a6238e8864233ec9bb",
