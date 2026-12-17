@@ -137,7 +137,7 @@
     }
   ],
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T01:31:59+00:00",
+  "generatedAt": "2026-12-17T11:11:04+00:00",
   "games": [
     {
       "id": "ys",
@@ -6016,6 +6016,18 @@
       "imageUrl": ""
     },
     {
+      "id": "878d36d0d7539b74757e",
+      "gameId": "end",
+      "title": "烟火生缘",
+      "startAt": "2026-11-25T06:00:00+08:00",
+      "endAt": "2031-12-17T01:32:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://fz.wiki/wiki/%E6%B4%BB%E5%8A%A8/%E7%83%9F%E7%81%AB%E7%94%9F%E7%BC%98%C2%B711%E6%9C%8825%E6%97%A5",
+      "imageUrl": "https://assets.fz.wiki/27a62342d7861270/9415b09695597f5e.png"
+    },
+    {
       "id": "47151365205a75a26874",
       "gameId": "end",
       "title": "作战演练",
@@ -7800,6 +7812,18 @@
       "imageUrl": ""
     },
     {
+      "id": "2d3bf0ab6b2cdc3467ef",
+      "gameId": "end",
+      "title": "“幸运萝卜”的妙趣游乐",
+      "startAt": "2026-12-16T12:00:00+08:00",
+      "endAt": "2027-01-07T06:00:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://fz.wiki/wiki/%E6%B4%BB%E5%8A%A8/%E2%80%9C%E5%B9%B8%E8%BF%90%E8%90%9D%E5%8D%9C%E2%80%9D%E7%9A%84%E5%A6%99%E8%B6%A3%E6%B8%B8%E4%B9%90",
+      "imageUrl": "https://assets.fz.wiki/27a62342d7861270/651e0301bb58928d.png"
+    },
+    {
       "id": "970796b263f6ddecf0b2",
       "gameId": "end",
       "title": "方兴！竞技大会！",
@@ -7810,6 +7834,18 @@
       "sourceName": "SRA 社区整理",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/end.json",
       "imageUrl": "https://data.akedata.wiki/public/images/assets/beyond/dynamicassets/gameplay/ui/sprites/activity/bg_activity_tab_double_assault_v2.png"
+    },
+    {
+      "id": "95fbe040a4b729640137",
+      "gameId": "end",
+      "title": "行军者的报到",
+      "startAt": "2026-12-16T12:00:00+08:00",
+      "endAt": "2027-01-07T06:00:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://fz.wiki/wiki/%E6%B4%BB%E5%8A%A8/%E8%A1%8C%E5%86%9B%E8%80%85%E7%9A%84%E6%8A%A5%E5%88%B0",
+      "imageUrl": "https://assets.fz.wiki/27a62342d7861270/b694df2ac8c65499.png"
     },
     {
       "id": "c025ada3010b8c7b4f53",
