@@ -137,15 +137,15 @@
     }
   ],
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T15:34:15+00:00",
+  "generatedAt": "2026-12-17T01:31:59+00:00",
   "games": [
     {
       "id": "ys",
       "name": "原神",
       "iconUrl": "https://ys.mihoyo.com/favicon.ico",
-      "version": "7.2",
-      "versionName": "坏灭肇始之时",
-      "bannerUrl": "/assets/games/banner/yys.webp",
+      "version": "7.3",
+      "versionName": "她所眷爱的世界",
+      "bannerUrl": "https://fastcdn.mihoyo.com/content-v2/hk4e/168367/de730646b399bf0f7b094d0f91fbbe1d_647734103146660533.jpg",
       "versionNoticeAt": "2026-11-04T11:00:00+08:00",
       "nextVersionAt": "2026-12-16T11:00:00+08:00",
       "nextVersionEstimated": false,
@@ -4847,42 +4847,6 @@
       "imageUrl": ""
     },
     {
-      "id": "2d83120d950971b8f8c7",
-      "gameId": "ys",
-      "title": "「相遇·悠久旅途之暇」千音雅集更新",
-      "startAt": "2026-11-04T11:00:00+08:00",
-      "endAt": "2026-12-15T14:59:59+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "SRA 社区整理",
-      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ys.json",
-      "imageUrl": ""
-    },
-    {
-      "id": "7482d994848e9204f4dc",
-      "gameId": "ys",
-      "title": "全域镇卫·逆捍谬罚",
-      "startAt": "2026-11-04T11:00:00+08:00",
-      "endAt": "2026-12-16T05:59:59+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "SRA 社区整理",
-      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ys.json",
-      "imageUrl": "https://i0.hdslb.com/bfs/new_dyn/1d86d0b8e9f6ebc3628ec43ee7b444a2401742377.png"
-    },
-    {
-      "id": "3e20e946f976d3aac80c",
-      "gameId": "ys",
-      "title": "魔神任务「坏灭肇始之时」限时奖励",
-      "startAt": "2026-11-04T11:00:00+08:00",
-      "endAt": "2026-12-15T14:59:59+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "SRA 社区整理",
-      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ys.json",
-      "imageUrl": "https://i0.hdslb.com/bfs/new_dyn/0810d052f9185ce47b3e1dfe7244720d401742377.png"
-    },
-    {
       "id": "9e24bfe33284e8e4e4a1",
       "gameId": "pgr",
       "title": "【流光抛诸寰宇】筑梦大亨",
@@ -5273,18 +5237,6 @@
       "sourceName": "game-schedule",
       "sourceUrl": "https://www.gamekee.com/ba/728425.html",
       "imageUrl": "//cdnimg-v2.gamekee.com/wiki2.0/pro/829/images/w_871/h_488/1609130/2026/10/10/85681549mwaj8mll.png"
-    },
-    {
-      "id": "8653770c50b25c496c63",
-      "gameId": "ys",
-      "title": "幽境危战",
-      "startAt": "2026-11-11T10:00:00+08:00",
-      "endAt": "2026-12-15T03:59:59+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "SRA 社区整理",
-      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ys.json",
-      "imageUrl": ""
     },
     {
       "id": "7d42b80a7d7b0343f6c6",
@@ -6047,42 +5999,6 @@
       "imageUrl": "//cdnimg-v2.gamekee.com/wiki2.0/pro/829/images/w_1920/h_1080/492704/2026/10/24/38974229mwuqbtzf.webp"
     },
     {
-      "id": "415ed28b7be7bc447ba3",
-      "gameId": "czn",
-      "title": "「循星迹而行」",
-      "startAt": "2026-11-25T02:00:00+08:00",
-      "endAt": "2026-12-16T02:00:00+08:00",
-      "category": "限时活动",
-      "sourceType": "community",
-      "sourceName": "SRA 社区整理",
-      "sourceUrl": "https://starrailassistant.top/api/v1/activity/czn.json",
-      "imageUrl": "https://vasd-cms.qq.com/vasd-cms/media/czn/1111更新公告/20261110_b4a2ce2c_38.png"
-    },
-    {
-      "id": "f478a60a231f51aec26f",
-      "gameId": "czn",
-      "title": "「莉妲」「艾薇」常驻营救概率提升",
-      "startAt": "2026-11-25T02:00:00+08:00",
-      "endAt": "2026-12-16T02:00:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "SRA 社区整理",
-      "sourceUrl": "https://starrailassistant.top/api/v1/activity/czn.json",
-      "imageUrl": "https://vasd-cms.qq.com/vasd-cms/media/czn/1111更新公告/20261110_705c0271_14.png"
-    },
-    {
-      "id": "80b11c4a22f4907f836e",
-      "gameId": "czn",
-      "title": "虚拟战术模拟「莉妲」",
-      "startAt": "2026-11-25T02:00:00+08:00",
-      "endAt": "2026-12-16T02:00:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "SRA 社区整理",
-      "sourceUrl": "https://starrailassistant.top/api/v1/activity/czn.json",
-      "imageUrl": ""
-    },
-    {
       "recurring": false,
       "dailyCheckin": false,
       "checkinTarget": 1,
@@ -6098,18 +6014,6 @@
       "sourceName": "人工录入",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/zzz.json",
       "imageUrl": ""
-    },
-    {
-      "id": "878d36d0d7539b74757e",
-      "gameId": "end",
-      "title": "烟火生缘",
-      "startAt": "2026-11-25T06:00:00+08:00",
-      "endAt": "2031-12-16T00:38:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://fz.wiki/wiki/%E6%B4%BB%E5%8A%A8/%E7%83%9F%E7%81%AB%E7%94%9F%E7%BC%98%C2%B711%E6%9C%8825%E6%97%A5",
-      "imageUrl": "https://assets.fz.wiki/27a62342d7861270/9415b09695597f5e.png"
     },
     {
       "id": "47151365205a75a26874",
@@ -6720,6 +6624,18 @@
       "sourceName": "SRA 社区整理",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/xtlr.json",
       "imageUrl": "https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/11/26/5gG63_GS.jpg"
+    },
+    {
+      "id": "8cd1767a05a105ff0c27",
+      "gameId": "ys",
+      "title": "幻想真境剧诗•火水岩",
+      "startAt": "2026-12-01T04:00:00+08:00",
+      "endAt": "2027-01-01T03:59:59+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ys.json",
+      "imageUrl": ""
     },
     {
       "id": "3313335d66ffb586480d",
@@ -7452,18 +7368,6 @@
       "imageUrl": "https://prod-alicdn-community.kurobbs.com/forum/eb80876a73434c7ebd16f19827c4edcc20261207.png"
     },
     {
-      "id": "4838912832401bd87055",
-      "gameId": "ys",
-      "title": "地脉移涌",
-      "startAt": "2026-12-07T04:00:00+08:00",
-      "endAt": "2026-12-14T03:59:59+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "SRA 社区整理",
-      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ys.json",
-      "imageUrl": "https://sdk.hoyoverse.com/upload/ann/2022/12/07/e2c3f903679858d612bab9b391191da7_4620723103386718323.jpg"
-    },
-    {
       "id": "3d5fcf84f72d9875e7d5",
       "gameId": "zzz",
       "title": "「畅所欲言茶话会!」活动说明",
@@ -7848,6 +7752,54 @@
       "imageUrl": "https://web.hycdn.cn/announce/images/20261207/400f5f0fd548ffd6d5f8b86753c4c9d5.jpg"
     },
     {
+      "id": "24397026a8e3d8b75e03",
+      "gameId": "ys",
+      "title": "深境螺旋•霰烁之月",
+      "startAt": "2026-12-16T04:00:00+08:00",
+      "endAt": "2027-01-16T03:59:59+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ys.json",
+      "imageUrl": ""
+    },
+    {
+      "id": "9472a8ba06dbb74e905b",
+      "gameId": "ys",
+      "title": "「七圣召唤」铸境研炼：奕思巧战",
+      "startAt": "2026-12-16T06:00:00+08:00",
+      "endAt": "2027-01-26T23:59:59+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ys.json",
+      "imageUrl": ""
+    },
+    {
+      "id": "6f60ac1935b76282f07e",
+      "gameId": "ys",
+      "title": "「留馈纪行」",
+      "startAt": "2026-12-16T06:00:00+08:00",
+      "endAt": "2027-01-25T03:59:59+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ys.json",
+      "imageUrl": ""
+    },
+    {
+      "id": "fb8a5fce765de3783e2d",
+      "gameId": "ys",
+      "title": "魔神任务「她所眷爱的世界」限时奖励",
+      "startAt": "2026-12-16T06:00:00+08:00",
+      "endAt": "2027-01-26T14:59:59+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ys.json",
+      "imageUrl": ""
+    },
+    {
       "id": "970796b263f6ddecf0b2",
       "gameId": "end",
       "title": "方兴！竞技大会！",
@@ -7980,6 +7932,30 @@
       "imageUrl": "https://data.akedata.wiki/public/images/assets/beyond/dynamicassets/gameplay/ui/sprites/activity/activity_tab_bg_stamina.png"
     },
     {
+      "id": "daf9d94daedef349b6bb",
+      "gameId": "ys",
+      "title": "「风之歌与花之名」主题活动",
+      "startAt": "2026-12-31T10:00:00+08:00",
+      "endAt": "2027-01-18T03:59:59+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ys.json",
+      "imageUrl": ""
+    },
+    {
+      "id": "56ff1e89487dfe75df93",
+      "gameId": "ys",
+      "title": "幻想真境剧诗•雷冰风",
+      "startAt": "2027-01-01T04:00:00+08:00",
+      "endAt": "2027-02-01T03:59:59+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ys.json",
+      "imageUrl": ""
+    },
+    {
       "id": "38fc7024ad6102f8777c",
       "gameId": "gf2",
       "title": "「天命终轨·下篇」版本限时活动",
@@ -8001,6 +7977,18 @@
       "sourceType": "community",
       "sourceName": "SRA 社区整理",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/gf2.json",
+      "imageUrl": ""
+    },
+    {
+      "id": "01ee9ddafb94565a9fa7",
+      "gameId": "ys",
+      "title": "深境螺旋•甲霰之月",
+      "startAt": "2027-01-16T04:00:00+08:00",
+      "endAt": "2027-02-16T03:59:59+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ys.json",
       "imageUrl": ""
     }
   ],
