@@ -137,7 +137,7 @@
     }
   ],
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T10:43:39+00:00",
+  "generatedAt": "2026-12-18T23:50:12+00:00",
   "games": [
     {
       "id": "ys",
@@ -558,9 +558,9 @@
       "id": "hyrz",
       "name": "火影忍者",
       "iconUrl": "https://hyrz.qq.com/favicon.ico",
-      "version": "2026-12-10",
+      "version": "2026-12-18",
       "versionName": "「神威连结」主题活动进行中",
-      "bannerUrl": "https://static.gametalk.qq.com/image/25/1796893810_5697eba91e30725eea8a741b531bce5d.png",
+      "bannerUrl": "https://static.gametalk.qq.com/image/25/1797497607_5697eba91e30725eea8a741b531bce5d.png",
       "versionNoticeAt": null,
       "nextVersionAt": null,
       "nextVersionEstimated": false,
@@ -3298,18 +3298,6 @@
       "imageUrl": "//cdnimg-v2.gamekee.com/wiki2.0/images/w_3628/h_2040/829/492704/2026/3/20/248747.webp"
     },
     {
-      "id": "cc21573121b59602d537",
-      "gameId": "snowbreak",
-      "title": "《尘白禁区》「暖风拂境」限时活动公告",
-      "startAt": "2026-05-08T04:00:00+08:00",
-      "endAt": "2026-06-19T04:00:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://www.cbjq.com/show-7131-354-1.html",
-      "imageUrl": "https://www.cbjq.com/uploadfile/2026/0507/20260507012543743.jpg"
-    },
-    {
       "id": "88e412825c4e966ac254",
       "gameId": "ba-jp",
       "title": "大决战「市街地战・黑影」",
@@ -6008,7 +5996,7 @@
       "gameId": "end",
       "title": "烟火生缘",
       "startAt": "2026-11-25T06:00:00+08:00",
-      "endAt": "2031-12-17T23:46:00+08:00",
+      "endAt": "2031-12-18T10:44:00+08:00",
       "category": "活动",
       "sourceType": "community",
       "sourceName": "game-schedule",
@@ -6192,18 +6180,6 @@
       "sourceName": "SRA 社区整理",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/bd2.json",
       "imageUrl": ""
-    },
-    {
-      "id": "1fa0d76d21d9cc4f49ee",
-      "gameId": "ba-cn",
-      "title": "为谁而存的艺术~赝品与美学的归宿~",
-      "startAt": "2026-11-26T14:00:00+08:00",
-      "endAt": "2026-12-17T14:00:59+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "SRA 社区整理",
-      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ba-cn.json",
-      "imageUrl": "https://resource.starrailassistant.top/ba/activity/121b69fc7b6a56f6ad3100591d717393420942b3.webp"
     },
     {
       "id": "50cf352ab05edf7cd22e",
@@ -7176,18 +7152,6 @@
       "imageUrl": ""
     },
     {
-      "id": "1a0891eb0a7c99b5a199",
-      "gameId": "hyrz",
-      "title": "历战归初",
-      "startAt": "2026-12-04T05:00:00+08:00",
-      "endAt": "2026-12-18T05:00:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "SRA 社区整理",
-      "sourceUrl": "https://starrailassistant.top/api/v1/activity/hyrz.json",
-      "imageUrl": ""
-    },
-    {
       "id": "e87635be34916f77d612",
       "gameId": "hyrz",
       "title": "小队集结",
@@ -7248,18 +7212,6 @@
       "imageUrl": ""
     },
     {
-      "id": "d1064831d401fd5d8273",
-      "gameId": "hyrz",
-      "title": "高招乱斗",
-      "startAt": "2026-12-04T05:00:00+08:00",
-      "endAt": "2026-12-18T05:00:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "SRA 社区整理",
-      "sourceUrl": "https://starrailassistant.top/api/v1/activity/hyrz.json",
-      "imageUrl": ""
-    },
-    {
       "id": "de590ac2c2af979887c0",
       "gameId": "pgr",
       "title": "【流光抛诸寰宇】归途之旅",
@@ -7284,36 +7236,12 @@
       "imageUrl": ""
     },
     {
-      "id": "9dced3c1f390d08093bc",
-      "gameId": "xtlr",
-      "title": "「喵次元的狙击手」",
-      "startAt": "2026-12-04T17:00:00+08:00",
-      "endAt": "2026-12-18T10:59:59+08:00",
-      "category": "版本限时活动",
-      "sourceType": "community",
-      "sourceName": "SRA 社区整理",
-      "sourceUrl": "https://starrailassistant.top/api/v1/activity/xtlr.json",
-      "imageUrl": ""
-    },
-    {
       "id": "8ce3775e72744012734f",
       "gameId": "xtlr",
       "title": "「灾变防线」",
       "startAt": "2026-12-04T17:00:00+08:00",
       "endAt": "2026-12-22T10:59:59+08:00",
       "category": "版本轮换挑战",
-      "sourceType": "community",
-      "sourceName": "SRA 社区整理",
-      "sourceUrl": "https://starrailassistant.top/api/v1/activity/xtlr.json",
-      "imageUrl": ""
-    },
-    {
-      "id": "b3b8984cbd3b55207e07",
-      "gameId": "xtlr",
-      "title": "「百花缭乱，甜酿飘香」",
-      "startAt": "2026-12-04T17:00:00+08:00",
-      "endAt": "2026-12-18T03:59:59+08:00",
-      "category": "版本限时活动",
       "sourceType": "community",
       "sourceName": "SRA 社区整理",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/xtlr.json",
@@ -7500,42 +7428,6 @@
       "imageUrl": "//i0.hdslb.com/bfs/game/64e6bb555c24d58057983f0c546af41f5f4d0a69.png"
     },
     {
-      "id": "aeb82e4dc99e078b3617",
-      "gameId": "hyrz",
-      "title": "卡卡西·带土：殊途并肩",
-      "startAt": "2026-12-10T05:00:00+08:00",
-      "endAt": "2026-12-18T05:00:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "SRA 社区整理",
-      "sourceUrl": "https://starrailassistant.top/api/v1/activity/hyrz.json",
-      "imageUrl": ""
-    },
-    {
-      "id": "105e8da53c6138cb852d",
-      "gameId": "hyrz",
-      "title": "卡卡西·带土：神威疾行",
-      "startAt": "2026-12-10T05:00:00+08:00",
-      "endAt": "2026-12-18T05:00:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "SRA 社区整理",
-      "sourceUrl": "https://starrailassistant.top/api/v1/activity/hyrz.json",
-      "imageUrl": ""
-    },
-    {
-      "id": "1148cda0c402d1e83d1c",
-      "gameId": "hyrz",
-      "title": "雪球大作战",
-      "startAt": "2026-12-10T05:00:00+08:00",
-      "endAt": "2026-12-18T05:00:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "SRA 社区整理",
-      "sourceUrl": "https://starrailassistant.top/api/v1/activity/hyrz.json",
-      "imageUrl": ""
-    },
-    {
       "id": "d60b8faf85746f90a249",
       "gameId": "bd2",
       "title": "魔物追踪者「GNR-GH01（暗）」狩猎期",
@@ -7560,11 +7452,11 @@
       "imageUrl": ""
     },
     {
-      "id": "fd7f55e15bf0a1a260fb",
+      "id": "92e4708383ec74331664",
       "gameId": "hyrz",
-      "title": "纲手的挑战",
+      "title": "惊喜礼盒",
       "startAt": "2026-12-11T00:00:00+08:00",
-      "endAt": "2026-12-17T23:59:59+08:00",
+      "endAt": "2026-12-24T23:59:59+08:00",
       "category": "活动",
       "sourceType": "community",
       "sourceName": "SRA 社区整理",
@@ -8076,6 +7968,30 @@
       "imageUrl": "https://resource.starrailassistant.top/ba/activity/7bfa7f8cde1d23f48577fa7acb6f035aab7b7a67.webp"
     },
     {
+      "id": "44e1c22447adfee623bc",
+      "gameId": "hyrz",
+      "title": "卡卡西·带土：送奥义",
+      "startAt": "2026-12-18T00:00:00+08:00",
+      "endAt": "2026-12-24T23:59:59+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/hyrz.json",
+      "imageUrl": ""
+    },
+    {
+      "id": "73eb233ffcee4949a952",
+      "gameId": "hyrz",
+      "title": "幸运扭蛋",
+      "startAt": "2026-12-18T00:00:00+08:00",
+      "endAt": "2027-01-14T23:59:59+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/hyrz.json",
+      "imageUrl": ""
+    },
+    {
       "id": "a53e3ab869de39855ca4",
       "gameId": "xtlr",
       "title": "「紧急悬赏」",
@@ -8085,6 +8001,90 @@
       "sourceType": "community",
       "sourceName": "SRA 社区整理",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/xtlr.json",
+      "imageUrl": ""
+    },
+    {
+      "id": "7a4bb3ad81d05d5da48d",
+      "gameId": "hyrz",
+      "title": "冬日烟花季",
+      "startAt": "2026-12-18T05:00:00+08:00",
+      "endAt": "2027-01-01T05:00:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/hyrz.json",
+      "imageUrl": ""
+    },
+    {
+      "id": "3c9cb5b39633ddd54f2d",
+      "gameId": "hyrz",
+      "title": "冬日礼物",
+      "startAt": "2026-12-18T05:00:00+08:00",
+      "endAt": "2026-12-25T05:00:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/hyrz.json",
+      "imageUrl": ""
+    },
+    {
+      "id": "1362aa7621278aa67cf7",
+      "gameId": "hyrz",
+      "title": "卡卡西·带土：冒险旅途",
+      "startAt": "2026-12-18T05:00:00+08:00",
+      "endAt": "2026-12-25T05:00:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/hyrz.json",
+      "imageUrl": ""
+    },
+    {
+      "id": "e451ccd95674d6198776",
+      "gameId": "hyrz",
+      "title": "卡卡西·带土：双瞳寻踪",
+      "startAt": "2026-12-18T05:00:00+08:00",
+      "endAt": "2026-12-25T05:00:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/hyrz.json",
+      "imageUrl": ""
+    },
+    {
+      "id": "30105f15b133cd75ac84",
+      "gameId": "hyrz",
+      "title": "卡卡西·带土：异刃同锋",
+      "startAt": "2026-12-18T05:00:00+08:00",
+      "endAt": "2026-12-25T05:00:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/hyrz.json",
+      "imageUrl": ""
+    },
+    {
+      "id": "e87bec623b765f19b452",
+      "gameId": "hyrz",
+      "title": "折扣祈福",
+      "startAt": "2026-12-18T05:00:00+08:00",
+      "endAt": "2027-01-01T05:00:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/hyrz.json",
+      "imageUrl": ""
+    },
+    {
+      "id": "63fc9ec7b9b04a5db1da",
+      "gameId": "hyrz",
+      "title": "温泉招待",
+      "startAt": "2026-12-18T05:00:00+08:00",
+      "endAt": "2026-12-25T05:00:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/hyrz.json",
       "imageUrl": ""
     },
     {
