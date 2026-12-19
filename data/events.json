@@ -137,7 +137,7 @@
     }
   ],
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T23:50:12+00:00",
+  "generatedAt": "2026-12-19T10:14:33+00:00",
   "games": [
     {
       "id": "ys",
@@ -3298,6 +3298,18 @@
       "imageUrl": "//cdnimg-v2.gamekee.com/wiki2.0/images/w_3628/h_2040/829/492704/2026/3/20/248747.webp"
     },
     {
+      "id": "cc21573121b59602d537",
+      "gameId": "snowbreak",
+      "title": "《尘白禁区》「暖风拂境」限时活动公告",
+      "startAt": "2026-05-08T04:00:00+08:00",
+      "endAt": "2026-06-19T04:00:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://www.cbjq.com/show-7131-354-1.html",
+      "imageUrl": "https://www.cbjq.com/uploadfile/2026/0507/20260507012543743.jpg"
+    },
+    {
       "id": "88e412825c4e966ac254",
       "gameId": "ba-jp",
       "title": "大决战「市街地战・黑影」",
@@ -5996,7 +6008,7 @@
       "gameId": "end",
       "title": "烟火生缘",
       "startAt": "2026-11-25T06:00:00+08:00",
-      "endAt": "2031-12-18T10:44:00+08:00",
+      "endAt": "2031-12-18T23:46:00+08:00",
       "category": "活动",
       "sourceType": "community",
       "sourceName": "game-schedule",
@@ -7488,18 +7500,6 @@
       "imageUrl": "https://bbs-upload.tajiduo.com/20261210/10100006/FGJTM6JH4N749O3UULG1MPEDFVSBE2RK.jpeg"
     },
     {
-      "id": "892ce14879517d282b05",
-      "gameId": "zzz",
-      "title": "「先遣赏金-区域巡防」活动说明",
-      "startAt": "2026-12-11T12:00:00+08:00",
-      "endAt": "2026-12-19T03:59:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/zzz",
-      "imageUrl": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/12/11/06e9cffff8a539d3195d26e5fd2cca93_144028588770723027_transformed.png"
-    },
-    {
       "id": "feeeaa25af1ed405a103",
       "gameId": "sr",
       "title": "混沌回忆•漆黑残响",
@@ -8110,6 +8110,18 @@
       "sourceName": "game-schedule",
       "sourceUrl": "https://bluearchive-cn.com/news/2040",
       "imageUrl": "https://webcnstatic.yostar.net/ba_cn_web/prod/upload/news/dc0JoteY.jpeg"
+    },
+    {
+      "id": "d8aa1204a8b3038bea2c",
+      "gameId": "fgo",
+      "title": "「第2部 终章」开幕",
+      "startAt": "2026-12-20T04:00:00+08:00",
+      "endAt": "2026-12-31T23:59:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://game.bilibili.com/fgo/news.html#!news/1/1/18734",
+      "imageUrl": "//i0.hdslb.com/bfs/game/47f0837d6cba2a4f34363c984181d3d1f66be70b.png"
     },
     {
       "id": "f9a29779b3cd167420c6",
