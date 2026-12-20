@@ -137,7 +137,7 @@
     }
   ],
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T19:51:12+00:00",
+  "generatedAt": "2026-12-20T19:53:18+00:00",
   "games": [
     {
       "id": "ys",
@@ -6162,7 +6162,7 @@
       "gameId": "shuilingmiao",
       "title": "时之铃【一测】",
       "startAt": "2026-11-25T12:00:00+08:00",
-      "endAt": "2032-11-24T01:06:00+08:00",
+      "endAt": "2026-12-12T00:00:00+08:00",
       "category": "测试",
       "sourceType": "manual",
       "sourceName": "人工录入",
