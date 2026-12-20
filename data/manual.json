@@ -1884,6 +1884,23 @@
       "endAt": "2027-01-15T00:01:00+08:00",
       "imageUrl": "https://static.nexon.co.jp/cmn-jp/transfer/bluearchive/common/logo.png",
       "sourceUrl": ""
+    },
+    {
+      "hidden": false,
+      "recurring": true,
+      "dailyCheckin": false,
+      "checkinTarget": 1,
+      "activityUrl": "",
+      "disabled": false,
+      "featured": false,
+      "id": "fc8337c7-d395-4595-ac33-c9e5a508ab3e",
+      "gameId": "kaleido",
+      "title": "三测",
+      "category": "活动",
+      "startAt": "2026-12-17T00:00:00+08:00",
+      "endAt": "2027-03-01T00:00:00+08:00",
+      "imageUrl": "/assets/games/1217.jpg",
+      "sourceUrl": ""
     }
   ]
 }
