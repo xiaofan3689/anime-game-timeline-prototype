@@ -137,7 +137,7 @@
     }
   ],
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T19:53:18+00:00",
+  "generatedAt": "2026-12-20T19:54:12+00:00",
   "games": [
     {
       "id": "ys",
@@ -695,7 +695,7 @@
       "id": "shuilingmiao",
       "name": "时之铃",
       "iconUrl": "/assets/games/icon/icon-szl.jpg",
-      "version": "2025.11.25",
+      "version": "2026.11.25",
       "versionName": "一测",
       "bannerUrl": "https://i0.hdslb.com/bfs/new_dyn/adcae9597076533711a6ec2fa7cf6fbb3707011178957484.png@1404w_788h_1c.webp",
       "versionNoticeAt": null,
@@ -767,7 +767,7 @@
       "id": "kaleido",
       "name": "追逐卡蕾多",
       "iconUrl": "/assets/games/icon/kaleido.webp",
-      "version": "0.73.0",
+      "version": "2026.12.17",
       "versionName": "三测",
       "bannerUrl": "/assets/games/1217.jpg",
       "versionNoticeAt": "2026-12-17T12:00:00+08:00",
