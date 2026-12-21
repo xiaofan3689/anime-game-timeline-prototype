@@ -137,7 +137,7 @@
     }
   ],
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T12:12:39+00:00",
+  "generatedAt": "2026-12-21T21:14:37+00:00",
   "games": [
     {
       "id": "ys",
@@ -6032,7 +6032,7 @@
       "gameId": "end",
       "title": "烟火生缘",
       "startAt": "2026-11-25T06:00:00+08:00",
-      "endAt": "2031-12-20T23:46:00+08:00",
+      "endAt": "2031-12-21T12:13:00+08:00",
       "category": "活动",
       "sourceType": "community",
       "sourceName": "game-schedule",
@@ -7140,30 +7140,6 @@
       "imageUrl": ""
     },
     {
-      "id": "70f997e4dae84634bf4b",
-      "gameId": "hyrz",
-      "title": "十一周年：周年倍倍倍",
-      "startAt": "2026-12-04T05:00:00+08:00",
-      "endAt": "2026-12-21T05:00:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "SRA 社区整理",
-      "sourceUrl": "https://starrailassistant.top/api/v1/activity/hyrz.json",
-      "imageUrl": ""
-    },
-    {
-      "id": "e627f2e6e9289e754769",
-      "gameId": "hyrz",
-      "title": "十一周年：超级决斗周",
-      "startAt": "2026-12-04T05:00:00+08:00",
-      "endAt": "2026-12-21T05:00:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "SRA 社区整理",
-      "sourceUrl": "https://starrailassistant.top/api/v1/activity/hyrz.json",
-      "imageUrl": ""
-    },
-    {
       "id": "44bfd18af8a382ab8c69",
       "gameId": "hyrz",
       "title": "十一周年：送S忍 任务领300抽",
@@ -7438,18 +7414,6 @@
       "sourceName": "SRA 社区整理",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/ba-jp.json",
       "imageUrl": "https://resource.starrailassistant.top/ba/activity/e260649cbf1a82ac059abc15efbba9c012b63458.webp"
-    },
-    {
-      "id": "a0558648dd264b60b3f8",
-      "gameId": "fgo",
-      "title": "【限时】『「第2部 终章」开幕前夕纪念活动』举办！",
-      "startAt": "2026-12-10T04:00:00+08:00",
-      "endAt": "2026-12-20T04:00:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://game.bilibili.com/fgo/news.html#!news/1/1/18688",
-      "imageUrl": "//i0.hdslb.com/bfs/game/b03fd4d518c8a2649b83cdb729b288301e2b2be3.png"
     },
     {
       "id": "02fb59bd05a28d6b81c2",
@@ -8177,6 +8141,42 @@
       "imageUrl": ""
     },
     {
+      "id": "c05eed87966ce3b3fd27",
+      "gameId": "zzz",
+      "title": "「『嗯呢』从天降」活动说明",
+      "startAt": "2026-12-21T12:00:00+08:00",
+      "endAt": "2027-01-12T03:59:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/zzz",
+      "imageUrl": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/12/21/3edbc8e02ee020c564aa957fa75adf4c_6696986525308493220_transformed.png"
+    },
+    {
+      "id": "ddeb541108fc6c512c46",
+      "gameId": "zzz",
+      "title": "「星途赴约」活动说明",
+      "startAt": "2026-12-21T12:15:00+08:00",
+      "endAt": "2027-01-12T03:59:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/zzz",
+      "imageUrl": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/12/21/4f062e68f98098fb87a9b6c939e4fc7c_2635932494810992736_transformed.png"
+    },
+    {
+      "id": "e4ffb1ab9b1f60500d4e",
+      "gameId": "zzz",
+      "title": "「满格音浪大作战」活动说明",
+      "startAt": "2026-12-21T12:30:00+08:00",
+      "endAt": "2027-01-12T03:59:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/zzz",
+      "imageUrl": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/12/21/418d46b7b59a99e1f527c7bb8a0e8436_7390501797091756039_transformed.png"
+    },
+    {
       "id": "f5d7a6e3bda97775856c",
       "gameId": "gf2",
       "title": "「天命终轨」挑战模式·上篇",
@@ -8199,6 +8199,18 @@
       "sourceName": "game-schedule",
       "sourceUrl": "https://fz.wiki/wiki/%E6%B4%BB%E5%8A%A8/%E5%88%86%E6%8B%A3%E5%90%A7%EF%BC%81%E7%AE%A1%E7%A4%BC%E5%91%98",
       "imageUrl": "https://assets.fz.wiki/27a62342d7861270/c93de57e61fd1022.png"
+    },
+    {
+      "id": "ace14e1ea432a92a717a",
+      "gameId": "ak",
+      "title": "二、【跨年欢庆·中坚】限时寻访开启",
+      "startAt": "2026-12-24T04:00:00+08:00",
+      "endAt": "2027-01-07T03:59:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/ak",
+      "imageUrl": "https://web.hycdn.cn/announce/images/20261218/ae6a160eb21ece4b12030fd256db4032.jpg"
     },
     {
       "id": "0677675a599f76ea5fba",
@@ -8235,6 +8247,18 @@
       "sourceName": "SRA 社区整理",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/nte.json",
       "imageUrl": ""
+    },
+    {
+      "id": "2e247016a764bb7ca9eb",
+      "gameId": "ak",
+      "title": "一、跨年纪念，限时签到活动开启",
+      "startAt": "2026-12-30T04:00:00+08:00",
+      "endAt": "2027-01-09T03:59:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/ak",
+      "imageUrl": "https://web.hycdn.cn/announce/images/20261218/a934683c7686100722113704bbc466fe.jpg"
     },
     {
       "id": "4f71f66c46793ddf9e6b",
@@ -8283,6 +8307,18 @@
       "sourceName": "SRA 社区整理",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/ba-cn.json",
       "imageUrl": "https://resource.starrailassistant.top/ba/activity/bdd0ccbb740b6da3d9bf188ffb084871a8ac7ca0.webp"
+    },
+    {
+      "id": "fe531f8ea506d4e2606f",
+      "gameId": "ak",
+      "title": "三、跨年纪念，【跨年欢庆·同心】限时寻访开启",
+      "startAt": "2027-01-01T00:00:00+08:00",
+      "endAt": "2027-01-15T03:59:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/ak",
+      "imageUrl": "https://web.hycdn.cn/announce/images/20261218/27c564cfb0b18c4866c1858385250679.jpg"
     },
     {
       "id": "56ff1e89487dfe75df93",
