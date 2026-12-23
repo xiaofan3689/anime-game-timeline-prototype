@@ -137,7 +137,7 @@
     }
   ],
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T00:39:11+00:00",
+  "generatedAt": "2026-12-23T11:44:43+00:00",
   "games": [
     {
       "id": "ys",
@@ -5523,18 +5523,6 @@
       "imageUrl": "https://i0.hdslb.com/bfs/new_dyn/6bf41f266d388cf9ce9825b34bfb31e13546636978489848.jpg"
     },
     {
-      "id": "70cc93e28b89be63613d",
-      "gameId": "xtlr",
-      "title": "「灾变防线」",
-      "startAt": "2026-11-13T17:00:00+08:00",
-      "endAt": "2026-12-04T10:59:59+08:00",
-      "category": "挑战活动",
-      "sourceType": "community",
-      "sourceName": "SRA 社区整理",
-      "sourceUrl": "https://starrailassistant.top/api/v1/activity/xtlr.json",
-      "imageUrl": "https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/11/11/4KlhQ-Je.jpg"
-    },
-    {
       "id": "6c10f6bf1662ef4d7af0",
       "gameId": "sr",
       "title": "末日幻影•领航冥茫",
@@ -5948,7 +5936,7 @@
       "gameId": "end",
       "title": "烟火生缘",
       "startAt": "2026-11-25T06:00:00+08:00",
-      "endAt": "2031-12-22T11:46:00+08:00",
+      "endAt": "2031-12-22T23:46:00+08:00",
       "category": "活动",
       "sourceType": "community",
       "sourceName": "game-schedule",
@@ -6144,18 +6132,6 @@
       "sourceName": "SRA 社区整理",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/hyrz.json",
       "imageUrl": ""
-    },
-    {
-      "id": "d97d8b3ce5a89f4aa49d",
-      "gameId": "xtlr",
-      "title": "「紧急悬赏」",
-      "startAt": "2026-11-27T04:00:00+08:00",
-      "endAt": "2026-12-04T03:59:59+08:00",
-      "category": "挑战活动",
-      "sourceType": "community",
-      "sourceName": "SRA 社区整理",
-      "sourceUrl": "https://starrailassistant.top/api/v1/activity/xtlr.json",
-      "imageUrl": "https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/11/05/aWHvo3a_.jpg"
     },
     {
       "id": "f1cc7bfbbddc418cea00",
@@ -6593,54 +6569,6 @@
       "sourceName": "SRA 社区整理",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/ak.json",
       "imageUrl": ""
-    },
-    {
-      "id": "d559def52dc284fda907",
-      "gameId": "ak",
-      "title": "一、全新SideStory「星星不愿入睡」，活动关卡开启",
-      "startAt": "2026-12-02T12:00:00+08:00",
-      "endAt": "2026-12-23T03:59:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/ak",
-      "imageUrl": "https://web.hycdn.cn/announce/images/20261124/e3ac996f5b97d10fd30a491c273e83d5.jpg"
-    },
-    {
-      "id": "d63751d97a04269829b5",
-      "gameId": "ak",
-      "title": "二、【惊奇幻想夜】限时寻访开启",
-      "startAt": "2026-12-02T12:00:00+08:00",
-      "endAt": "2026-12-16T03:59:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/ak",
-      "imageUrl": "https://web.hycdn.cn/announce/images/20261124/8d5ba13e8dbd17d646066611d79a618c.jpg"
-    },
-    {
-      "id": "93c1ba76b240e2f55913",
-      "gameId": "ak",
-      "title": "五、复刻时装限时上架",
-      "startAt": "2026-12-02T12:00:00+08:00",
-      "endAt": "2026-12-16T03:59:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/ak",
-      "imageUrl": "https://web.hycdn.cn/announce/images/20261124/7a2512097f473063870bdcc4bbd1ab7f.png"
-    },
-    {
-      "id": "fd87835b29494eafae40",
-      "gameId": "ak",
-      "title": "四、【冰原信使】&amp;【时代】系列，新装限时上架",
-      "startAt": "2026-12-02T12:00:00+08:00",
-      "endAt": "2026-12-16T03:59:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/ak",
-      "imageUrl": "https://web.hycdn.cn/announce/images/20261124/ae6aacf4c5f644430b7559e1263067e2.jpg"
     },
     {
       "id": "a4254836619dd2f56aff",
@@ -7402,18 +7330,6 @@
       "sourceName": "SRA 社区整理",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/gf2.json",
       "imageUrl": ""
-    },
-    {
-      "id": "a9280f542db166a4f070",
-      "gameId": "ba-jp",
-      "title": "困难任务2倍",
-      "startAt": "2026-12-15T19:00:00+08:00",
-      "endAt": "2026-12-22T19:00:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://www.gamekee.com/ba/730766.html",
-      "imageUrl": "//cdnimg-v2.gamekee.com/wiki2.0/pro/829/images/w_1920/h_1080/492704/2026/10/24/31105256mwuqddm0.webp"
     },
     {
       "id": "2fec5f26ce4a8ece5152",
@@ -8189,6 +8105,18 @@
       "imageUrl": ""
     },
     {
+      "id": "70cc93e28b89be63613d",
+      "gameId": "xtlr",
+      "title": "「灾变防线」",
+      "startAt": "2026-12-22T17:00:00+08:00",
+      "endAt": "2027-01-12T10:59:59+08:00",
+      "category": "版本轮换挑战",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/xtlr.json",
+      "imageUrl": ""
+    },
+    {
       "id": "1743e8071828d52e6299",
       "gameId": "xtlr",
       "title": "「篇篇心意 准点送递」",
@@ -8609,6 +8537,18 @@
       "imageUrl": "https://resource.starrailassistant.top/ba/activity/f5956638e4efd9023218dc1245ebace7302ebc47.webp"
     },
     {
+      "id": "d97d8b3ce5a89f4aa49d",
+      "gameId": "xtlr",
+      "title": "「紧急悬赏」",
+      "startAt": "2027-01-05T04:00:00+08:00",
+      "endAt": "2027-01-12T03:59:59+08:00",
+      "category": "挑战活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/xtlr.json",
+      "imageUrl": ""
+    },
+    {
       "id": "38fc7024ad6102f8777c",
       "gameId": "gf2",
       "title": "「天命终轨·下篇」版本限时活动",
@@ -8763,6 +8703,18 @@
       "sourceName": "SRA 社区整理",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/gf2.json",
       "imageUrl": ""
+    },
+    {
+      "id": "a9280f542db166a4f070",
+      "gameId": "ba-jp",
+      "title": "困难任务2倍",
+      "startAt": "2027-01-12T19:00:00+08:00",
+      "endAt": "2027-01-19T19:00:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://www.gamekee.com/ba/744054.html",
+      "imageUrl": "//cdnimg-v2.gamekee.com/wiki2.0/pro/829/images/w_1920/h_1080/399789/2026/12/22/267c89d39b.png"
     },
     {
       "id": "767a0cb20d460107e983",
