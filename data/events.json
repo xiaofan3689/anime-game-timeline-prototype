@@ -137,7 +137,7 @@
     }
   ],
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T11:57:45+00:00",
+  "generatedAt": "2026-12-23T00:39:11+00:00",
   "games": [
     {
       "id": "ys",
@@ -250,9 +250,9 @@
       "id": "ww",
       "name": "鸣潮",
       "iconUrl": "https://mc.kurogames.com/favicon.ico",
-      "version": "3.8",
-      "versionName": "旧梦凋零的百合",
-      "bannerUrl": "/assets/games/banner/ww.webp",
+      "version": "4.0",
+      "versionName": "归于暮乡的旧痂",
+      "bannerUrl": "https://media-cdn-mingchao.kurogame.com/akiwebsite/website2.0/images/1797782400000/ph7xmxcdlf8th9qurl-1797843041365.jpg",
       "versionNoticeAt": "2026-11-12T11:00:00+08:00",
       "nextVersionAt": "2026-12-22T11:00:00+08:00",
       "nextVersionEstimated": false,
@@ -277,9 +277,9 @@
       "id": "ak",
       "name": "明日方舟",
       "iconUrl": "/assets/games/icon/ak.webp",
-      "version": "2026-12-02",
-      "versionName": "星星不愿入睡",
-      "bannerUrl": "https://web.hycdn.cn/upload/image/20261110/36fac97b33ce9616e4267efb034b5bc9.jpg",
+      "version": "2026-12-16",
+      "versionName": "未许之地 限时复刻",
+      "bannerUrl": "https://web.hycdn.cn/upload/image/20261207/400f5f0fd548ffd6d5f8b86753c4c9d5.jpg",
       "versionNoticeAt": "2026-11-01T11:00:00+08:00",
       "nextVersionAt": "2026-12-13T11:00:00+08:00",
       "nextVersionEstimated": true,
@@ -328,7 +328,7 @@
       "iconUrl": "https://bluearchive.nexon.com/favicon.ico",
       "version": "2026-12",
       "versionName": "国服活动",
-      "bannerUrl": "https://resource.starrailassistant.top/ba/activity/1d67c29c81b79347be55735cc46a3a4b66894a67.webp",
+      "bannerUrl": "https://resource.starrailassistant.top/ba/activity/77b96bc6550529c94fe5d9d7ca9027b33fbf7033.webp",
       "versionNoticeAt": null,
       "nextVersionAt": null,
       "nextVersionEstimated": false,
@@ -351,7 +351,7 @@
       "iconUrl": "https://bluearchive.nexon.com/favicon.ico",
       "version": "2026-12",
       "versionName": "日服活动",
-      "bannerUrl": "https://resource.starrailassistant.top/ba/activity/e260649cbf1a82ac059abc15efbba9c012b63458.webp",
+      "bannerUrl": "https://resource.starrailassistant.top/ba/activity/7fab55068b9e0d390e7d0b21140660ebbe0a7651.png",
       "versionNoticeAt": null,
       "nextVersionAt": null,
       "nextVersionEstimated": false,
@@ -374,7 +374,7 @@
       "iconUrl": "https://bluearchive.nexon.com/favicon.ico",
       "version": "2026-12",
       "versionName": "国际服活动",
-      "bannerUrl": "https://resource.starrailassistant.top/ba/activity/e903dd3d1bdb2e3451655761412addd8a63c438f.png",
+      "bannerUrl": "https://resource.starrailassistant.top/ba/activity/4b3a638fc3609d1f04dadd11f2fccc72273327c9.webp",
       "versionNoticeAt": "2026-12-01T14:59:00+08:00",
       "nextVersionAt": "2027-01-12T14:59:00+08:00",
       "nextVersionEstimated": false,
@@ -397,9 +397,9 @@
       "id": "xtlr",
       "name": "星塔旅人",
       "iconUrl": "/assets/games/icon/xtlr.webp",
-      "version": "2026-12-04",
-      "versionName": "百花缭乱，甜酿飘香",
-      "bannerUrl": "https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/12/01/jjR7uSWN.jpg",
+      "version": "2026-12-22",
+      "versionName": "雪夜对决·梦幻舞台的嫌疑人X",
+      "bannerUrl": "https://webcnstatic.yostar.net/web-cms-test/upload/content/2026/12/21/YX6mnKRb.jpg",
       "versionNoticeAt": null,
       "nextVersionAt": null,
       "nextVersionEstimated": false,
@@ -1868,18 +1868,6 @@
       "sourceName": "game-schedule",
       "sourceUrl": "https://www.gamekee.com/ba/680457.html",
       "imageUrl": "//cdnimg-v2.gamekee.com/wiki2.0/images/w_1920/h_1080/829/43637/2025/9/22/28524.jpg"
-    },
-    {
-      "id": "f93e5723543d67e65139",
-      "gameId": "ba-jp",
-      "title": "制约解除决战 提法雷特",
-      "startAt": "2025-10-23T02:00:00+08:00",
-      "endAt": "2025-11-18T18:59:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://www.gamekee.com/ba/657703.html",
-      "imageUrl": "//cdnimg-v2.gamekee.com/wiki2.0/images/w_1920/h_1080/829/43637/2025/9/22/528805.jpg"
     },
     {
       "id": "845c4cd90723b0455846",
@@ -3718,18 +3706,6 @@
       "imageUrl": "//cdnimg-v2.gamekee.com/wiki2.0/pro/829/images/w_1280/h_720/492704/2026/6/7/18113905mraca8cn.webp"
     },
     {
-      "id": "80e91dc3d71523e481ff",
-      "gameId": "ba-jp",
-      "title": "普通任务2倍",
-      "startAt": "2026-07-21T19:00:00+08:00",
-      "endAt": "2026-07-28T19:00:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://www.gamekee.com/ba/709955.html",
-      "imageUrl": "//cdnimg-v2.gamekee.com/wiki2.0/pro/50580/images/w_1920/h_1080/492704/2026/5/23/56694069mqqayzr3.webp"
-    },
-    {
       "id": "f134e45e68d8648ecf17",
       "gameId": "ba-jp",
       "title": "夏莱总结算with联邦学生会",
@@ -3872,6 +3848,18 @@
       "sourceName": "SRA 社区整理",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/hyrz.json",
       "imageUrl": ""
+    },
+    {
+      "id": "15ece7abac867e63abc9",
+      "gameId": "ys",
+      "title": "「狩猎开始！」",
+      "startAt": "2026-08-10T05:00:00+08:00",
+      "endAt": "2027-07-14T00:00:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ys.json",
+      "imageUrl": "https://sdk.hoyoverse.com/upload/ann/2026/08/04/3b43c2a21d48f43613de022479923566_5437277358768023274_transformed.jpg"
     },
     {
       "id": "0c1af4d034559147c340",
@@ -5085,18 +5073,6 @@
       "imageUrl": "https://assets.fz.wiki/27a62342d7861270/026989ec9e3f0c7c.png"
     },
     {
-      "id": "8bc29888be7538ff6fd0",
-      "gameId": "end",
-      "title": "危机合约 浸蓝测试作战",
-      "startAt": "2026-11-05T12:00:00+08:00",
-      "endAt": "2026-12-02T03:59:59+08:00",
-      "category": "挑战活动",
-      "sourceType": "community",
-      "sourceName": "SRA 社区整理",
-      "sourceUrl": "https://starrailassistant.top/api/v1/activity/end.json",
-      "imageUrl": "https://data.akedata.wiki/public/images/assets/beyond/dynamicassets/gameplay/ui/sprites/activity/activity_tab_bg_contingency_new.png"
-    },
-    {
       "id": "288dfbf72f69a5953c85",
       "gameId": "pgr",
       "title": "【流光抛诸寰宇】诸星迷寂-BOSS挑战",
@@ -5475,18 +5451,6 @@
       "imageUrl": "https://prod-alicdn-community.kurobbs.com/forum/d03c6285c8aa45499c09d47c9f046ade20261111.png"
     },
     {
-      "id": "0fefa80a366faab6eb82",
-      "gameId": "ww",
-      "title": "第二索拉：未名之梦",
-      "startAt": "2026-11-12T11:00:00+08:00",
-      "endAt": "2026-12-21T11:59:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://www.kurobbs.com/mc/post/1498788444415365120",
-      "imageUrl": "https://prod-alicdn-community.kurobbs.com/forum/d6d771c8c2b34f2da784ecae5e4359d220261111.png"
-    },
-    {
       "id": "b1d9329077314e5ee026",
       "gameId": "hyrz",
       "title": "川木[楔二]主题系列活动",
@@ -5545,18 +5509,6 @@
       "sourceName": "SRA 社区整理",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/hyrz.json",
       "imageUrl": ""
-    },
-    {
-      "id": "53825c8951daf8a489a4",
-      "gameId": "nte",
-      "title": "轨外之境「霜寒环线」特别路线现已开启",
-      "startAt": "2026-11-13T05:00:00+08:00",
-      "endAt": "2026-11-27T04:59:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://www.tajiduo.com/bbs/index.html#/post?postId=538952",
-      "imageUrl": "https://bbs-upload.tajiduo.com/20261113/10100006/5JDKGET6J6DE5GBBD5OVQ6RUORVN6EDD.jpeg"
     },
     {
       "id": "1dda4768437c724b8896",
@@ -5643,18 +5595,6 @@
       "imageUrl": "https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/11/16/JyYuhOqM.jpg"
     },
     {
-      "id": "767a0cb20d460107e983",
-      "gameId": "ba-jp",
-      "title": "特别依赖2倍",
-      "startAt": "2026-11-17T20:00:00+08:00",
-      "endAt": "2026-11-24T20:00:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://www.gamekee.com/ba/725953.html",
-      "imageUrl": "//cdnimg-v2.gamekee.com/wiki2.0/pro/829/images/w_1400/h_787/1609130/2026/9/27/83889861mvqfzl2y.webp"
-    },
-    {
       "id": "696400ac3f41f94e3d0a",
       "gameId": "ba-jp",
       "title": "「室内战・戈兹」",
@@ -5711,18 +5651,6 @@
       "sourceName": "game-schedule",
       "sourceUrl": "https://www.gamekee.com/nikke/729331.html",
       "imageUrl": "//cdnimg-v2.gamekee.com/wiki2.0/pro/1253/images/w_452/h_146/4408/2026/10/20/70078577mwou4f9i.jpg"
-    },
-    {
-      "id": "f1bacff13fa2aa6f8e80",
-      "gameId": "ww",
-      "title": "拉海洛方块·逆转",
-      "startAt": "2026-11-19T04:00:00+08:00",
-      "endAt": "2026-12-03T03:59:59+08:00",
-      "category": "休闲活动",
-      "sourceType": "community",
-      "sourceName": "SRA 社区整理",
-      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ww.json",
-      "imageUrl": "https://prod-alicdn-community.kurobbs.com/forum/62995ca9ba924711a50ecca62c56568320261111.png"
     },
     {
       "id": "b9b2afa6671c90449ddc",
@@ -5999,18 +5927,6 @@
       "imageUrl": ""
     },
     {
-      "id": "ff200cc66867bdec5fd1",
-      "gameId": "ba-jp",
-      "title": "日程表、学园交流会2倍",
-      "startAt": "2026-11-24T19:00:00+08:00",
-      "endAt": "2026-12-01T19:00:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://www.gamekee.com/ba/730766.html",
-      "imageUrl": "//cdnimg-v2.gamekee.com/wiki2.0/pro/829/images/w_1920/h_1080/492704/2026/10/24/38974229mwuqbtzf.webp"
-    },
-    {
       "recurring": false,
       "dailyCheckin": false,
       "checkinTarget": 1,
@@ -6032,7 +5948,7 @@
       "gameId": "end",
       "title": "烟火生缘",
       "startAt": "2026-11-25T06:00:00+08:00",
-      "endAt": "2031-12-21T20:46:00+08:00",
+      "endAt": "2031-12-22T11:46:00+08:00",
       "category": "活动",
       "sourceType": "community",
       "sourceName": "game-schedule",
@@ -6192,18 +6108,6 @@
       "sourceName": "game-schedule",
       "sourceUrl": "https://bluearchive-cn.com/news/2020",
       "imageUrl": "https://webcnstatic.yostar.net/ba_cn_web/prod/upload/news/KvDK5alf.png"
-    },
-    {
-      "id": "adfe534f3809b09a19d8",
-      "gameId": "ww",
-      "title": "回音盈域",
-      "startAt": "2026-11-26T04:00:00+08:00",
-      "endAt": "2026-12-03T03:59:59+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "SRA 社区整理",
-      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ww.json",
-      "imageUrl": "https://i0.hdslb.com/bfs/new_dyn/c748978107a473b51d8d3e5cd6e0fd9e1955897084.jpg"
     },
     {
       "id": "dea8738ecca6c9e072e9",
@@ -6491,30 +6395,6 @@
       "sourceType": "community",
       "sourceName": "SRA 社区整理",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/hyrz.json",
-      "imageUrl": ""
-    },
-    {
-      "id": "570010bc3b7d0bf2449e",
-      "gameId": "xtlr",
-      "title": "「攻略纪录大征集」",
-      "startAt": "2026-11-27T12:00:00+08:00",
-      "endAt": "2026-12-04T10:59:59+08:00",
-      "category": "限时活动",
-      "sourceType": "community",
-      "sourceName": "SRA 社区整理",
-      "sourceUrl": "https://starrailassistant.top/api/v1/activity/xtlr.json",
-      "imageUrl": "https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/11/05/pDCnz7VL.jpg"
-    },
-    {
-      "id": "50c7ab503382caca0081",
-      "gameId": "xtlr",
-      "title": "「终焉绝响」",
-      "startAt": "2026-11-27T12:00:00+08:00",
-      "endAt": "2026-12-03T22:59:59+08:00",
-      "category": "战斗活动",
-      "sourceType": "community",
-      "sourceName": "SRA 社区整理",
-      "sourceUrl": "https://starrailassistant.top/api/v1/activity/xtlr.json",
       "imageUrl": ""
     },
     {
@@ -6936,42 +6816,6 @@
       "imageUrl": "//i0.hdslb.com/bfs/game/16e151eb918ffe74fb8776cff9fe2e228cb46cc5.png"
     },
     {
-      "id": "a6374995e90947a73a04",
-      "gameId": "ww",
-      "title": "呜呜企划·整备",
-      "startAt": "2026-12-03T10:00:00+08:00",
-      "endAt": "2026-12-17T03:59:59+08:00",
-      "category": "限时委托活动",
-      "sourceType": "community",
-      "sourceName": "SRA 社区整理",
-      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ww.json",
-      "imageUrl": "https://prod-alicdn-community.kurobbs.com/forum/e18f8cafaab7430383a60b1e90162a4a20261111.png"
-    },
-    {
-      "id": "30ada46b3e05c8c210fb",
-      "gameId": "ww",
-      "title": "梦野寻奇",
-      "startAt": "2026-12-03T10:00:00+08:00",
-      "endAt": "2026-12-21T03:59:59+08:00",
-      "category": "战斗活动",
-      "sourceType": "community",
-      "sourceName": "SRA 社区整理",
-      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ww.json",
-      "imageUrl": "https://prod-alicdn-community.kurobbs.com/forum/f550a9e4d98644668744ab616d1eb8cd20261111.png"
-    },
-    {
-      "id": "7cc5e0ebdd3ab1a4c53e",
-      "gameId": "ww",
-      "title": "风之所向",
-      "startAt": "2026-12-03T10:00:00+08:00",
-      "endAt": "2026-12-21T03:59:59+08:00",
-      "category": "登录活动",
-      "sourceType": "community",
-      "sourceName": "SRA 社区整理",
-      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ww.json",
-      "imageUrl": ""
-    },
-    {
       "id": "3297ba18dd34ce98803d",
       "gameId": "bd2",
       "title": "Honest Clause 赛季通行证",
@@ -7248,18 +7092,6 @@
       "imageUrl": ""
     },
     {
-      "id": "8ce3775e72744012734f",
-      "gameId": "xtlr",
-      "title": "「灾变防线」",
-      "startAt": "2026-12-04T17:00:00+08:00",
-      "endAt": "2026-12-22T10:59:59+08:00",
-      "category": "版本轮换挑战",
-      "sourceType": "community",
-      "sourceName": "SRA 社区整理",
-      "sourceUrl": "https://starrailassistant.top/api/v1/activity/xtlr.json",
-      "imageUrl": ""
-    },
-    {
       "id": "18dad3c13bf70af6ee8e",
       "gameId": "ba-jp",
       "title": "经验值2倍",
@@ -7332,30 +7164,6 @@
       "imageUrl": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/12/07/eeca19073d1610c524c4e65d35096cbc_3192297416304343115_transformed.png"
     },
     {
-      "id": "d93ba9a5008037f7b863",
-      "gameId": "ba-global",
-      "title": "DIVE into OCEAN！",
-      "startAt": "2026-12-08T10:00:00+08:00",
-      "endAt": "2026-12-22T10:00:59+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "SRA 社区整理",
-      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ba-global.json",
-      "imageUrl": "https://resource.starrailassistant.top/ba/activity/e903dd3d1bdb2e3451655761412addd8a63c438f.png"
-    },
-    {
-      "id": "41f925991e8e6dc21e7b",
-      "gameId": "ba-jp",
-      "title": "指名手配2倍",
-      "startAt": "2026-12-08T19:00:00+08:00",
-      "endAt": "2026-12-15T19:00:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://www.gamekee.com/ba/730766.html",
-      "imageUrl": "//cdnimg-v2.gamekee.com/wiki2.0/pro/829/images/w_1920/h_1080/492704/2026/10/24/31388024mwuqcwg2.webp"
-    },
-    {
       "id": "4377dddf09cb992067c3",
       "gameId": "fgo",
       "title": "【限时】「Final Order Project『第2部 终章』即将到来！第2部回顾纪念活动 ～奏章IV篇～」举办！",
@@ -7392,16 +7200,16 @@
       "imageUrl": "//cdnimg-v2.gamekee.com/wiki2.0/pro/829/images/w_1920/h_1080/492704/2026/11/8/38819434mxejgcst.webp"
     },
     {
-      "id": "6a98f2314c9bc809810c",
-      "gameId": "end",
-      "title": "理智补给",
-      "startAt": "2026-12-09T04:00:00+08:00",
-      "endAt": "2026-12-16T03:59:59+08:00",
-      "category": "限时活动",
+      "id": "2851ff589ef594032733",
+      "gameId": "ba-global",
+      "title": "霍刻玛(特殊装甲)",
+      "startAt": "2026-12-09T10:00:00+08:00",
+      "endAt": "2027-01-05T03:00:59+08:00",
+      "category": "爬塔",
       "sourceType": "community",
       "sourceName": "SRA 社区整理",
-      "sourceUrl": "https://starrailassistant.top/api/v1/activity/end.json",
-      "imageUrl": "https://data.akedata.wiki/public/images/assets/beyond/dynamicassets/gameplay/ui/sprites/activity/activity_tab_bg_stamina.png"
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ba-global.json",
+      "imageUrl": "https://resource.starrailassistant.top/ba/activity/f0e240cf20c88a5ff096a29adc474c60ad94387a.webp"
     },
     {
       "id": "7707cc6235d36e99bcd0",
@@ -7510,18 +7318,6 @@
       "sourceName": "SRA 社区整理",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/sr.json",
       "imageUrl": ""
-    },
-    {
-      "id": "3a7ef139f7bbf22bbe30",
-      "gameId": "ww",
-      "title": "声弦涤荡",
-      "startAt": "2026-12-14T04:00:00+08:00",
-      "endAt": "2026-12-21T03:59:59+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "SRA 社区整理",
-      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ww.json",
-      "imageUrl": "https://i0.hdslb.com/bfs/new_dyn/d28121ede1d524963a69bd0687731d3a1955897084.jpg"
     },
     {
       "id": "c963f6ab1e0259e09d3a",
@@ -7644,6 +7440,30 @@
       "imageUrl": "//cdnimg-v2.gamekee.com/wiki2.0/pro/829/images/w_1280/h_720/492704/2026/11/8/56405158mxejj2nx.webp"
     },
     {
+      "id": "8f61557e91eff2baad75",
+      "gameId": "ak",
+      "title": "SideStory「未许之地」限时复刻",
+      "startAt": "2026-12-16T04:00:00+08:00",
+      "endAt": "2026-12-30T03:59:59+08:00",
+      "category": "SideStory",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ak.json",
+      "imageUrl": "https://web.hycdn.cn/upload/image/20261207/400f5f0fd548ffd6d5f8b86753c4c9d5.jpg"
+    },
+    {
+      "id": "3c8cb2ff1a7d3defa87d",
+      "gameId": "ak",
+      "title": "SideStory「未许之地」限时复刻（活动关卡）",
+      "startAt": "2026-12-16T04:00:00+08:00",
+      "endAt": "2026-12-26T03:59:59+08:00",
+      "category": "SideStory",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ak.json",
+      "imageUrl": "https://web.hycdn.cn/upload/image/20261207/400f5f0fd548ffd6d5f8b86753c4c9d5.jpg"
+    },
+    {
       "id": "2710c81a456dbeb3fee7",
       "gameId": "ak",
       "title": "一、SideStory「未许之地」限时复刻开启",
@@ -7755,6 +7575,18 @@
       "sourceName": "人工录入",
       "sourceUrl": "",
       "imageUrl": "/assets/games/1217.jpg"
+    },
+    {
+      "id": "0ff8a5cc5eb5ae48f104",
+      "gameId": "ba-cn",
+      "title": "【悬赏通缉、日程】道具掉落量2倍",
+      "startAt": "2026-12-17T04:00:00+08:00",
+      "endAt": "2026-12-24T04:00:59+08:00",
+      "category": "多倍活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ba-cn.json",
+      "imageUrl": "https://resource.starrailassistant.top/ba/activity/f5956638e4efd9023218dc1245ebace7302ebc47.webp"
     },
     {
       "id": "c025ada3010b8c7b4f53",
@@ -7973,6 +7805,18 @@
       "imageUrl": ""
     },
     {
+      "id": "fb30d290e747dc37717e",
+      "gameId": "ba-cn",
+      "title": "总力战：【耶索德 • 街区战】",
+      "startAt": "2026-12-17T14:00:00+08:00",
+      "endAt": "2026-12-24T04:00:59+08:00",
+      "category": "总力大决",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ba-cn.json",
+      "imageUrl": "https://resource.starrailassistant.top/ba/activity/b0c7cfabeda55b94098ab76b324745b80cf5f341.webp"
+    },
+    {
       "id": "ecee868b13f69904c3b0",
       "gameId": "ba-cn",
       "title": "活动【魔法少女Heavy Caliber ～埃拉的野心与正义的资格～】",
@@ -8006,18 +7850,6 @@
       "sourceType": "community",
       "sourceName": "SRA 社区整理",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/hyrz.json",
-      "imageUrl": ""
-    },
-    {
-      "id": "a53e3ab869de39855ca4",
-      "gameId": "xtlr",
-      "title": "「紧急悬赏」",
-      "startAt": "2026-12-18T04:00:00+08:00",
-      "endAt": "2026-12-22T03:59:59+08:00",
-      "category": "挑战活动",
-      "sourceType": "community",
-      "sourceName": "SRA 社区整理",
-      "sourceUrl": "https://starrailassistant.top/api/v1/activity/xtlr.json",
       "imageUrl": ""
     },
     {
@@ -8105,6 +7937,18 @@
       "imageUrl": ""
     },
     {
+      "id": "de9fdc304b2235b30687",
+      "gameId": "ys",
+      "title": "「详寻殊异之理」差异校对挑战",
+      "startAt": "2026-12-18T10:00:00+08:00",
+      "endAt": "2026-12-28T03:59:59+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ys.json",
+      "imageUrl": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/ace35f3322fde393e9d2ea23450e8336_8895065986918612189_transformed.jpg"
+    },
+    {
       "id": "6ef715021c4e4cb37cce",
       "gameId": "xtlr",
       "title": "「巅峰巡回」",
@@ -8127,6 +7971,18 @@
       "sourceName": "game-schedule",
       "sourceUrl": "https://bluearchive-cn.com/news/2040",
       "imageUrl": "https://webcnstatic.yostar.net/ba_cn_web/prod/upload/news/dc0JoteY.jpeg"
+    },
+    {
+      "id": "82ff8fb7a7979f25f4e8",
+      "gameId": "ba-cn",
+      "title": "无限制决战：【提翡瑞 • 弹力装甲】",
+      "startAt": "2026-12-18T14:00:00+08:00",
+      "endAt": "2027-01-06T04:00:59+08:00",
+      "category": "爬塔",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ba-cn.json",
+      "imageUrl": "https://resource.starrailassistant.top/ba/activity/3cef8b4354bd647a2113aacdfd8111bd6299520e.webp"
     },
     {
       "id": "d8aa1204a8b3038bea2c",
@@ -8189,6 +8045,18 @@
       "imageUrl": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/12/21/418d46b7b59a99e1f527c7bb8a0e8436_7390501797091756039_transformed.png"
     },
     {
+      "id": "83f7ca6f7bb3449e54a0",
+      "gameId": "ba-jp",
+      "title": "假想适性试验2倍",
+      "startAt": "2026-12-22T03:00:00+08:00",
+      "endAt": "2026-12-30T03:00:59+08:00",
+      "category": "多倍活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ba-jp.json",
+      "imageUrl": "https://resource.starrailassistant.top/ba/activity/4ffb8d13c012f28f1fa391a28e12fa5f818e06d7.png"
+    },
+    {
       "id": "f5d7a6e3bda97775856c",
       "gameId": "gf2",
       "title": "「天命终轨」挑战模式·上篇",
@@ -8199,6 +8067,222 @@
       "sourceName": "SRA 社区整理",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/gf2.json",
       "imageUrl": ""
+    },
+    {
+      "id": "4c2b75aed108bb21af9c",
+      "gameId": "ba-global",
+      "title": "夏日天空的约定 -复刻-",
+      "startAt": "2026-12-22T10:00:00+08:00",
+      "endAt": "2027-01-05T10:00:59+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ba-global.json",
+      "imageUrl": "https://resource.starrailassistant.top/ba/activity/c03711f6dd0e568759155ce07a2e275363a9a025.jpg"
+    },
+    {
+      "id": "a441e65f59e45f657271",
+      "gameId": "ba-global",
+      "title": "悬赏通缉2倍",
+      "startAt": "2026-12-22T10:00:00+08:00",
+      "endAt": "2026-12-29T10:00:59+08:00",
+      "category": "多倍活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ba-global.json",
+      "imageUrl": "https://resource.starrailassistant.top/ba/activity/6a6e4aed04e7bbf3cd1863b26792f7f11ac200e0.webp"
+    },
+    {
+      "id": "da6fae4add71b37db39d",
+      "gameId": "ba-global",
+      "title": "综合战术考试(射击考试)",
+      "startAt": "2026-12-22T10:00:00+08:00",
+      "endAt": "2026-12-29T10:00:59+08:00",
+      "category": "战术测试",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ba-global.json",
+      "imageUrl": "https://resource.starrailassistant.top/ba/activity/f88ea5fb8feef1344a4d93128dca3a578ce849a1.webp"
+    },
+    {
+      "id": "3726edbbf7fa9b88f4da",
+      "gameId": "ww",
+      "title": "圆梦调音（联动返场）",
+      "startAt": "2026-12-22T11:00:00+08:00",
+      "endAt": "2027-02-01T11:59:59+08:00",
+      "category": "唤取活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ww.json",
+      "imageUrl": "https://prod-alicdn-community.kurobbs.com/forum/9fc3177d1a2145b69f8ee2a1a31b44eb20261220.jpg"
+    },
+    {
+      "id": "d42159bb52f460ab251b",
+      "gameId": "ww",
+      "title": "新联邦·启幕邀约",
+      "startAt": "2026-12-22T11:00:00+08:00",
+      "endAt": "2027-02-01T11:59:59+08:00",
+      "category": "剧情活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ww.json",
+      "imageUrl": "https://prod-alicdn-community.kurobbs.com/forum/c224c053f63e41239ce8f88227bbfca720261220.jpg"
+    },
+    {
+      "id": "7f47ad1bd37f42632e90",
+      "gameId": "ww",
+      "title": "方块对决·命运博弈",
+      "startAt": "2026-12-22T11:00:00+08:00",
+      "endAt": "2027-02-01T11:59:59+08:00",
+      "category": "休闲活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ww.json",
+      "imageUrl": "https://prod-alicdn-community.kurobbs.com/forum/535d7997779541229bd0332352a7782c20261220.jpg"
+    },
+    {
+      "id": "d375bab1cdcfe0d4e895",
+      "gameId": "ww",
+      "title": "旷野赠礼",
+      "startAt": "2026-12-22T11:00:00+08:00",
+      "endAt": "2027-02-01T03:59:59+08:00",
+      "category": "登录活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ww.json",
+      "imageUrl": "https://prod-alicdn-community.kurobbs.com/forum/92cbaedcf4b44a94bdfc3ba8491ee1cd20261220.jpg"
+    },
+    {
+      "id": "ce183641c3a9b1b0e3ba",
+      "gameId": "xtlr",
+      "title": "「命运星牌局」",
+      "startAt": "2026-12-22T17:00:00+08:00",
+      "endAt": "2027-01-05T10:59:59+08:00",
+      "category": "休闲活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/xtlr.json",
+      "imageUrl": ""
+    },
+    {
+      "id": "c24e3e78b89a1f5504fa",
+      "gameId": "xtlr",
+      "title": "「圣雪软软、好礼暖暖！」",
+      "startAt": "2026-12-22T17:00:00+08:00",
+      "endAt": "2027-01-05T10:59:59+08:00",
+      "category": "登录活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/xtlr.json",
+      "imageUrl": ""
+    },
+    {
+      "id": "4fa4dde530fbd63e0d74",
+      "gameId": "xtlr",
+      "title": "「巅峰秀场」",
+      "startAt": "2026-12-22T17:00:00+08:00",
+      "endAt": "2027-01-05T03:59:59+08:00",
+      "category": "挑战活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/xtlr.json",
+      "imageUrl": ""
+    },
+    {
+      "id": "1743e8071828d52e6299",
+      "gameId": "xtlr",
+      "title": "「篇篇心意 准点送递」",
+      "startAt": "2026-12-22T17:00:00+08:00",
+      "endAt": "2027-01-05T10:59:59+08:00",
+      "category": "复刻纪念活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/xtlr.json",
+      "imageUrl": ""
+    },
+    {
+      "id": "f401b5ffe61d0aa1702b",
+      "gameId": "xtlr",
+      "title": "「雪夜对决·梦幻舞台的嫌疑人X」",
+      "startAt": "2026-12-22T17:00:00+08:00",
+      "endAt": "2027-01-05T03:59:59+08:00",
+      "category": "版本限时活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/xtlr.json",
+      "imageUrl": ""
+    },
+    {
+      "id": "e9568df7cbce8740f758",
+      "gameId": "xtlr",
+      "title": "「雪愿特别秀·好戏正开演！」",
+      "startAt": "2026-12-22T17:00:00+08:00",
+      "endAt": "2027-01-12T10:59:59+08:00",
+      "category": "登录活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/xtlr.json",
+      "imageUrl": ""
+    },
+    {
+      "id": "755461740a175150f1e6",
+      "gameId": "xtlr",
+      "title": "「雪愿节的祝福礼」",
+      "startAt": "2026-12-22T17:00:00+08:00",
+      "endAt": "2027-01-12T10:59:59+08:00",
+      "category": "复刻纪念活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/xtlr.json",
+      "imageUrl": ""
+    },
+    {
+      "id": "1af39bbf7c6a390d5a7a",
+      "gameId": "xtlr",
+      "title": "「飘香饼干屋」",
+      "startAt": "2026-12-22T17:00:00+08:00",
+      "endAt": "2027-01-05T03:59:59+08:00",
+      "category": "休闲活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/xtlr.json",
+      "imageUrl": ""
+    },
+    {
+      "id": "41f925991e8e6dc21e7b",
+      "gameId": "ba-jp",
+      "title": "指名手配2倍",
+      "startAt": "2026-12-22T19:00:00+08:00",
+      "endAt": "2026-12-29T19:00:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://www.gamekee.com/ba/744054.html",
+      "imageUrl": "//cdnimg-v2.gamekee.com/wiki2.0/pro/829/images/w_1920/h_1080/399789/2026/12/22/267c89d39b.png"
+    },
+    {
+      "id": "03b87b815fab00c3daee",
+      "gameId": "ba-jp",
+      "title": "【活动】「ENGAGE! ～崔尼蒂森林隐藏的秘密～」",
+      "startAt": "2026-12-23T10:00:00+08:00",
+      "endAt": "2027-01-06T10:00:59+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ba-jp.json",
+      "imageUrl": "https://resource.starrailassistant.top/ba/activity/d21525ec9d4923999a9f5ed306b62ec88a0a24c9.png"
+    },
+    {
+      "id": "89144f8c79def569bb40",
+      "gameId": "ys",
+      "title": "「幽境危战」紊乱地脉挑战",
+      "startAt": "2026-12-23T10:00:00+08:00",
+      "endAt": "2027-01-26T03:59:59+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ys.json",
+      "imageUrl": "https://sdk.hoyoverse.com/upload/ann/2025/10/23/d030bb81196ef3fff410d9f9c4d6120d_5245917935282258365_transformed.jpg"
     },
     {
       "id": "4866622ab8494ce04f95",
@@ -8213,6 +8297,18 @@
       "imageUrl": "https://assets.fz.wiki/27a62342d7861270/c93de57e61fd1022.png"
     },
     {
+      "id": "f93e5723543d67e65139",
+      "gameId": "ba-jp",
+      "title": "制约解除决战「提法雷特」",
+      "startAt": "2026-12-24T02:00:00+08:00",
+      "endAt": "2027-01-19T19:00:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://www.gamekee.com/ba/744054.html",
+      "imageUrl": "//cdnimg-v2.gamekee.com/wiki2.0/pro/829/images/w_1920/h_1080/399789/2026/12/22/a784f7ab4e.png"
+    },
+    {
       "id": "ace14e1ea432a92a717a",
       "gameId": "ak",
       "title": "二、【跨年欢庆·中坚】限时寻访开启",
@@ -8223,6 +8319,18 @@
       "sourceName": "game-schedule",
       "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/ak",
       "imageUrl": "https://web.hycdn.cn/announce/images/20261218/ae6a160eb21ece4b12030fd256db4032.jpg"
+    },
+    {
+      "id": "6ba4b0930d5867ba186d",
+      "gameId": "ba-cn",
+      "title": "【学院交流会】道具掉落量2倍",
+      "startAt": "2026-12-24T04:00:00+08:00",
+      "endAt": "2026-12-31T04:00:59+08:00",
+      "category": "多倍活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ba-cn.json",
+      "imageUrl": "https://resource.starrailassistant.top/ba/activity/b11ef2b3e2aa6f386cdb2623d4e7c20cb2cadf0f.webp"
     },
     {
       "id": "0677675a599f76ea5fba",
@@ -8249,6 +8357,18 @@
       "imageUrl": "https://webcnstatic.yostar.net/ba_cn_web/prod/upload/news/LA0Xp2ji.png"
     },
     {
+      "id": "5716b08954da2c2f26cb",
+      "gameId": "ba-cn",
+      "title": "综合战术测试：【防御测试 • 弹力装甲】",
+      "startAt": "2026-12-24T14:00:00+08:00",
+      "endAt": "2026-12-31T04:00:59+08:00",
+      "category": "战术测试",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ba-cn.json",
+      "imageUrl": "https://resource.starrailassistant.top/ba/activity/9fb03c399104f358d6768f8a66c91b1598223c77.webp"
+    },
+    {
       "id": "5645efd00812956910d6",
       "gameId": "nte",
       "title": "零度同行",
@@ -8259,6 +8379,66 @@
       "sourceName": "SRA 社区整理",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/nte.json",
       "imageUrl": ""
+    },
+    {
+      "id": "2800bd7ab3b6f390a213",
+      "gameId": "ww",
+      "title": "4.0终焉矩阵",
+      "startAt": "2026-12-29T04:00:00+08:00",
+      "endAt": "2027-02-01T03:59:59+08:00",
+      "category": "版本轮换挑战",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ww.json",
+      "imageUrl": "https://prod-alicdn-community.kurobbs.com/forum/3aaf13fb9dd3499489f6765d081d81c320261220.jpg"
+    },
+    {
+      "id": "276127303497adb08d59",
+      "gameId": "ba-global",
+      "title": "大决战 - 白&黑(城镇战)",
+      "startAt": "2026-12-29T10:00:00+08:00",
+      "endAt": "2027-01-05T10:00:59+08:00",
+      "category": "总力大决",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ba-global.json",
+      "imageUrl": "https://resource.starrailassistant.top/ba/activity/6e09af82c4a014f5cf5c7c08e50611f6b36c1d22.jpg"
+    },
+    {
+      "id": "8903668c295987aa3061",
+      "gameId": "ba-global",
+      "title": "特殊任务2倍",
+      "startAt": "2026-12-29T10:00:00+08:00",
+      "endAt": "2027-01-05T10:00:59+08:00",
+      "category": "多倍活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ba-global.json",
+      "imageUrl": "https://resource.starrailassistant.top/ba/activity/4b3a638fc3609d1f04dadd11f2fccc72273327c9.webp"
+    },
+    {
+      "id": "ef32560b0e93a0424502",
+      "gameId": "xtlr",
+      "title": "「喜迎朝阳·共筑新篇」",
+      "startAt": "2026-12-29T12:00:00+08:00",
+      "endAt": "2027-01-12T10:59:59+08:00",
+      "category": "登录活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/xtlr.json",
+      "imageUrl": ""
+    },
+    {
+      "id": "80e91dc3d71523e481ff",
+      "gameId": "ba-jp",
+      "title": "普通任务2倍",
+      "startAt": "2026-12-29T19:00:00+08:00",
+      "endAt": "2027-01-05T19:00:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://www.gamekee.com/ba/744054.html",
+      "imageUrl": "//cdnimg-v2.gamekee.com/wiki2.0/pro/829/images/w_1920/h_1080/399789/2026/12/22/267c89d39b.png"
     },
     {
       "id": "2e247016a764bb7ca9eb",
@@ -8273,6 +8453,42 @@
       "imageUrl": "https://web.hycdn.cn/announce/images/20261218/a934683c7686100722113704bbc466fe.jpg"
     },
     {
+      "id": "f9e5b1e2ec34044f2963",
+      "gameId": "ak",
+      "title": "跨年纪念限时签到活动",
+      "startAt": "2026-12-30T04:00:00+08:00",
+      "endAt": "2027-01-09T03:59:59+08:00",
+      "category": "签到活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ak.json",
+      "imageUrl": "https://web.hycdn.cn/upload/image/20261218/a934683c7686100722113704bbc466fe.jpg"
+    },
+    {
+      "id": "a5963563e483ad02775d",
+      "gameId": "ba-jp",
+      "title": "总力战「室内战·希罗尼姆斯」",
+      "startAt": "2026-12-30T10:00:00+08:00",
+      "endAt": "2027-01-06T03:00:59+08:00",
+      "category": "总力大决",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ba-jp.json",
+      "imageUrl": "https://resource.starrailassistant.top/ba/activity/4837557bafa769cf45f76b6348f6062301a3b00a.png"
+    },
+    {
+      "id": "77780034c23b851d4523",
+      "gameId": "ba-cn",
+      "title": "【任务（普通难度）】道具掉落量2倍",
+      "startAt": "2026-12-31T04:00:00+08:00",
+      "endAt": "2027-01-04T04:00:59+08:00",
+      "category": "多倍活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ba-cn.json",
+      "imageUrl": "https://resource.starrailassistant.top/ba/activity/f5956638e4efd9023218dc1245ebace7302ebc47.webp"
+    },
+    {
       "id": "4f71f66c46793ddf9e6b",
       "gameId": "end",
       "title": "理智补给",
@@ -8283,6 +8499,18 @@
       "sourceName": "SRA 社区整理",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/end.json",
       "imageUrl": "https://data.akedata.wiki/public/images/assets/beyond/dynamicassets/gameplay/ui/sprites/activity/activity_tab_bg_stamina.png"
+    },
+    {
+      "id": "1fe0ee57810ead49d3c2",
+      "gameId": "ww",
+      "title": "昔影寻踪",
+      "startAt": "2026-12-31T04:00:00+08:00",
+      "endAt": "2027-01-14T03:59:59+08:00",
+      "category": "休闲活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ww.json",
+      "imageUrl": "https://prod-alicdn-community.kurobbs.com/forum/e55d182c2dde4d5fa4e68c35ecf92b1b20261220.jpg"
     },
     {
       "id": "107cc9ebbd146caa481b",
@@ -8318,7 +8546,19 @@
       "sourceType": "community",
       "sourceName": "SRA 社区整理",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/ba-cn.json",
-      "imageUrl": "https://resource.starrailassistant.top/ba/activity/bdd0ccbb740b6da3d9bf188ffb084871a8ac7ca0.webp"
+      "imageUrl": "https://resource.starrailassistant.top/ba/activity/7acb7b26fa3c10e898664bb5d1af7cb0685ce7ab.webp"
+    },
+    {
+      "id": "eaca518e8b1c19540238",
+      "gameId": "ba-cn",
+      "title": "大决战：【希罗尼穆斯 • 街区战】",
+      "startAt": "2026-12-31T14:00:00+08:00",
+      "endAt": "2027-01-05T04:00:59+08:00",
+      "category": "总力大决",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ba-cn.json",
+      "imageUrl": "https://resource.starrailassistant.top/ba/activity/3d747b2b5266d54b10f341f8e051f1543705ef48.webp"
     },
     {
       "id": "fe531f8ea506d4e2606f",
@@ -8333,6 +8573,18 @@
       "imageUrl": "https://web.hycdn.cn/announce/images/20261218/27c564cfb0b18c4866c1858385250679.jpg"
     },
     {
+      "id": "baf4b7ad263ceda1382e",
+      "gameId": "ba-cn",
+      "title": "【任务（困难难度）】道具掉落量2倍",
+      "startAt": "2027-01-01T04:00:00+08:00",
+      "endAt": "2027-01-04T04:00:59+08:00",
+      "category": "多倍活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ba-cn.json",
+      "imageUrl": "https://resource.starrailassistant.top/ba/activity/b11ef2b3e2aa6f386cdb2623d4e7c20cb2cadf0f.webp"
+    },
+    {
       "id": "56ff1e89487dfe75df93",
       "gameId": "ys",
       "title": "幻想真境剧诗•雷冰风",
@@ -8343,6 +8595,18 @@
       "sourceName": "SRA 社区整理",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/ys.json",
       "imageUrl": ""
+    },
+    {
+      "id": "d6d9837aaaa625f6293e",
+      "gameId": "ba-cn",
+      "title": "【任务（困难难度）】道具掉落量2倍",
+      "startAt": "2027-01-04T04:00:00+08:00",
+      "endAt": "2027-01-07T04:00:59+08:00",
+      "category": "多倍活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ba-cn.json",
+      "imageUrl": "https://resource.starrailassistant.top/ba/activity/f5956638e4efd9023218dc1245ebace7302ebc47.webp"
     },
     {
       "id": "38fc7024ad6102f8777c",
@@ -8357,6 +8621,90 @@
       "imageUrl": ""
     },
     {
+      "id": "5a2052f1a6a5d72e0972",
+      "gameId": "xtlr",
+      "title": "「完美无缺的最终解」",
+      "startAt": "2027-01-05T12:00:00+08:00",
+      "endAt": "2027-01-19T10:59:59+08:00",
+      "category": "复刻纪念活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/xtlr.json",
+      "imageUrl": ""
+    },
+    {
+      "id": "570010bc3b7d0bf2449e",
+      "gameId": "xtlr",
+      "title": "「攻略纪录大征集」",
+      "startAt": "2027-01-05T12:00:00+08:00",
+      "endAt": "2027-01-12T10:59:59+08:00",
+      "category": "挑战活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/xtlr.json",
+      "imageUrl": ""
+    },
+    {
+      "id": "50c7ab503382caca0081",
+      "gameId": "xtlr",
+      "title": "「终焉绝响」",
+      "startAt": "2027-01-05T12:00:00+08:00",
+      "endAt": "2027-01-11T22:59:00+08:00",
+      "category": "联合作战",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/xtlr.json",
+      "imageUrl": ""
+    },
+    {
+      "id": "ff200cc66867bdec5fd1",
+      "gameId": "ba-jp",
+      "title": "日程表、学园交流会2倍",
+      "startAt": "2027-01-05T19:00:00+08:00",
+      "endAt": "2027-01-12T19:00:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://www.gamekee.com/ba/744054.html",
+      "imageUrl": "//cdnimg-v2.gamekee.com/wiki2.0/pro/829/images/w_1920/h_1080/399789/2026/12/22/267c89d39b.png"
+    },
+    {
+      "id": "174cd59885d587e73213",
+      "gameId": "ba-jp",
+      "title": "基沃托斯联合火力演习「护卫演习」",
+      "startAt": "2027-01-06T10:00:00+08:00",
+      "endAt": "2027-01-13T03:00:59+08:00",
+      "category": "战术测试",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ba-jp.json",
+      "imageUrl": "https://resource.starrailassistant.top/ba/activity/fc23726bf412ef8d8e676975c877ba9c9ddbf8fc.png"
+    },
+    {
+      "id": "6711be2aea25eb94624f",
+      "gameId": "ba-cn",
+      "title": "【悬赏通缉、日程、学院交流会】道具掉落量2倍",
+      "startAt": "2027-01-07T04:00:00+08:00",
+      "endAt": "2027-01-14T04:00:59+08:00",
+      "category": "多倍活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ba-cn.json",
+      "imageUrl": "https://resource.starrailassistant.top/ba/activity/b11ef2b3e2aa6f386cdb2623d4e7c20cb2cadf0f.webp"
+    },
+    {
+      "id": "adfe534f3809b09a19d8",
+      "gameId": "ww",
+      "title": "回音盈域",
+      "startAt": "2027-01-07T04:00:00+08:00",
+      "endAt": "2027-01-14T03:59:59+08:00",
+      "category": "双倍活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ww.json",
+      "imageUrl": "https://i0.hdslb.com/bfs/new_dyn/c748978107a473b51d8d3e5cd6e0fd9e1955897084.jpg"
+    },
+    {
       "id": "b3721c72714793d139c7",
       "gameId": "pgr",
       "title": "战术研析汇编",
@@ -8369,6 +8717,30 @@
       "imageUrl": ""
     },
     {
+      "id": "203aab42c91986b26c90",
+      "gameId": "ba-cn",
+      "title": "总力战：【猫鬼黑影 • 街区战】",
+      "startAt": "2027-01-07T14:00:00+08:00",
+      "endAt": "2027-01-14T04:00:59+08:00",
+      "category": "总力大决",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ba-cn.json",
+      "imageUrl": "https://resource.starrailassistant.top/ba/activity/8224c302d3d59179adec1616f3b7af23ba24fe9f.webp"
+    },
+    {
+      "id": "e37d6efa1f806b25bbb0",
+      "gameId": "ba-cn",
+      "title": "无限制决战：【获刻玛 • 重装甲】",
+      "startAt": "2027-01-07T14:00:00+08:00",
+      "endAt": "2027-02-04T04:00:59+08:00",
+      "category": "爬塔",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ba-cn.json",
+      "imageUrl": "https://resource.starrailassistant.top/ba/activity/b5e566026ae1168e531faadf39b244b4c24b14fc.webp"
+    },
+    {
       "id": "78f40d0006577c12d102",
       "gameId": "ba-cn",
       "title": "活动【冬日天空下的文艺复兴 ～关于健全文化交流的探讨～】",
@@ -8378,7 +8750,7 @@
       "sourceType": "community",
       "sourceName": "SRA 社区整理",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/ba-cn.json",
-      "imageUrl": "https://resource.starrailassistant.top/ba/activity/29c7a4d0272d693e2c3f4311c7daebbc8986a3e1.webp"
+      "imageUrl": "https://resource.starrailassistant.top/ba/activity/e48cfeaef32da6cf6d39ec50d4ec129cc178e6e8.webp"
     },
     {
       "id": "d45e06f13e4b0a4e2689",
@@ -8393,6 +8765,66 @@
       "imageUrl": ""
     },
     {
+      "id": "767a0cb20d460107e983",
+      "gameId": "ba-jp",
+      "title": "特别依赖2倍",
+      "startAt": "2027-01-12T19:00:00+08:00",
+      "endAt": "2027-01-19T19:00:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://www.gamekee.com/ba/744054.html",
+      "imageUrl": "//cdnimg-v2.gamekee.com/wiki2.0/pro/829/images/w_1920/h_1080/399789/2026/12/22/267c89d39b.png"
+    },
+    {
+      "id": "1c84163a2dacf97f73ea",
+      "gameId": "ba-jp",
+      "title": "大决战「市区战·比纳」",
+      "startAt": "2027-01-13T10:00:00+08:00",
+      "endAt": "2027-01-20T03:00:59+08:00",
+      "category": "总力大决",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ba-jp.json",
+      "imageUrl": "https://resource.starrailassistant.top/ba/activity/7fab55068b9e0d390e7d0b21140660ebbe0a7651.png"
+    },
+    {
+      "id": "0d04447eb203625692cd",
+      "gameId": "ba-cn",
+      "title": "【特别委托】道具掉落量2倍",
+      "startAt": "2027-01-14T04:00:00+08:00",
+      "endAt": "2027-01-21T04:00:59+08:00",
+      "category": "多倍活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ba-cn.json",
+      "imageUrl": "https://resource.starrailassistant.top/ba/activity/b11ef2b3e2aa6f386cdb2623d4e7c20cb2cadf0f.webp"
+    },
+    {
+      "id": "4ab76ca8bd8ba95ddfdc",
+      "gameId": "ww",
+      "title": "壳中之梦",
+      "startAt": "2027-01-14T10:00:00+08:00",
+      "endAt": "2027-02-01T03:59:59+08:00",
+      "category": "登录活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ww.json",
+      "imageUrl": "https://prod-alicdn-community.kurobbs.com/forum/314c102660454e25865cc56b89374cb820261220.jpg"
+    },
+    {
+      "id": "38be5f61a6dadfc0941a",
+      "gameId": "ww",
+      "title": "战域交锋",
+      "startAt": "2027-01-14T10:00:00+08:00",
+      "endAt": "2027-02-01T03:59:59+08:00",
+      "category": "战斗活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ww.json",
+      "imageUrl": "https://prod-alicdn-community.kurobbs.com/forum/8e34ecf72f32427f971a297377c0789d20261220.jpg"
+    },
+    {
       "id": "01ee9ddafb94565a9fa7",
       "gameId": "ys",
       "title": "深境螺旋•甲霰之月",
@@ -8405,6 +8837,42 @@
       "imageUrl": ""
     },
     {
+      "id": "0bd809040b99031ab407",
+      "gameId": "ba-cn",
+      "title": "大决战：【回转FX Mk.0 • 街区战】",
+      "startAt": "2027-01-16T14:00:00+08:00",
+      "endAt": "2027-01-21T04:00:59+08:00",
+      "category": "总力大决",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ba-cn.json",
+      "imageUrl": "https://resource.starrailassistant.top/ba/activity/6d9e8e0aec30935b24e64194338406cce9bf769b.webp"
+    },
+    {
+      "id": "fdce75a9e3b85e1e0dae",
+      "gameId": "ba-cn",
+      "title": "【悬赏通缉、日程】道具掉落量2倍",
+      "startAt": "2027-01-21T04:00:00+08:00",
+      "endAt": "2027-01-28T04:00:59+08:00",
+      "category": "多倍活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ba-cn.json",
+      "imageUrl": "https://resource.starrailassistant.top/ba/activity/b11ef2b3e2aa6f386cdb2623d4e7c20cb2cadf0f.webp"
+    },
+    {
+      "id": "402366de9ed2917a13a0",
+      "gameId": "ww",
+      "title": "踏潮探历·布法罗山脉",
+      "startAt": "2027-01-21T04:00:00+08:00",
+      "endAt": "2027-02-01T03:59:59+08:00",
+      "category": "探索委托",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ww.json",
+      "imageUrl": "https://prod-alicdn-community.kurobbs.com/forum/6c68eade644240318221a2f7cdce068e20261220.jpg"
+    },
+    {
       "id": "f620f3609bf87f571a66",
       "gameId": "ba-cn",
       "title": "复刻活动【Serenade Promenade】",
@@ -8415,6 +8883,66 @@
       "sourceName": "SRA 社区整理",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/ba-cn.json",
       "imageUrl": "https://resource.starrailassistant.top/ba/activity/1d67c29c81b79347be55735cc46a3a4b66894a67.webp"
+    },
+    {
+      "id": "3afce6209141a34d0285",
+      "gameId": "ba-cn",
+      "title": "综合战术测试：【护卫测试 • 重装甲】",
+      "startAt": "2027-01-21T14:00:00+08:00",
+      "endAt": "2027-01-28T04:00:59+08:00",
+      "category": "战术测试",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ba-cn.json",
+      "imageUrl": "https://resource.starrailassistant.top/ba/activity/07f47fa798438dab6a352017241f382a224c3222.webp"
+    },
+    {
+      "id": "3a7ef139f7bbf22bbe30",
+      "gameId": "ww",
+      "title": "声弦涤荡",
+      "startAt": "2027-01-25T04:00:00+08:00",
+      "endAt": "2027-02-01T03:59:59+08:00",
+      "category": "双倍活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ww.json",
+      "imageUrl": "https://i0.hdslb.com/bfs/new_dyn/d28121ede1d524963a69bd0687731d3a1955897084.jpg"
+    },
+    {
+      "id": "fa155934233b119059d1",
+      "gameId": "ba-cn",
+      "title": "【任务（普通难度）】道具掉落量2倍",
+      "startAt": "2027-01-28T04:00:00+08:00",
+      "endAt": "2027-02-01T04:00:59+08:00",
+      "category": "多倍活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ba-cn.json",
+      "imageUrl": "https://resource.starrailassistant.top/ba/activity/b11ef2b3e2aa6f386cdb2623d4e7c20cb2cadf0f.webp"
+    },
+    {
+      "id": "f4145c5de8d7d30c37aa",
+      "gameId": "ba-cn",
+      "title": "【学院交流会】道具掉落量2倍",
+      "startAt": "2027-01-28T04:00:00+08:00",
+      "endAt": "2027-02-04T04:00:59+08:00",
+      "category": "多倍活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ba-cn.json",
+      "imageUrl": "https://resource.starrailassistant.top/ba/activity/f5956638e4efd9023218dc1245ebace7302ebc47.webp"
+    },
+    {
+      "id": "d156549451ecb5d68f3f",
+      "gameId": "ba-cn",
+      "title": "总力战：【霍德 • 街区战】",
+      "startAt": "2027-01-28T14:00:00+08:00",
+      "endAt": "2027-02-04T04:00:59+08:00",
+      "category": "总力大决",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ba-cn.json",
+      "imageUrl": "https://resource.starrailassistant.top/ba/activity/77b96bc6550529c94fe5d9d7ca9027b33fbf7033.webp"
     }
   ],
   "sources": [
