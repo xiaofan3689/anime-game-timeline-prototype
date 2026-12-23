@@ -137,7 +137,7 @@
     }
   ],
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T11:44:43+00:00",
+  "generatedAt": "2026-12-23T11:54:47+00:00",
   "games": [
     {
       "id": "ys",
@@ -198,9 +198,9 @@
       "id": "sr",
       "name": "崩坏：星穹铁道",
       "iconUrl": "https://sr.mihoyo.com/favicon.ico",
-      "version": "4.7",
-      "versionName": "此刻，将群星付之一笑",
-      "bannerUrl": "/assets/games/banner/sr.webp",
+      "version": "4.8",
+      "versionName": "来自胶卷的旅客",
+      "bannerUrl": "https://fastcdn.hoyoverse.com/content-v2/hkrpg/168353/f88f1bb985cf064ef0b51bf1b2d76298_3594438831678911563.jpg",
       "versionNoticeAt": "2026-11-11T11:00:00+08:00",
       "nextVersionAt": "2026-12-23T11:00:00+08:00",
       "nextVersionEstimated": false,
@@ -489,9 +489,9 @@
       "id": "czn",
       "name": "卡厄斯梦境（国际服）",
       "iconUrl": "/assets/games/icon/kaesi.webp",
-      "version": "2026-12-02",
-      "versionName": "凝结于雪上的约定·第3章",
-      "bannerUrl": "https://vasd-cms.qq.com/vasd-cms/ee57a83c423151259fffcaf375147fe03546720799557898_jpg_b1ad8b6506.avif",
+      "version": "2026-12-23",
+      "versionName": "关于不朽的假说",
+      "bannerUrl": "https://vasd-cms.qq.com/vasd-cms/media/czn/20261222_d6d8bc58_微信图片_20261222112931_7308_112.jpg",
       "versionNoticeAt": null,
       "nextVersionAt": null,
       "nextVersionEstimated": false,
@@ -5239,18 +5239,6 @@
       "imageUrl": ""
     },
     {
-      "id": "fc07b48c3726c1eb8ed6",
-      "gameId": "sr",
-      "title": "奇库寻遗",
-      "startAt": "2026-11-11T11:00:00+08:00",
-      "endAt": "2026-12-23T03:59:59+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "SRA 社区整理",
-      "sourceUrl": "https://starrailassistant.top/api/v1/activity/sr.json",
-      "imageUrl": "https://i0.hdslb.com/bfs/new_dyn/a559fdebf0d3f0ba1eff611eca5870331340190821.jpg"
-    },
-    {
       "recurring": false,
       "dailyCheckin": true,
       "checkinTarget": 7,
@@ -5266,18 +5254,6 @@
       "sourceName": "人工录入",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/sr.json",
       "imageUrl": "https://fastcdn.mihoyo.com/content-v2/hkrpg/167107/412b4d82e3485a7271a27e4e04a0d071_7667666881235867542.jpg"
-    },
-    {
-      "id": "469a2f4b2fee5ac8c167",
-      "gameId": "sr",
-      "title": "异相仲裁•隐藏关卡",
-      "startAt": "2026-11-11T11:00:00+08:00",
-      "endAt": "2026-12-23T05:59:59+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "SRA 社区整理",
-      "sourceUrl": "https://starrailassistant.top/api/v1/activity/sr.json",
-      "imageUrl": "https://i0.hdslb.com/bfs/new_dyn/0869ac215b041b4bbab8197c9c44cef71340190821.jpg"
     },
     {
       "id": "18c8a65a10115157cc6a",
@@ -5865,18 +5841,6 @@
       "sourceName": "game-schedule",
       "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/ak",
       "imageUrl": "https://web.hycdn.cn/announce/images/20261110/cf85c35a989226bfca8d4cc3edf773d0.jpg"
-    },
-    {
-      "id": "e3c033547084d39fa025",
-      "gameId": "sr",
-      "title": "位面分裂",
-      "startAt": "2026-11-23T04:00:00+08:00",
-      "endAt": "2026-12-07T03:59:59+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "SRA 社区整理",
-      "sourceUrl": "https://starrailassistant.top/api/v1/activity/sr.json",
-      "imageUrl": "https://i0.hdslb.com/bfs/new_dyn/234306c260be1c80654431efe81c6ce81340190821.png"
     },
     {
       "id": "e55d67753a60692a6025",
@@ -6559,42 +6523,6 @@
       "imageUrl": "//cdnimg-v2.gamekee.com/wiki2.0/pro/829/images/w_1280/h_720/492704/2026/10/24/19270302mwuqat94.webp"
     },
     {
-      "id": "6cc79183f46ca97388e0",
-      "gameId": "ak",
-      "title": "SideStory「星星不愿入睡」限时活动",
-      "startAt": "2026-12-02T12:00:00+08:00",
-      "endAt": "2026-12-23T03:59:59+08:00",
-      "category": "SideStory",
-      "sourceType": "community",
-      "sourceName": "SRA 社区整理",
-      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ak.json",
-      "imageUrl": ""
-    },
-    {
-      "id": "a4254836619dd2f56aff",
-      "gameId": "end",
-      "title": "丰碑揭示·暴虐",
-      "startAt": "2026-12-02T12:00:00+08:00",
-      "endAt": "2026-12-23T03:59:59+08:00",
-      "category": "挑战活动",
-      "sourceType": "community",
-      "sourceName": "SRA 社区整理",
-      "sourceUrl": "https://starrailassistant.top/api/v1/activity/end.json",
-      "imageUrl": "https://data.akedata.wiki/public/images/assets/beyond/dynamicassets/gameplay/ui/sprites/activity/activity_tab_bg_highdifficulty_v1d7.png"
-    },
-    {
-      "id": "42c14b5cc0339e101865",
-      "gameId": "czn",
-      "title": "「思念彼端的春日」",
-      "startAt": "2026-12-02T13:00:00+08:00",
-      "endAt": "2026-12-23T13:00:00+08:00",
-      "category": "剧情活动",
-      "sourceType": "community",
-      "sourceName": "SRA 社区整理",
-      "sourceUrl": "https://starrailassistant.top/api/v1/activity/czn.json",
-      "imageUrl": "https://vasd-cms.qq.com/vasd-cms/media/czn/1201公告/20261201_2d3f83a4_21.png"
-    },
-    {
       "id": "477337a310384bd5d0b8",
       "gameId": "czn",
       "title": "「紧急营救协议」",
@@ -6605,30 +6533,6 @@
       "sourceName": "SRA 社区整理",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/czn.json",
       "imageUrl": ""
-    },
-    {
-      "id": "2fb1c9eca59e9d3906ab",
-      "gameId": "czn",
-      "title": "「艾德琳」营救概率提升",
-      "startAt": "2026-12-02T13:00:00+08:00",
-      "endAt": "2026-12-23T13:00:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "SRA 社区整理",
-      "sourceUrl": "https://starrailassistant.top/api/v1/activity/czn.json",
-      "imageUrl": "https://vasd-cms.qq.com/vasd-cms/media/czn/1201公告/20261201_3dd5e231_12.png"
-    },
-    {
-      "id": "911e6556209284695acc",
-      "gameId": "czn",
-      "title": "「达莉安」营救概率提升",
-      "startAt": "2026-12-02T13:00:00+08:00",
-      "endAt": "2026-12-23T13:00:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "SRA 社区整理",
-      "sourceUrl": "https://starrailassistant.top/api/v1/activity/czn.json",
-      "imageUrl": "https://vasd-cms.qq.com/vasd-cms/media/czn/1201公告/20261201_44339603_6.jpg"
     },
     {
       "id": "3b8c11894f63207970e0",
@@ -7137,7 +7041,7 @@
       "sourceType": "community",
       "sourceName": "SRA 社区整理",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/ba-global.json",
-      "imageUrl": "https://resource.starrailassistant.top/ba/activity/f0e240cf20c88a5ff096a29adc474c60ad94387a.webp"
+      "imageUrl": "https://resource.starrailassistant.top/ba/activity/eaa126d51ff73e43019606c91541b977a66cbce2.webp"
     },
     {
       "id": "7707cc6235d36e99bcd0",
@@ -7994,7 +7898,7 @@
       "sourceType": "community",
       "sourceName": "SRA 社区整理",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/ba-global.json",
-      "imageUrl": "https://resource.starrailassistant.top/ba/activity/c03711f6dd0e568759155ce07a2e275363a9a025.jpg"
+      "imageUrl": "https://resource.starrailassistant.top/ba/activity/3252455568efaeacbcd37149aa7efeb14fe27f22.png"
     },
     {
       "id": "a441e65f59e45f657271",
@@ -8006,7 +7910,7 @@
       "sourceType": "community",
       "sourceName": "SRA 社区整理",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/ba-global.json",
-      "imageUrl": "https://resource.starrailassistant.top/ba/activity/6a6e4aed04e7bbf3cd1863b26792f7f11ac200e0.webp"
+      "imageUrl": "https://resource.starrailassistant.top/ba/activity/ca473c4bf911d6327b5f63fe8967a8a263cac5b0.webp"
     },
     {
       "id": "da6fae4add71b37db39d",
@@ -8018,7 +7922,7 @@
       "sourceType": "community",
       "sourceName": "SRA 社区整理",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/ba-global.json",
-      "imageUrl": "https://resource.starrailassistant.top/ba/activity/f88ea5fb8feef1344a4d93128dca3a578ce849a1.webp"
+      "imageUrl": "https://resource.starrailassistant.top/ba/activity/d352b166ffd9c26c33853c3c9117092dc4982b49.webp"
     },
     {
       "id": "3726edbbf7fa9b88f4da",
@@ -8213,6 +8117,54 @@
       "imageUrl": "https://sdk.hoyoverse.com/upload/ann/2025/10/23/d030bb81196ef3fff410d9f9c4d6120d_5245917935282258365_transformed.jpg"
     },
     {
+      "id": "f350014c28f52bdd67cd",
+      "gameId": "sr",
+      "title": "「嗯呢」乐园交响！",
+      "startAt": "2026-12-23T11:00:00+08:00",
+      "endAt": "2027-02-01T03:59:59+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/sr.json",
+      "imageUrl": ""
+    },
+    {
+      "id": "65f2d5944bdcf0659921",
+      "gameId": "sr",
+      "title": "交错的旋律",
+      "startAt": "2026-12-23T11:00:00+08:00",
+      "endAt": "2027-04-26T06:00:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/sr.json",
+      "imageUrl": ""
+    },
+    {
+      "id": "61d8c069004d1fd23869",
+      "gameId": "sr",
+      "title": "巡星之礼",
+      "startAt": "2026-12-23T11:00:00+08:00",
+      "endAt": "2027-01-31T03:59:59+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/sr.json",
+      "imageUrl": ""
+    },
+    {
+      "id": "4fa68d095137a0fabd9d",
+      "gameId": "sr",
+      "title": "异相仲裁•喜笑与悲泣",
+      "startAt": "2026-12-23T11:00:00+08:00",
+      "endAt": "2027-02-01T05:59:59+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/sr.json",
+      "imageUrl": "https://i0.hdslb.com/bfs/new_dyn/0869ac215b041b4bbab8197c9c44cef71340190821.jpg"
+    },
+    {
       "id": "4866622ab8494ce04f95",
       "gameId": "end",
       "title": "分拣吧！管礼员",
@@ -8223,6 +8175,42 @@
       "sourceName": "game-schedule",
       "sourceUrl": "https://fz.wiki/wiki/%E6%B4%BB%E5%8A%A8/%E5%88%86%E6%8B%A3%E5%90%A7%EF%BC%81%E7%AE%A1%E7%A4%BC%E5%91%98",
       "imageUrl": "https://assets.fz.wiki/27a62342d7861270/c93de57e61fd1022.png"
+    },
+    {
+      "id": "b984aa715a0ea6c6580e",
+      "gameId": "czn",
+      "title": "「特别战术训练200%」",
+      "startAt": "2026-12-23T13:00:00+08:00",
+      "endAt": "2026-12-30T02:00:00+08:00",
+      "category": "限时活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/czn.json",
+      "imageUrl": "https://vasd-cms.qq.com/vasd-cms/media/czn/1223公告/20261222_60997b27_38.png"
+    },
+    {
+      "id": "d752fedcd30345a2270d",
+      "gameId": "czn",
+      "title": "「等待终将到来之日」",
+      "startAt": "2026-12-23T13:00:00+08:00",
+      "endAt": "2027-01-13T13:00:00+08:00",
+      "category": "剧情活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/czn.json",
+      "imageUrl": "https://vasd-cms.qq.com/vasd-cms/media/czn/1223公告/20261222_001f9bb3_34.png"
+    },
+    {
+      "id": "03b80d8820eabd441841",
+      "gameId": "czn",
+      "title": "「艾瑟娅的料理课堂」",
+      "startAt": "2026-12-23T13:00:00+08:00",
+      "endAt": "2027-01-13T13:00:00+08:00",
+      "category": "限时活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/czn.json",
+      "imageUrl": "https://vasd-cms.qq.com/vasd-cms/media/czn/1223公告/20261222_6c1ea381_36.png"
     },
     {
       "id": "f93e5723543d67e65139",
@@ -8294,7 +8282,7 @@
       "sourceType": "community",
       "sourceName": "SRA 社区整理",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/ba-cn.json",
-      "imageUrl": "https://resource.starrailassistant.top/ba/activity/9fb03c399104f358d6768f8a66c91b1598223c77.webp"
+      "imageUrl": "https://resource.starrailassistant.top/ba/activity/9350e837733fa109011f133fb0c9b615fa357ca5.webp"
     },
     {
       "id": "5645efd00812956910d6",
@@ -8307,6 +8295,18 @@
       "sourceName": "SRA 社区整理",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/nte.json",
       "imageUrl": ""
+    },
+    {
+      "id": "bccf354216c7b0be07eb",
+      "gameId": "sr",
+      "title": "末日幻影•兵锋仙客",
+      "startAt": "2026-12-28T04:00:00+08:00",
+      "endAt": "2027-02-08T03:59:59+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/sr.json",
+      "imageUrl": "https://i0.hdslb.com/bfs/article/839c3f2ba8ffc2b63b4cd209f8f989041340190821.jpg"
     },
     {
       "id": "2800bd7ab3b6f390a213",
@@ -8330,7 +8330,7 @@
       "sourceType": "community",
       "sourceName": "SRA 社区整理",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/ba-global.json",
-      "imageUrl": "https://resource.starrailassistant.top/ba/activity/6e09af82c4a014f5cf5c7c08e50611f6b36c1d22.jpg"
+      "imageUrl": "https://resource.starrailassistant.top/ba/activity/f0a6827e839d2b9c19b2bb99fd1b1b8abc5eb158.jpg"
     },
     {
       "id": "8903668c295987aa3061",
@@ -8474,7 +8474,7 @@
       "sourceType": "community",
       "sourceName": "SRA 社区整理",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/ba-cn.json",
-      "imageUrl": "https://resource.starrailassistant.top/ba/activity/7acb7b26fa3c10e898664bb5d1af7cb0685ce7ab.webp"
+      "imageUrl": "https://resource.starrailassistant.top/ba/activity/bdd0ccbb740b6da3d9bf188ffb084871a8ac7ca0.webp"
     },
     {
       "id": "eaca518e8b1c19540238",
@@ -8486,7 +8486,7 @@
       "sourceType": "community",
       "sourceName": "SRA 社区整理",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/ba-cn.json",
-      "imageUrl": "https://resource.starrailassistant.top/ba/activity/3d747b2b5266d54b10f341f8e051f1543705ef48.webp"
+      "imageUrl": "https://resource.starrailassistant.top/ba/activity/57889bfa97213a5ff0c7296fb54c00dc66924602.webp"
     },
     {
       "id": "fe531f8ea506d4e2606f",
@@ -8510,7 +8510,7 @@
       "sourceType": "community",
       "sourceName": "SRA 社区整理",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/ba-cn.json",
-      "imageUrl": "https://resource.starrailassistant.top/ba/activity/b11ef2b3e2aa6f386cdb2623d4e7c20cb2cadf0f.webp"
+      "imageUrl": "https://resource.starrailassistant.top/ba/activity/f5956638e4efd9023218dc1245ebace7302ebc47.webp"
     },
     {
       "id": "56ff1e89487dfe75df93",
@@ -8534,7 +8534,7 @@
       "sourceType": "community",
       "sourceName": "SRA 社区整理",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/ba-cn.json",
-      "imageUrl": "https://resource.starrailassistant.top/ba/activity/f5956638e4efd9023218dc1245ebace7302ebc47.webp"
+      "imageUrl": "https://resource.starrailassistant.top/ba/activity/b11ef2b3e2aa6f386cdb2623d4e7c20cb2cadf0f.webp"
     },
     {
       "id": "d97d8b3ce5a89f4aa49d",
@@ -8678,7 +8678,7 @@
       "sourceType": "community",
       "sourceName": "SRA 社区整理",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/ba-cn.json",
-      "imageUrl": "https://resource.starrailassistant.top/ba/activity/b5e566026ae1168e531faadf39b244b4c24b14fc.webp"
+      "imageUrl": "https://resource.starrailassistant.top/ba/activity/9ab2d26207cd9029e954372d39815f4ebbc4b4fb.webp"
     },
     {
       "id": "78f40d0006577c12d102",
@@ -8691,6 +8691,18 @@
       "sourceName": "SRA 社区整理",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/ba-cn.json",
       "imageUrl": "https://resource.starrailassistant.top/ba/activity/e48cfeaef32da6cf6d39ec50d4ec129cc178e6e8.webp"
+    },
+    {
+      "id": "189988323799513162e9",
+      "gameId": "sr",
+      "title": "虚构叙事•添笔生境",
+      "startAt": "2027-01-11T04:00:00+08:00",
+      "endAt": "2027-02-22T03:59:59+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/sr.json",
+      "imageUrl": "https://i0.hdslb.com/bfs/new_dyn/13e21e998566cef8e41f4ae287c17fc11340190821.jpg"
     },
     {
       "id": "d45e06f13e4b0a4e2689",
@@ -8739,6 +8751,18 @@
       "sourceName": "SRA 社区整理",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/ba-jp.json",
       "imageUrl": "https://resource.starrailassistant.top/ba/activity/7fab55068b9e0d390e7d0b21140660ebbe0a7651.png"
+    },
+    {
+      "id": "bf93ee7606b9ab3fadf0",
+      "gameId": "sr",
+      "title": "收容，从骰开始",
+      "startAt": "2027-01-13T12:00:00+08:00",
+      "endAt": "2027-02-01T03:59:59+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/sr.json",
+      "imageUrl": ""
     },
     {
       "id": "0d04447eb203625692cd",
@@ -8798,7 +8822,19 @@
       "sourceType": "community",
       "sourceName": "SRA 社区整理",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/ba-cn.json",
-      "imageUrl": "https://resource.starrailassistant.top/ba/activity/6d9e8e0aec30935b24e64194338406cce9bf769b.webp"
+      "imageUrl": "https://resource.starrailassistant.top/ba/activity/84228f02c5089d3b65d0a3d09eff8838e789bff1.webp"
+    },
+    {
+      "id": "35654a57861d21145bb7",
+      "gameId": "sr",
+      "title": "整装待发",
+      "startAt": "2027-01-20T20:30:00+08:00",
+      "endAt": "2027-02-01T03:59:59+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/sr.json",
+      "imageUrl": ""
     },
     {
       "id": "fdce75a9e3b85e1e0dae",
@@ -8846,7 +8882,19 @@
       "sourceType": "community",
       "sourceName": "SRA 社区整理",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/ba-cn.json",
-      "imageUrl": "https://resource.starrailassistant.top/ba/activity/07f47fa798438dab6a352017241f382a224c3222.webp"
+      "imageUrl": "https://resource.starrailassistant.top/ba/activity/c236d6c3af888de6b1766a1cea65dd839918be81.webp"
+    },
+    {
+      "id": "1b1e93d3aa7249b37a8f",
+      "gameId": "sr",
+      "title": "混沌回忆•往生莲华",
+      "startAt": "2027-01-25T04:00:00+08:00",
+      "endAt": "2027-03-08T03:59:59+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/sr.json",
+      "imageUrl": ""
     },
     {
       "id": "3a7ef139f7bbf22bbe30",
@@ -8882,7 +8930,7 @@
       "sourceType": "community",
       "sourceName": "SRA 社区整理",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/ba-cn.json",
-      "imageUrl": "https://resource.starrailassistant.top/ba/activity/f5956638e4efd9023218dc1245ebace7302ebc47.webp"
+      "imageUrl": "https://resource.starrailassistant.top/ba/activity/b11ef2b3e2aa6f386cdb2623d4e7c20cb2cadf0f.webp"
     },
     {
       "id": "d156549451ecb5d68f3f",
