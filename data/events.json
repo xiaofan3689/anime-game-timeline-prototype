@@ -137,7 +137,7 @@
     }
   ],
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T11:56:36+00:00",
+  "generatedAt": "2026-12-24T11:50:36+00:00",
   "games": [
     {
       "id": "ys",
@@ -5900,7 +5900,7 @@
       "gameId": "end",
       "title": "烟火生缘",
       "startAt": "2026-11-25T06:00:00+08:00",
-      "endAt": "2031-12-22T23:46:00+08:00",
+      "endAt": "2031-12-24T00:32:00+08:00",
       "category": "活动",
       "sourceType": "community",
       "sourceName": "game-schedule",
@@ -8213,6 +8213,42 @@
       "imageUrl": "https://vasd-cms.qq.com/vasd-cms/media/czn/1223公告/20261222_6c1ea381_36.png"
     },
     {
+      "id": "d2a22a91c07567909b9c",
+      "gameId": "ak",
+      "title": "一、「玲珑心愿」纪念活动开启",
+      "startAt": "2026-12-23T20:30:00+08:00",
+      "endAt": "2027-01-02T03:59:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/ak",
+      "imageUrl": "https://web.hycdn.cn/announce/images/20261218/c62900b69aa05b437666b5ea2db15649.jpg"
+    },
+    {
+      "id": "df1a3f91fb6e6ffcc0f2",
+      "gameId": "ak",
+      "title": "三、【忒斯特收藏】系列，限时复刻上架",
+      "startAt": "2026-12-23T20:30:00+08:00",
+      "endAt": "2027-01-20T03:59:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/ak",
+      "imageUrl": "https://web.hycdn.cn/announce/images/20261218/4b1f689bf7d8d56f2fea2b458b9069a0.jpg"
+    },
+    {
+      "id": "5f4e3bd2e16411315bf1",
+      "gameId": "ak",
+      "title": "二、【忒斯特收藏】系列，新装限时上架",
+      "startAt": "2026-12-23T20:30:00+08:00",
+      "endAt": "2027-01-20T03:59:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/ak",
+      "imageUrl": "https://web.hycdn.cn/announce/images/20261218/4cd77d82b59c277f7cf24db4e4d71b43.jpg"
+    },
+    {
       "id": "f93e5723543d67e65139",
       "gameId": "ba-jp",
       "title": "制约解除决战「提法雷特」",
@@ -8295,6 +8331,18 @@
       "sourceName": "SRA 社区整理",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/nte.json",
       "imageUrl": ""
+    },
+    {
+      "id": "e749a946f5ab3dffdfa9",
+      "gameId": "czn",
+      "title": "超时空流域 — 次元的黄昏",
+      "startAt": "2026-12-28T02:00:00+08:00",
+      "endAt": "2027-01-11T02:00:00+08:00",
+      "category": "挑战活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/czn.json",
+      "imageUrl": "https://vasd-cms.qq.com/vasd-cms/media/czn/1223公告/20261222_3baeb1ea_32.png"
     },
     {
       "id": "bccf354216c7b0be07eb",
