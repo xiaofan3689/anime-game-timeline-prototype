@@ -137,7 +137,7 @@
     }
   ],
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T11:50:36+00:00",
+  "generatedAt": "2026-12-25T00:34:15+00:00",
   "games": [
     {
       "id": "ys",
@@ -5900,24 +5900,12 @@
       "gameId": "end",
       "title": "烟火生缘",
       "startAt": "2026-11-25T06:00:00+08:00",
-      "endAt": "2031-12-24T00:32:00+08:00",
+      "endAt": "2031-12-24T11:34:00+08:00",
       "category": "活动",
       "sourceType": "community",
       "sourceName": "game-schedule",
       "sourceUrl": "https://fz.wiki/wiki/%E6%B4%BB%E5%8A%A8/%E7%83%9F%E7%81%AB%E7%94%9F%E7%BC%98%C2%B711%E6%9C%8825%E6%97%A5",
       "imageUrl": "https://assets.fz.wiki/27a62342d7861270/9415b09695597f5e.png"
-    },
-    {
-      "id": "47151365205a75a26874",
-      "gameId": "end",
-      "title": "作战演练",
-      "startAt": "2026-11-25T07:00:00+08:00",
-      "endAt": "2026-12-23T11:59:59+08:00",
-      "category": "干员试用活动",
-      "sourceType": "community",
-      "sourceName": "SRA 社区整理",
-      "sourceUrl": "https://starrailassistant.top/api/v1/activity/end.json",
-      "imageUrl": "https://data.akedata.wiki/public/images/assets/beyond/dynamicassets/gameplay/ui/sprites/activity/activity_tab_character_trial_sweetpie.png"
     },
     {
       "id": "9b7c6ab3917829806e1f",
@@ -5942,30 +5930,6 @@
       "sourceName": "game-schedule",
       "sourceUrl": "https://fz.wiki/wiki/%E6%B4%BB%E5%8A%A8/%E6%BC%AB%E9%87%8E%E6%8E%A2%E5%A5%87%E7%AD%BE%E5%88%B0",
       "imageUrl": "https://assets.fz.wiki/27a62342d7861270/fa44063a63528fb9.png"
-    },
-    {
-      "id": "9dc979e55febec585298",
-      "gameId": "end",
-      "title": "漫野探奇签到",
-      "startAt": "2026-11-25T07:00:00+08:00",
-      "endAt": "2026-12-23T11:59:59+08:00",
-      "category": "限时签到",
-      "sourceType": "community",
-      "sourceName": "SRA 社区整理",
-      "sourceUrl": "https://starrailassistant.top/api/v1/activity/end.json",
-      "imageUrl": "https://data.akedata.wiki/public/images/assets/beyond/dynamicassets/gameplay/ui/sprites/activity/bg_activity_tab_char_sign_sweetpie.png"
-    },
-    {
-      "id": "b65267a2964f3e82eb9e",
-      "gameId": "end",
-      "title": "蘑菇！蕈类！真菌！",
-      "startAt": "2026-11-25T07:00:00+08:00",
-      "endAt": "2026-12-23T11:59:59+08:00",
-      "category": "引入活动",
-      "sourceType": "community",
-      "sourceName": "SRA 社区整理",
-      "sourceUrl": "https://starrailassistant.top/api/v1/activity/end.json",
-      "imageUrl": "https://data.akedata.wiki/public/images/assets/beyond/dynamicassets/gameplay/ui/sprites/activity/activity_tab_bg_guide_dam.png"
     },
     {
       "id": "2abf242b44e9c0d70973",
@@ -7397,18 +7361,6 @@
       "imageUrl": "/assets/games/1217.jpg"
     },
     {
-      "id": "0ff8a5cc5eb5ae48f104",
-      "gameId": "ba-cn",
-      "title": "【悬赏通缉、日程】道具掉落量2倍",
-      "startAt": "2026-12-17T04:00:00+08:00",
-      "endAt": "2026-12-24T04:00:59+08:00",
-      "category": "多倍活动",
-      "sourceType": "community",
-      "sourceName": "SRA 社区整理",
-      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ba-cn.json",
-      "imageUrl": "https://resource.starrailassistant.top/ba/activity/f5956638e4efd9023218dc1245ebace7302ebc47.webp"
-    },
-    {
       "id": "c025ada3010b8c7b4f53",
       "gameId": "ba-cn",
       "title": "【预告】总力战：耶索德 • 街区战",
@@ -7623,18 +7575,6 @@
       "sourceName": "SRA 社区整理",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/bd2.json",
       "imageUrl": ""
-    },
-    {
-      "id": "fb30d290e747dc37717e",
-      "gameId": "ba-cn",
-      "title": "总力战：【耶索德 • 街区战】",
-      "startAt": "2026-12-17T14:00:00+08:00",
-      "endAt": "2026-12-24T04:00:59+08:00",
-      "category": "总力大决",
-      "sourceType": "community",
-      "sourceName": "SRA 社区整理",
-      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ba-cn.json",
-      "imageUrl": "https://resource.starrailassistant.top/ba/activity/b0c7cfabeda55b94098ab76b324745b80cf5f341.webp"
     },
     {
       "id": "ecee868b13f69904c3b0",
@@ -7863,18 +7803,6 @@
       "sourceName": "game-schedule",
       "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/zzz",
       "imageUrl": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/12/21/418d46b7b59a99e1f527c7bb8a0e8436_7390501797091756039_transformed.png"
-    },
-    {
-      "id": "83f7ca6f7bb3449e54a0",
-      "gameId": "ba-jp",
-      "title": "假想适性试验2倍",
-      "startAt": "2026-12-22T03:00:00+08:00",
-      "endAt": "2026-12-30T03:00:59+08:00",
-      "category": "多倍活动",
-      "sourceType": "community",
-      "sourceName": "SRA 社区整理",
-      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ba-jp.json",
-      "imageUrl": "https://resource.starrailassistant.top/ba/activity/4ffb8d13c012f28f1fa391a28e12fa5f818e06d7.png"
     },
     {
       "id": "f5d7a6e3bda97775856c",
@@ -8321,6 +8249,18 @@
       "imageUrl": "https://resource.starrailassistant.top/ba/activity/9350e837733fa109011f133fb0c9b615fa357ca5.webp"
     },
     {
+      "id": "2160152570f835c40a1d",
+      "gameId": "nte",
+      "title": "轨外之境「缄默环线」特别路线即将开启",
+      "startAt": "2026-12-25T05:00:00+08:00",
+      "endAt": "2027-01-08T04:59:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://www.tajiduo.com/bbs/index.html#/post?postId=567984",
+      "imageUrl": "https://bbs-upload.tajiduo.com/20261224/10100006/0FHH85RRREMB4IU29P3QJ1R5EFMJBQ8K.jpeg"
+    },
+    {
       "id": "5645efd00812956910d6",
       "gameId": "nte",
       "title": "零度同行",
@@ -8439,6 +8379,18 @@
       "sourceName": "SRA 社区整理",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/ak.json",
       "imageUrl": "https://web.hycdn.cn/upload/image/20261218/a934683c7686100722113704bbc466fe.jpg"
+    },
+    {
+      "id": "83f7ca6f7bb3449e54a0",
+      "gameId": "ba-jp",
+      "title": "假想适性试验2倍",
+      "startAt": "2026-12-30T10:00:00+08:00",
+      "endAt": "2027-01-06T10:00:59+08:00",
+      "category": "多倍活动",
+      "sourceType": "community",
+      "sourceName": "SRA 社区整理",
+      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ba-jp.json",
+      "imageUrl": "https://resource.starrailassistant.top/ba/activity/4ffb8d13c012f28f1fa391a28e12fa5f818e06d7.png"
     },
     {
       "id": "a5963563e483ad02775d",
