@@ -137,7 +137,7 @@
     }
   ],
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T11:12:46+00:00",
+  "generatedAt": "2026-12-26T23:53:52+00:00",
   "games": [
     {
       "id": "ys",
@@ -2600,18 +2600,6 @@
       "sourceName": "game-schedule",
       "sourceUrl": "https://www.cbjq.com/show-7131-347-1.html",
       "imageUrl": "https://www.cbjq.com/uploadfile/2026/0129/20260129113900967.jpg"
-    },
-    {
-      "id": "290513f7ec0f84a165ee",
-      "gameId": "snowbreak",
-      "title": "武器共鸣【火力矩阵】限时开放",
-      "startAt": "2026-01-29T04:00:00+08:00",
-      "endAt": "2026-03-12T04:00:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://www.cbjq.com/show-7131-349-1.html",
-      "imageUrl": "https://www.cbjq.com/uploadfile/2026/0129/20260129114120793.jpg"
     },
     {
       "id": "d1c8bb591c6f7aee9df1",
@@ -5900,7 +5888,7 @@
       "gameId": "end",
       "title": "烟火生缘",
       "startAt": "2026-11-25T06:00:00+08:00",
-      "endAt": "2031-12-26T00:24:00+08:00",
+      "endAt": "2031-12-26T11:13:00+08:00",
       "category": "活动",
       "sourceType": "community",
       "sourceName": "game-schedule",
