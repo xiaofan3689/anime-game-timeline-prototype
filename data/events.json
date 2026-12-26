@@ -127,17 +127,17 @@
       "type": "event"
     },
     {
-      "id": "46533707",
-      "title": "\"尽情舞蹈吧，在音乐停歇之前。\"",
-      "description": "📸 时光纪念册今日主角：苏莎娜  💬 本期话题： 你给苏莎娜的舞蹈打几分？ 🎁 点赞+评论可参与【100USD】和周边礼包等抽奖！别忘了兑换【TimeAlbum】100水晶兑换码哦~ 活动详情：https://hoyo.link/k8zfEKYqS",
-      "created_at": 1788235206,
-      "banner": "https://upload-os-bbs.hoyolab.com/upload/2026/08/21/92a3f82d9ab1d58b0dd225b62a4656ec_3736316812052479832.png",
-      "url": "https://www.hoyolab.com/article/46533707",
+      "id": "47938409",
+      "title": "🍃 向导小薇路线委托站 🍃参与周边与水晶抽奖！",
+      "description": "想回盐雪圣城走走，去休伯利安甲板吹吹风，还是重访旅途中某个难忘的地方？ 在评论区告诉小薇你最想去的地点和理由吧。 说不定，你真正想去哪里，她早就猜到了～ 参与数≥3000时，将解锁100水晶全服奖励 参与方式： 评论留下目的地＋理由 活动时间： 2026年12月25日 11:00 - 2027年1月3日 23:59 (UTC+8) 活动奖励： 1. 随机抽出5名幸运舰长送出周边礼包 2. 随机抽出45名舰长送出300水晶",
+      "created_at": 1798167606,
+      "banner": "https://upload-os-bbs.hoyolab.com/upload/2026/12/08/94f5eb8dd0c41de444e61496e2471fc4_2151377928932037262.jpg",
+      "url": "https://www.hoyolab.com/article/47938409",
       "type": "event"
     }
   ],
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T03:24:28+00:00",
+  "generatedAt": "2026-12-26T00:25:16+00:00",
   "games": [
     {
       "id": "ys",
@@ -5900,7 +5900,7 @@
       "gameId": "end",
       "title": "烟火生缘",
       "startAt": "2026-11-25T06:00:00+08:00",
-      "endAt": "2031-12-25T00:34:00+08:00",
+      "endAt": "2031-12-25T11:24:00+08:00",
       "category": "活动",
       "sourceType": "community",
       "sourceName": "game-schedule",
@@ -8271,6 +8271,18 @@
       "sourceName": "SRA 社区整理",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/nte.json",
       "imageUrl": ""
+    },
+    {
+      "id": "d487fe254d93cab75b22",
+      "gameId": "zzz",
+      "title": "3.5 版本「在我们的时代里」前瞻特别节目预告",
+      "startAt": "2026-12-25T18:00:00+08:00",
+      "endAt": "2026-12-31T19:30:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/zzz",
+      "imageUrl": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/12/25/bafa768b54f5bbe32543a593e9aa9b65_4027649416955406620_transformed.jpg"
     },
     {
       "id": "e749a946f5ab3dffdfa9",
