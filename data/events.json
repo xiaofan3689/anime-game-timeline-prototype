@@ -137,7 +137,7 @@
     }
   ],
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T15:22:14+00:00",
+  "generatedAt": "2026-12-27T15:59:51+00:00",
   "games": [
     {
       "id": "ys",
@@ -301,8 +301,8 @@
       "version": "1.7",
       "versionName": "穿越甚大蘑境与你相逢",
       "bannerUrl": "https://web.hycdn.cn/upload/image/20261124/818bac8b584d3949f589963dba7b635b.jpg",
-      "versionNoticeAt": "2026-11-25T11:00:00+08:00",
-      "nextVersionAt": "2027-01-06T11:00:00+08:00",
+      "versionNoticeAt": "2026-11-26T11:00:00+08:00",
+      "nextVersionAt": "2027-01-07T11:00:00+08:00",
       "nextVersionEstimated": true,
       "previewBannerUrl": "https://i1.hdslb.com/bfs/new_dyn/295c98738c24c3827d838e0d9a18c26b1265652806.jpg@1052w_!web-dynamic.webp",
       "previewUrl": "https://live.bilibili.com/h5/1921300321",
@@ -310,8 +310,8 @@
       "codesExpireAt": "2026-11-24T23:50:00+08:00",
       "previewCodes": [],
       "codeGroups": [],
-      "previousVersionAt": "2026-10-15T11:00:00+08:00",
-      "updateReferenceAt": "2026-11-25T11:00:00+08:00",
+      "previousVersionAt": "2026-11-25T11:00:00+08:00",
+      "updateReferenceAt": "2027-01-06T11:00:00+08:00",
       "preDownloadAt": null,
       "officialUrl": "https://endfield.hypergryph.com",
       "previewRecapUrl": "https://www.bilibili.com/opus/1273471549311025159",
