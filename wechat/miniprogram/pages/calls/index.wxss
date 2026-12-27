@@ -1,0 +1,18 @@
+.call-sheet { overflow: hidden; border-radius: 16px; background: #eadbf9; color: #302042; }
+.portrait { width: 100%; height: 245px; display: block; background-color: #dac3f0; }
+.quote-copy { padding: 22px; }
+.speaker { display: flex; gap: 12px; align-items: center; font-size: 24px; font-weight: 750; margin-bottom: 4px; }
+.rank { display: block; font-size: 17px; padding: 1px 9px; color: #f6efff; background: #57387a; border-radius: 7px; }
+.call-meta { color: #5b456c; font-size: 14px; }
+.quotation { font-size: 21px; font-weight: 600; margin: 20px 0; line-height: 1.65; }
+.invitation { display: flex; flex-direction: column; min-height: 290px; align-items: center; justify-content: center; text-align: center; padding: 36px 16px; }
+.rings { display: flex; align-items: center; justify-content: center; width: 84px; height: 84px; margin-bottom: 26px; border-radius: 50%; background: #533870; outline: 1px solid #aa8bc4; outline-offset: 7px; }
+.rings .phone { width: 40px; height: 40px; }
+.record { padding: 18px 0 8px; }
+.record-line { font-size: 16px; margin: 10px 0; }
+@media (min-width: 700px) {
+  .portrait { height: 330px; }
+  .quote-copy { padding: 26px; }
+  .invitation { min-height: 365px; }
+  .quotation { font-size: 24px; }
+}

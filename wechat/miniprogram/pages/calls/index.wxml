@@ -1,0 +1,67 @@
+<import src="../../templates/common.wxml" />
+<view class="main">
+  <view class="content stack">
+    <view class="spread">
+      <text class="heading">角色来电</text>
+      <button class="link" bindtap="toggleRules">{{rules ? '收起规则' : '抽取规则'}}</button>
+    </view>
+    <view class="panel muted" wx:if="{{rules}}">
+      只从已选游戏的已核实台词中抽取。同级角色等概率，等级权重为 S 5、A 15、B 30、C 50。缺少的等级自动跳过，同一角色有多句台词时随机展示一句。每日 3 次，北京时间零点重置。
+    </view>
+    <view class="split">
+      <view class="stack">
+        <view class="call-sheet">
+          <block wx:if="{{current}}">
+            <image wx:if="{{current.image && failed !== current.image}}" class="portrait" src="{{current.image}}" mode="aspectFit" webp binderror="imageFailed" data-url="{{current.image}}" />
+            <view class="quote-copy">
+              <view class="speaker"><text class="rank">{{current.rank}}</text>{{current.name}}</view>
+              <view class="call-meta">{{current.game}} · {{current.type}}</view>
+              <view class="quotation" user-select>“{{current.quote}}”</view>
+              <view class="call-meta">来源 · {{current.source}}</view>
+            </view>
+          </block>
+          <block wx:elif="{{poolSize}}">
+            <view class="invitation">
+              <view class="rings"><image class="phone" src="/images/calls-on.png" mode="aspectFit" /></view>
+              <view class="speaker">接听今天的来电</view>
+              <text class="call-meta">已选游戏中有 {{poolSize}} 位角色可来电</text>
+            </view>
+          </block>
+          <view wx:else class="quote-copy">
+            <view class="speaker">{{chosen ? '暂无可来电的角色' : '先选择游戏'}}</view>
+            <text class="call-meta">{{availableGames ? '目前有台词的游戏包括' + availableGames + '。' : '暂时没有可核实的角色台词。'}}</text>
+          </view>
+        </view>
+        <view class="spread" wx:if="{{poolSize}}">
+          <text class="muted">{{quota ? '今日剩余 ' + quota + ' / 3 次' : '今日次数已用完，明天再来'}}</text>
+          <button class="primary" bindtap="draw" disabled="{{!quota}}">{{current ? '再抽一次' : '抽取角色'}}</button>
+        </view>
+        <button wx:else class="primary" data-page="games" bindtap="go">选择游戏</button>
+        <view wx:if="{{current}}" class="actions">
+          <button class="soft" data-key="{{current.key}}" bindtap="favoriteTap">{{favorite ? '取消收藏' : '收藏角色'}}</button>
+          <button class="link" data-value="{{current.sourceUrl}}" bindtap="copy">复制台词来源</button>
+          <button class="link" wx:if="{{current.artSource}}" data-value="{{current.artSource}}" bindtap="copy">复制立绘来源</button>
+        </view>
+      </view>
+      <view class="panel">
+        <view class="segments">
+          <button class="segment {{list === 'history' ? 'active' : ''}}" data-key="history" bindtap="selectList">来电历史</button>
+          <button class="segment {{list === 'favorites' ? 'active' : ''}}" data-key="favorites" bindtap="selectList">我的收藏</button>
+        </view>
+        <view class="record divided" wx:for="{{list === 'history' ? history : favorites}}" wx:key="key">
+          <view class="spread"><text class="subheading">{{item.name}}</text><text class="minor">{{item.game}}</text></view>
+          <view class="record-line" user-select>“{{item.quote}}”</view>
+          <text class="minor">{{item.date}}</text>
+          <view class="spread">
+            <button class="link" data-value="{{item.sourceUrl}}" bindtap="copy">复制台词来源</button>
+            <button wx:if="{{list === 'favorites'}}" class="link" data-key="{{item.key}}" bindtap="favoriteTap">取消收藏</button>
+          </view>
+        </view>
+        <view class="empty-text" wx:if="{{list === 'history' ? !history.length : !favorites.length}}">
+          {{list === 'history' ? '接听后，在这里回看最近的角色来电。' : '来电后可以收藏喜欢的角色。'}}
+        </view>
+      </view>
+    </view>
+    <template is="sync" data="{{source:source,updated:updated,loading:loading,warning:warning}}" />
+  </view>
+</view>

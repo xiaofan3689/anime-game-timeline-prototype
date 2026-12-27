@@ -1,0 +1,69 @@
+<import src="../../templates/common.wxml" />
+<view class="main">
+  <view class="content">
+    <view class="front {{picking ? 'welcome' : ''}}">
+      <view class="cover">
+        <image wx:if="{{cover.image}}" class="illustration" src="{{cover.image}}" style="opacity: {{cover.opacity}}" mode="aspectFill" webp aria-hidden="true" binderror="coverError" />
+        <view class="shade"></view>
+        <view class="cover-copy">
+          <view class="cover-title">游戏活动<text class="cover-accent">时刻表</text></view>
+          <view class="cover-date">{{date.date}} · {{date.weekday}}</view>
+        </view>
+      </view>
+      <view wx:if="{{!picking}}" class="stats">
+        <view class="spread stats-head">
+          <text class="subheading">我的活动</text>
+          <button class="link" bindtap="go" data-page="games">已选 {{chosen}} 款 · 调整</button>
+        </view>
+        <view class="stats-list">
+          <button wx:for="{{stats}}" wx:key="key" class="stat" bindtap="openTimeline" data-filter="{{item.key}}">
+            <text class="stat-number">{{item.count}}</text><text class="stat-label">{{item.name}}</text>
+          </button>
+        </view>
+      </view>
+    </view>
+    <template is="sync" data="{{source:source,updated:updated,loading:loading,warning:warning}}" />
+    <block wx:if="{{picking}}">
+      <include src="../../templates/game-picker.wxml" />
+    </block>
+    <view wx:else class="split today-panels">
+      <view class="panel tasks">
+        <view class="spread">
+          <text class="subheading">今天先做什么</text>
+          <button class="link" bindtap="go" data-page="reminders">提醒中心</button>
+        </view>
+        <view class="minor">共 {{pendingCount}} 项 · 优先显示 24 小时内结束的活动</view>
+        <scroll-view wx:if="{{pendingCount > 3}}" scroll-y class="task-list" bindscrolltolower="loadMore" lower-threshold="140">
+          <template wx:for="{{pending}}" wx:key="id" is="event" data="{{entry:item}}" />
+          <button wx:if="{{more}}" class="link" bindtap="loadMore">加载更多活动</button>
+        </scroll-view>
+        <view wx:elif="{{pendingCount}}">
+          <template wx:for="{{pending}}" wx:key="id" is="event" data="{{entry:item}}" />
+        </view>
+        <view class="empty-text" wx:else>当前没有未完成的进行中活动。</view>
+        <button class="soft full" bindtap="openTimeline" data-filter="all">查看全部活动</button>
+      </view>
+      <view class="panel dynamics">
+        <view class="spread"><text class="subheading">今日动态</text><text class="minor">北京时间</text></view>
+        <view class="category-grid">
+          <button wx:for="{{tabs}}" wx:key="key" class="category {{active === item.key ? 'selected' : ''}}"
+            bindtap="categoryTap" data-key="{{item.key}}">{{item.title}} <text class="category-count">{{item.count}}</text></button>
+        </view>
+        <template wx:for="{{updates}}" wx:key="key" is="notice" data="{{entry:item}}" />
+        <view wx:if="{{!updates.length}}" class="empty-text">所选游戏暂无此类动态。</view>
+        <block wx:if="{{active === 'end' && archived.length}}">
+          <button class="link" bindtap="toggleArchive">{{archive ? '收起' : '查看'}}今天已结束的 {{archived.length}} 项</button>
+          <block wx:if="{{archive}}"><template wx:for="{{archived}}" wx:key="key" is="notice" data="{{entry:item}}" /></block>
+        </block>
+        <button wx:if="{{nearestCode}}" class="code-shortcut" bindtap="openVersions" data-section="codes">
+          <view class="spread">
+            <text class="available">有效兑换码 · {{codeCount}} 组</text><view class="arrow"></view>
+          </view>
+          <view class="minor">最近截止 {{nearestCode.date}} · {{nearestCode.game}}</view>
+        </button>
+        <button class="soft full" bindtap="openVersions">{{nearestCode ? '查看版本大事件' : '版本大事件与兑换码'}}</button>
+      </view>
+    </view>
+  </view>
+  <template is="undo" data="{{undo:undo}}" />
+</view>

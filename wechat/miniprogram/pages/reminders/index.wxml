@@ -1,0 +1,18 @@
+<import src="../../templates/common.wxml" />
+<view class="subpage narrow stack reminder-page">
+  <view class="spread"><text class="heading">提醒中心</text><button class="link" data-page="account" bindtap="go">提醒设置</button></view>
+  <text class="muted">未来 7 天的活动、直播与兑换码，以及 30 天内的版本更新和预下载。</text>
+  <view class="segments">
+    <button class="segment {{filter === 'all' ? 'active' : ''}}" data-key="all" bindtap="filterTap">全部</button>
+    <button class="segment {{filter === 'events' ? 'active' : ''}}" data-key="events" bindtap="filterTap">活动</button>
+    <button class="segment {{filter === 'versions' ? 'active' : ''}}" data-key="versions" bindtap="filterTap">版本与兑换码</button>
+  </view>
+  <view class="panel" wx:if="{{items.length}}">
+    <view class="spread"><text class="subheading">即将到来 · {{items.length}}</text><text class="minor">北京时间</text></view>
+    <scroll-view scroll-y class="reminders" scroll-into-view="{{filter}}" style="height: {{items.length < 3 ? items.length * 112 : 336}}px">
+      <view id="{{filter}}"><template wx:for="{{items}}" wx:key="key" is="notice" data="{{entry:item}}" /></view>
+    </scroll-view>
+  </view>
+  <view wx:else class="empty-text">当前没有待提醒的内容。</view>
+  <view class="reminder-footer"><button class="primary close" bindtap="close">关闭</button></view>
+</view>

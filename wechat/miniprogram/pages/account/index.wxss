@@ -1,0 +1,9 @@
+.form-label { display: block; color: #d3c4e3; font-size: 14px; }
+.form-label .field { margin-top: 8px; }
+.code-field { display: flex; gap: 8px; margin-top: -7px; }
+.code-field .field { min-width: 0; flex: 1; }
+.code-field .soft, .rule-summary { flex: none; }
+.rule { padding: 6px 0 14px; }
+.rule-summary { color: #dfc4ff; font-size: 13px; }
+.rule .hours { margin-top: 8px; }
+@media (min-width: 700px) { .account-split { grid-template-columns: repeat(2, minmax(0, 1fr)); } }

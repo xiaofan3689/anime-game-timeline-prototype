@@ -1,0 +1,9 @@
+<view class="navigation">
+  <view class="brand"><view class="brand-star"></view>次元时刻</view>
+  <button wx:for="{{tabs}}" wx:key="page" class="tab {{selected === index ? 'current' : ''}}"
+    data-index="{{index}}" bindtap="select" hover-class="pressed" aria-label="{{item.full}}" aria-selected="{{selected === index}}">
+    <image class="nav-icon" src="/images/{{item.page}}{{selected === index ? '-on' : ''}}.png" aria-hidden="true" />
+    <text class="short-name">{{item.label}}</text>
+    <text class="full-name">{{item.full}}</text>
+  </button>
+</view>

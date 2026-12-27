@@ -5,6 +5,7 @@ work/
 .env*
 .wrangler/
 node_modules/
+wechat/project.private.config.json
 *.pem
 *.key
 *.pfx

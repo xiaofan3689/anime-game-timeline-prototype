@@ -1,0 +1,3 @@
+<view class="subpage">
+  <include src="../../templates/game-picker.wxml" />
+</view>

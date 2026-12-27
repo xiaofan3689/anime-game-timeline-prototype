@@ -2,6 +2,8 @@
 
 # 二游活动时刻表（原型）
 
+微信小程序版已放在 [wechat](wechat/README.md)。用微信开发者工具导入 `wechat/` 即可预览，手机和电脑端共享已发布的活动数据与网站邮箱账号。导入、离线体验和上线配置请参考[小程序说明](wechat/README.md)。
+
 一个无需自有服务器的静态网页。GitHub Actions 定时读取活动来源，合并人工维护的 `data/manual.json`，生成供网页及未来 Android、Windows 客户端共用的 `data/events.json`。
 
 ## 已实现

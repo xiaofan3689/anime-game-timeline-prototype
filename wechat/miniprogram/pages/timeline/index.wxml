@@ -1,0 +1,99 @@
+<import src="../../templates/common.wxml" />
+<view class="main">
+  <view class="content stack">
+    <view class="spread">
+      <text class="heading">活动时间线</text>
+      <button class="link" data-page="games" bindtap="go">选择游戏</button>
+    </view>
+    <template wx:if="{{!chosen}}" is="no-games" />
+    <block wx:else>
+      <view class="tools stack">
+        <view class="search-bar">
+          <input class="field" placeholder="搜索游戏、活动或分类" placeholder-class="placeholder" maxlength="80"
+            value="{{filters.query}}" bindinput="search" confirm-type="search" />
+          <button class="soft filter-button" bindtap="moreFilters">{{advanced ? '收起' : '筛选'}}{{activeFilters ? ' · ' + activeFilters : ''}}</button>
+          <button class="link" bindtap="reset">重置</button>
+        </view>
+        <view class="scope" wx:if="{{scopeName}}">
+          <text>{{scopeName}}</text><button class="link" bindtap="reset">查看全部</button>
+        </view>
+        <view wx:if="{{advanced}}" class="panel filter-grid">
+          <picker wx:for="{{options}}" wx:key="key" mode="selector" value="{{item.index}}" range="{{item.labels}}" data-key="{{item.key}}" bindchange="pickFilter">
+            <view class="picker">{{item.name}}</view>
+          </picker>
+          <label class="setting">仅看关注<switch color="#8861b6" checked="{{filters.followedOnly}}" data-key="followedOnly" bindchange="switchFilter" /></label>
+          <label class="setting">48 小时内结束<switch color="#8861b6" checked="{{filters.endingSoon}}" data-key="endingSoon" bindchange="switchFilter" /></label>
+        </view>
+        <view class="switch-row">
+          <view class="segments status-tabs">
+            <button wx:for="{{statuses}}" wx:key="id" class="segment {{filters.status === item.id ? 'active' : ''}}"
+              bindtap="statusTap" data-id="{{item.id}}">{{item.text}}</button>
+          </view>
+          <view class="segments view-tabs">
+            <button class="segment {{view === 'calendar' ? 'active' : ''}}" data-view="calendar" bindtap="changeView">活动列表</button>
+            <button class="segment {{view === 'timeline' ? 'active' : ''}}" data-view="timeline" bindtap="changeView">横向时间轴</button>
+          </view>
+        </view>
+      </view>
+      <view id="results" class="results">
+        <view class="spread results-title">
+          <text class="subheading">{{view === 'timeline' ? '本期 ' + visibleCount + ' 项' : '共 ' + total + ' 项'}}</text>
+          <text class="minor">北京时间</text>
+        </view>
+        <block wx:if="{{view === 'calendar'}}">
+          <button wx:if="{{foldCount}}" class="link" bindtap="expandEnded">{{expanded ? '收起' : '展开'}}已结束活动（{{foldCount}}）</button>
+          <view wx:if="{{rows.length}}" class="calendar">
+            <template wx:for="{{rows}}" wx:key="id" is="event" data="{{entry:item}}" />
+          </view>
+          <view wx:else class="empty-text">{{foldCount ? '其余活动均已结束，可展开查看。' : '没有符合条件的活动，试试重置筛选。'}}</view>
+        </block>
+        <block wx:else>
+          <view class="axis-tools">
+            <button class="soft" data-delta="-7" bindtap="jump">前一周</button>
+            <picker mode="date" value="{{anchor}}" bindchange="jump" aria-label="选择起始日期">
+              <view class="picker">{{rangeLabel}}</view>
+            </picker>
+            <button class="soft" data-delta="7" bindtap="jump">后一周</button>
+            <button class="link" data-delta="today" bindtap="jump">今天</button>
+          </view>
+          <view wx:if="{{bars.length}}" class="axis-wrap">
+            <scroll-view class="axis" scroll-x scroll-left="{{scrollLeft}}" bindscroll="axisScroll" scroll-with-animation>
+              <view class="graph" style="width: {{pixelWidth}}px">
+                <view class="day-row">
+                  <view wx:for="{{days}}" wx:key="key" class="axis-day {{item.today ? 'axis-today' : ''}}">
+                    <text>{{item.label}}</text><text class="day-name">{{item.today ? '今天' : item.weekday}}</text>
+                  </view>
+                </view>
+                <view class="lanes">
+                  <view class="gridlines"><view wx:for="{{days}}" wx:key="key" class="line {{item.today ? 'today-column' : ''}}"></view></view>
+                  <button wx:for="{{bars}}" wx:key="id" class="lane" data-id="{{item.id}}" bindtap="openEvent">
+                    <view class="lane-label">
+                      <text class="lane-game">{{item.game}}</text>
+                      <text class="lane-title">{{item.title}}</text>
+                      <text class="lane-time">{{item.done ? '已完成' : item.timeText}}</text>
+                    </view>
+                    <view class="duration {{item.status}} {{item.urgent ? 'ending' : ''}} {{item.done ? 'done' : ''}}"
+                      style="left: {{item.left}}; width: {{item.width}}"></view>
+                    <view wx:if="{{marker}}" class="now-mark" style="left: {{marker}}"></view>
+                  </button>
+                </view>
+              </view>
+            </scroll-view>
+            <view class="axis-foot">
+              <button class="link" data-delta="-3" bindtap="nudge">左移 3 天</button>
+              <text class="minor">点活动查看详情</text>
+              <button class="link" data-delta="3" bindtap="nudge">右移 3 天</button>
+            </view>
+          </view>
+          <view wx:else class="panel empty">
+            <text>{{nearest ? '当前两周内没有符合条件的活动。' : '没有符合条件的活动，试试重置筛选。'}}</text>
+            <button wx:if="{{nearest}}" class="soft" data-nearest="{{nearest}}" bindtap="jump">跳到 {{nearest}}</button>
+          </view>
+        </block>
+        <template is="pager" data="{{page:page,pages:pages}}" />
+      </view>
+      <template is="sync" data="{{source:source,updated:updated,loading:loading,warning:warning}}" />
+    </block>
+  </view>
+  <template is="undo" data="{{undo:undo}}" />
+</view>

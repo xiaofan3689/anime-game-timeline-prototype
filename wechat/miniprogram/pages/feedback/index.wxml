@@ -1,0 +1,24 @@
+<view class="subpage narrow stack">
+  <text class="heading">建议反馈</text>
+  <view class="panel stack" wx:if="{{!sent}}">
+    <text>反馈类型</text>
+    <picker mode="selector" range="{{labels}}" value="{{category}}" disabled="{{working}}" bindchange="edit" data-key="category">
+      <view class="picker">{{labels[category]}}</view>
+    </picker>
+    <label>联系邮箱
+      <input class="field" placeholder="用于管理员回复" placeholder-class="placeholder" value="{{email}}" disabled="{{working}}" maxlength="254" bindinput="edit" data-key="email" />
+    </label>
+    <label>反馈内容
+      <textarea class="field" value="{{description}}" disabled="{{working}}" bindinput="edit" data-key="description" placeholder-class="placeholder"
+        placeholder="请描述遇到的问题、出现的位置或希望增加的功能" maxlength="3000" />
+    </label>
+    <view class="minor">{{description.length}} / 3000 · 将联系邮箱和反馈内容提交给站点管理员</view>
+    <view wx:if="{{problem}}" class="warning">{{problem}}</view>
+    <button class="primary" loading="{{working}}" disabled="{{working}}" bindtap="submit">提交反馈</button>
+  </view>
+  <view class="panel empty" wx:else>
+    <text class="subheading">反馈已记录</text>
+    <text class="muted">管理员可以在原站后台查看本次反馈。</text>
+    <button class="primary" bindtap="back">返回个人中心</button>
+  </view>
+</view>

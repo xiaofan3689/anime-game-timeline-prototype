@@ -1,0 +1,46 @@
+<import src="../../templates/common.wxml" />
+<view class="subpage stack">
+  <block wx:if="{{entry}}">
+    <view class="spread">
+      <text class="accent">{{entry.game}} · {{entry.category}}</text>
+      <text class="event-state {{entry.urgent ? 'urgent' : ''}}">{{entry.done ? '已完成' : entry.statusText}}</text>
+    </view>
+    <view class="heading">{{entry.title}}</view>
+    <view class="{{showImage ? 'split' : ''}}">
+      <button wx:if="{{showImage}}" class="detail-visual" bindtap="preview" aria-label="查看活动大图">
+        <image class="banner" src="{{entry.image}}" mode="widthFix" binderror="imageFailed" webp />
+      </button>
+      <view class="panel stack">
+        <view class="subheading">{{entry.timeText}}</view>
+        <view>
+          <view class="spread when"><text class="minor">开始</text><text>{{entry.start}}</text></view>
+          <view class="spread when"><text class="minor">结束</text><text>{{entry.end}}</text></view>
+          <text class="minor">北京时间</text>
+        </view>
+        <view wx:if="{{entry.daily}}">
+          <text class="muted">连续签到 {{entry.summary.streak}} 天 · 本周 {{entry.summary.weekCount}} 天</text>
+          <view class="minor" wx:if="{{entry.dates}}">最近签到 {{entry.dates}}</view>
+        </view>
+        <text class="muted" wx:if="{{entry.recurring}}">{{entry.daily ? '循环活动，签到达标后自动完成。' : '循环活动可关注并持续查看。'}}</text>
+        <template is="actions" data="{{entry:entry}}" />
+        <button wx:if="{{!inGames}}" class="link" data-page="games" bindtap="go">管理我的游戏</button>
+      </view>
+    </view>
+    <view class="panel">
+      <view class="spread"><text class="subheading">活动来源</text><text class="muted">{{entry.source}}</text></view>
+      <button wx:if="{{entry.activityUrl}}" class="menu-line" data-value="{{entry.activityUrl}}" bindtap="copy">复制活动主页链接<view class="arrow"></view></button>
+      <button wx:if="{{entry.sourceUrl}}" class="menu-line" data-value="{{entry.sourceUrl}}" bindtap="copy">复制来源链接<view class="arrow"></view></button>
+      <button wx:if="{{entry.officialUrl}}" class="menu-line" data-value="{{entry.officialUrl}}" bindtap="copy">复制游戏官网链接<view class="arrow"></view></button>
+    </view>
+    <view class="actions">
+      <button class="soft" open-type="share">分享活动</button>
+      <button class="link" bindtap="home">回到今日</button>
+    </view>
+  </block>
+  <view wx:else class="panel empty">
+    <text class="subheading">{{loading ? '正在查询活动' : '这项活动已不在当前数据中'}}</text>
+    <text class="muted" wx:if="{{warning}}">{{warning}}</text>
+    <view class="actions"><button class="soft" bindtap="refresh">刷新</button><button class="primary" bindtap="home">回到今日</button></view>
+  </view>
+  <template is="undo" data="{{undo:undo}}" />
+</view>

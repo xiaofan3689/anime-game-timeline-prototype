@@ -29,6 +29,10 @@ export async function forwardPublicApi(request, path, methods, bodyLimit) {
     const value = request.headers.get(name);
     if (value) headers.set(name, value);
   }
+  if (path === '/api/email-reminders' || path === '/api/feedback') {
+    const referer = request.headers.get('referer');
+    if (referer?.startsWith('https://servicewechat.com/')) headers.set('referer', referer);
+  }
 
   try {
     let body;

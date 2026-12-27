@@ -1,0 +1,31 @@
+<import src="../../templates/common.wxml" />
+<view class="subpage narrow stack">
+  <text class="heading">数据来源与游戏官网</text>
+  <view class="panel">
+    <text class="muted">活动来自 SRA、game-schedule 等公开来源与人工维护记录，版本和活动按主站审批结果展示。时间均为北京时间。</text>
+    <view class="time-copy">活动数据生成于 {{generated}}</view>
+    <view class="minor">角色资料更新于 {{quotesUpdated}}</view>
+    <template is="sync" data="{{source:source,updated:updated,loading:loading,warning:warning}}" />
+  </view>
+  <label class="setting" wx:if="{{chosen}}">显示全部游戏<switch color="#8861b6" checked="{{all}}" bindchange="scope" /></label>
+  <view class="panel">
+    <view class="divided" wx:for="{{rows}}" wx:key="id" wx:for-item="game">
+      <button class="menu-line" data-id="{{game.id}}" bindtap="expand">
+        <text>{{game.name}}</text>
+        <text class="source-state {{game.issue ? 'urgent' : 'accent'}}">{{game.status}} · {{expanded === game.id ? '收起' : '展开'}}</text>
+      </button>
+      <view class="expanded stack" wx:if="{{expanded === game.id}}">
+        <text class="muted">{{game.explanation}}</text>
+        <view class="actions">
+          <button wx:for="{{game.links}}" wx:key="url" class="soft" data-value="{{item.url}}" bindtap="copy">复制{{item.label}}链接</button>
+        </view>
+        <view class="source" wx:for="{{game.sources}}" wx:key="index">
+          <text>{{item.title}}</text>
+          <view class="minor">最近抓取 {{item.fetched}}</view>
+          <view class="minor">上游更新 {{item.updated}}</view>
+          <button class="link" bindtap="copy" wx:if="{{item.url}}" data-value="{{item.url}}">复制数据源链接</button>
+        </view>
+      </view>
+    </view>
+  </view>
+</view>

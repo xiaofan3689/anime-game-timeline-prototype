@@ -1,0 +1,11 @@
+.reminder-page { padding-bottom: calc(100px + env(safe-area-inset-bottom)); }
+.reminders { max-height: 57vh; margin-top: 10px; }
+.reminders .notice-row { height: 112px; overflow: hidden; }
+.reminders .notice-title, .reminders .game-name { white-space: nowrap; text-overflow: ellipsis; overflow: hidden; }
+.reminders .spread { flex-wrap: nowrap; }
+.reminders .date { flex: none; }
+.reminder-footer {
+  position: fixed; left: 0; right: 0; bottom: 0; padding: 14px 18px calc(14px + env(safe-area-inset-bottom));
+  background: #211b2f; border-top: 1px solid #443853;
+}
+.reminder-footer .close { width: 100%; max-width: 710px; margin: auto; }

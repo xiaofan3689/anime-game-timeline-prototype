@@ -1,0 +1,58 @@
+<import src="../../templates/common.wxml" />
+<view class="main">
+  <view class="content stack">
+    <view class="spread"><text class="heading">版本大事件</text><button class="link" data-page="games" bindtap="go">选择游戏</button></view>
+    <template wx:if="{{!chosen}}" is="no-games" />
+    <block wx:else>
+      <view class="segments version-tabs">
+        <button class="segment {{section === 'all' ? 'active' : ''}}" data-key="all" bindtap="selectSection">全部</button>
+        <button class="segment {{section === 'codes' ? 'active' : ''}}" data-key="codes" bindtap="selectSection">兑换码</button>
+        <button class="segment {{section === 'updates' ? 'active' : ''}}" data-key="updates" bindtap="selectSection">更新与前瞻</button>
+      </view>
+      <view class="{{section === 'all' && hasCodes && versions.length ? 'split version-columns' : 'stack'}}">
+        <view class="stack" wx:if="{{section === 'codes' || (section === 'all' && (hasCodes || !versions.length))}}">
+          <view class="spread"><text class="subheading">兑换码</text><text class="minor">按北京时间截止</text></view>
+          <view class="range-tabs">
+            <button wx:for="{{ranges}}" wx:key="days" class="range {{horizon === item.days ? 'selected' : ''}}"
+              data-days="{{item.days}}" bindtap="horizonTap">{{item.label}}</button>
+          </view>
+          <view class="card-list">
+          <view wx:for="{{groups}}" wx:key="key" wx:for-item="group" class="panel code-panel">
+            <view class="spread"><text class="subheading">{{group.game}}</text><text class="muted">{{group.title}}</text></view>
+            <view class="deadline {{group.urgent ? 'urgent' : ''}}">兑换截止 {{group.deadline}}</view>
+            <view wx:for="{{group.codes}}" wx:key="*this" class="code-row divided">
+              <text class="code" user-select>{{item}}</text>
+              <button class="soft" data-code="{{item}}" data-at="{{group.at}}" bindtap="copyCode">复制</button>
+            </view>
+          </view>
+          <view wx:if="{{!groups.length}}" class="panel empty-text">{{horizon === -1 ? '所选游戏暂无有效兑换码。' : '该时间范围内没有即将到期的兑换码。'}}</view>
+          </view>
+        </view>
+        <view class="stack" wx:if="{{section === 'updates' || (section === 'all' && (versions.length || !hasCodes))}}">
+          <text class="subheading">更新与前瞻</text>
+          <view class="card-list">
+          <view class="panel version-item" wx:for="{{versions}}" wx:key="id" wx:for-item="game">
+            <image wx:if="{{game.image}}" src="{{game.image}}" mode="aspectFill" class="banner" binderror="imageFailed" data-url="{{game.image}}" lazy-load webp />
+            <view class="spread"><text class="subheading">{{game.name}}</text><text class="muted">{{game.version}}</text></view>
+            <view class="spread version-time" wx:for="{{game.times}}" wx:key="name">
+              <text class="{{game.sameDay ? 'urgent' : 'accent'}}">{{item.name}}</text><text>{{item.date}}</text>
+            </view>
+            <view class="actions copy-links">
+              <button wx:if="{{game.live}}" class="link" data-value="{{game.live}}" bindtap="copy">复制直播链接</button>
+              <button wx:if="{{game.recap}}" class="link" data-value="{{game.recap}}" bindtap="copy">复制前瞻回顾链接</button>
+              <button wx:if="{{game.official}}" class="link" data-value="{{game.official}}" bindtap="copy">复制官网链接</button>
+            </view>
+          </view>
+          <view wx:if="{{!versions.length}}" class="panel empty-text">所选游戏暂无已公布的更新或前瞻安排。</view>
+          </view>
+        </view>
+      </view>
+      <view class="panel" wx:if="{{section === 'all' && featured.length}}">
+        <text class="subheading">精华活动</text>
+        <template wx:for="{{featured}}" wx:key="id" is="event" data="{{entry:item}}" />
+      </view>
+      <template is="sync" data="{{source:source,updated:updated,loading:loading,warning:warning}}" />
+    </block>
+  </view>
+  <template is="undo" data="{{undo:undo}}" />
+</view>

@@ -1,0 +1,65 @@
+<import src="../../templates/common.wxml" />
+<view class="main">
+  <view class="content stack">
+    <text class="heading">个人中心</text>
+    <view class="split">
+      <view class="stack">
+        <view class="profile-sheet">
+          <text class="profile-title" user-select>{{email || '本机用户'}}</text>
+          <text class="profile-note">{{status}}</text>
+          <button class="profile-button" data-page="account" bindtap="go">{{email ? '账号与同步' : '登录网站账号'}}</button>
+        </view>
+        <view class="panel">
+          <view class="spread">
+            <text class="subheading">我的游戏 · {{chosen}}</text>
+            <button class="link" data-page="games" bindtap="go">选择与排序</button>
+          </view>
+          <view class="muted game-names">{{games || '选择你正在玩的游戏，生成个人日程。'}}</view>
+          <button class="menu-line" data-filter="starred" bindtap="openTimeline"><text>已关注活动 · {{followed}}</text><view class="arrow"></view></button>
+          <button class="menu-line" data-filter="completed" bindtap="openTimeline"><text>已完成且未结束 · {{completed}}</text><view class="arrow"></view></button>
+        </view>
+      </view>
+      <view class="stack">
+        <view class="panel">
+          <button class="menu-line" data-page="reminders" bindtap="go">提醒中心<view class="arrow"></view></button>
+          <button class="menu-line" data-page="account" bindtap="go">邮件提醒设置<view class="arrow"></view></button>
+          <button class="menu-line" bindtap="toggleCover">
+            <text>首页封面</text><text class="minor">{{showCover ? '收起' : cover.name}}</text>
+          </button>
+          <view class="stack cover-options" wx:if="{{showCover}}">
+            <picker mode="selector" range="{{cover.names}}" value="{{cover.index}}" bindchange="chooseCover">
+              <view class="picker">{{cover.name}}</view>
+            </picker>
+            <block wx:if="{{cover.image}}">
+              <view class="preview-back">
+                <image class="cover-preview" src="{{cover.image}}" mode="aspectFill" webp binderror="coverError" style="opacity: {{cover.opacity}}" />
+              </view>
+              <text class="minor" wx:if="{{cover.unavailable}}">图片暂不可用，已显示默认插画。</text>
+              <text>图片显现程度 · {{cover.strength}}%</text>
+              <slider min="10" max="100" step="5" block-size="20" value="{{cover.strength}}" activeColor="#d6b3ff" backgroundColor="#534266" bindchange="changeStrength" />
+            </block>
+            <text class="minor">封面仅保存在本机。可从有版本图的已选游戏中选择。</text>
+          </view>
+          <button class="menu-line" data-page="sources" bindtap="go">数据来源与游戏官网<view class="arrow"></view></button>
+          <button class="menu-line" data-page="feedback" bindtap="go">建议反馈<view class="arrow"></view></button>
+          <button class="menu-line" bindtap="privacy">{{showPrivacy ? '收起数据说明' : '数据与隐私说明'}}<view class="arrow"></view></button>
+          <view wx:if="{{showPrivacy}}" class="stack muted privacy">
+            <text>游戏选择、关注、完成和签到默认保存在本机。登录网站账号后，这些记录和提醒设置会同步到网站。时间线偏好可单独开启同步。</text>
+            <text>首页封面、角色来电次数、历史和收藏保存在当前设备。反馈仅在提交时发送填写的邮箱、类别和描述。点击复制会把所选内容写入剪贴板。</text>
+            <text>本站从公开数据源和人工维护记录汇总日程，具体活动时间以游戏官方公告为准。</text>
+          </view>
+        </view>
+        <template is="sync" data="{{source:source,updated:updated,loading:loading,warning:warning}}" />
+      </view>
+    </view>
+    <view class="filings" wx:if="{{filings.length}}">
+      <text class="minor">主站备案 · 点击复制查询链接</text>
+      <view class="filing-list">
+        <button class="filing" wx:for="{{filings}}" wx:key="id" data-value="{{item.url}}" bindtap="copy">
+          <image wx:if="{{item.id === 'police'}}" class="police" src="/images/police.png" mode="aspectFit" />
+          <text>{{item.text}}</text>
+        </button>
+      </view>
+    </view>
+  </view>
+</view>

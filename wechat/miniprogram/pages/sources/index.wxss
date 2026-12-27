@@ -1,0 +1,4 @@
+.time-copy { margin-top: 15px; }
+.source-state { font-size: 13px; flex: none; }
+.expanded { padding-bottom: 16px; }
+.source .minor { margin: 4px 0; }

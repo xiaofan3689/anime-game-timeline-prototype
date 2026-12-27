@@ -1,0 +1,67 @@
+<template name="sync">
+  <view class="sync">
+    <text class="sync-caption">{{source}} · {{updated}} 更新</text>
+    <button class="link" loading="{{loading}}" disabled="{{loading}}" bindtap="refresh">{{loading ? '更新中' : '刷新'}}</button>
+  </view>
+  <view wx:if="{{warning}}" class="warning">{{warning}}</view>
+</template>
+
+<template name="no-games">
+  <view class="panel empty">
+    <text class="subheading">还没有选择游戏</text>
+    <text class="muted">选择你正在玩的游戏，查看活动和版本日程。</text>
+    <button class="primary" data-page="games" bindtap="go">选择游戏</button>
+  </view>
+</template>
+
+<template name="actions">
+  <view class="actions">
+    <button class="soft {{entry.followed ? 'selected' : ''}}" data-id="{{entry.id}}" data-action="follow" bindtap="act">{{entry.followed ? '已关注' : '关注'}}</button>
+    <button wx:if="{{entry.daily}}" class="soft" data-id="{{entry.id}}" data-action="checkin" bindtap="act"
+      disabled="{{entry.checked || entry.status !== 'live'}}">{{entry.checkinText}}</button>
+    <button wx:if="{{entry.canToggle}}" class="{{entry.done ? 'soft' : 'primary'}}" data-id="{{entry.id}}" data-action="done" bindtap="act">{{entry.done ? '撤销完成' : '标记完成'}}</button>
+  </view>
+</template>
+
+<template name="event">
+  <view class="event-row">
+    <button class="event-body" data-id="{{entry.id}}" bindtap="openEvent" aria-label="查看{{entry.title}}详情">
+      <view class="spread">
+        <text class="muted game-name">{{entry.game}}</text>
+        <text class="event-state {{entry.urgent ? 'urgent' : ''}}">{{entry.done ? '已完成' : entry.timeText}}</text>
+      </view>
+      <view class="event-title">{{entry.title}}</view>
+      <text class="minor">{{entry.start}} 至 {{entry.end}}</text>
+    </button>
+    <template is="actions" data="{{entry:entry}}" />
+  </view>
+</template>
+
+<template name="notice">
+  <button class="notice-row" data-id="{{entry.eventId}}" data-type="{{entry.type}}" data-link="{{entry.link}}" bindtap="openNotice">
+    <view class="spread"><text class="muted game-name">{{entry.game}}</text><text class="date">{{entry.date}}</text></view>
+    <view class="notice-title">{{entry.title}}</view>
+    <text class="minor">{{entry.eventId ? (entry.type === 'start' ? '活动开始' : '活动结束') : (entry.type === 'codes' ? '查看兑换码' : (entry.link ? '复制来源链接' : '查看版本'))}}</text>
+  </button>
+</template>
+
+<template name="pager">
+  <view wx:if="{{pages > 1}}" class="pager">
+    <button class="soft" data-delta="-1" disabled="{{page <= 1}}" bindtap="turn">上一页</button>
+    <text class="minor">{{page}} / {{pages}}</text>
+    <button class="soft" data-delta="1" disabled="{{page >= pages}}" bindtap="turn">下一页</button>
+  </view>
+</template>
+
+<template name="undo">
+  <view wx:if="{{undo}}" class="undo-notice">
+    <view class="undo-body">
+      <view class="undo-description">
+        <view class="undo-state">{{undo.checkin ? '签到达标，已完成' : '已完成'}}</view>
+        <view class="undo-title">{{undo.title}}</view>
+      </view>
+      <button class="soft" bindtap="undoDone">撤销</button>
+      <button class="link" bindtap="dismissUndo">关闭</button>
+    </view>
+  </view>
+</template>

@@ -1,0 +1,13 @@
+.profile-sheet { padding: 22px; background: #eadbf9; border-radius: 16px; color: #302042; }
+.profile-title { font-size: 23px; font-weight: 750; display: block; }
+.profile-note { font-size: 14px; color: #5b456c; }
+.profile-button { margin-top: 20px; background: #3b2753; color: #faf2ff; padding: 0 18px; font-weight: 600; }
+.game-names { padding: 8px 0 16px; line-height: 1.8; }
+.privacy { padding: 12px 0; gap: 12px; }
+.cover-options { padding: 4px 0 16px; border-bottom: 1px solid #403451; gap: 12px; }
+.preview-back { border-radius: 12px; background: #171321; overflow: hidden; }
+.cover-preview { display: block; width: 100%; height: 150px; }
+.filings { text-align: center; padding: 14px 0 0; }
+.filing-list { display: flex; justify-content: center; flex-wrap: wrap; column-gap: 22px; padding: 4px 0; }
+.filing { color: #c9badd; font-size: 13px; gap: 6px; }
+.police { width: 18px; height: 20px; }

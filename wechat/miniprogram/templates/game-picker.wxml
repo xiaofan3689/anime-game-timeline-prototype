@@ -1,0 +1,43 @@
+<view class="game-picker">
+  <view class="spread">
+    <text class="subheading">{{sorting ? '我的游戏顺序' : '选择你正在玩的游戏'}}</text>
+    <button class="link" bindtap="sortPicked" disabled="{{!sorting && picked < 2}}">{{sorting ? '返回选择' : '游戏排序'}}</button>
+  </view>
+  <block wx:if="{{!sorting}}">
+    <input class="field" placeholder-class="placeholder" placeholder="搜索游戏名称或 ID" value="{{gameQuery}}" bindinput="searchGames" confirm-type="search" />
+    <view class="spread picker-tools">
+      <label class="domestic"><switch color="#8861b6" checked="{{cnOnly}}" bindchange="domestic" />只看国服</label>
+      <button class="link" disabled="{{!options.length}}" bindtap="pickVisible">{{allPicked ? '取消全选' : (gameQuery ? '全选结果' : '全选')}}</button>
+    </view>
+    <view class="game-options">
+      <button wx:for="{{options}}" wx:key="id" class="game-choice {{item.checked ? 'picked' : ''}}"
+        aria-role="checkbox" aria-checked="{{item.checked}}" bindtap="pick" data-id="{{item.id}}">
+        <view class="game-icon">
+          <text>{{item.monogram}}</text>
+          <image wx:if="{{item.icon}}" class="game-art" src="{{item.icon}}" data-id="{{item.id}}" binderror="gameImageFailed" mode="aspectFill" lazy-load webp />
+        </view>
+        <view class="game-copy">
+          <text class="game-label">{{item.name}}</text>
+          <text class="version-name" wx:if="{{item.version}}">{{item.version}}</text>
+        </view>
+        <view class="choice-mark"></view>
+      </button>
+    </view>
+    <view class="empty-text" wx:if="{{!options.length}}">没有匹配的游戏，试试其他名称。</view>
+  </block>
+  <block wx:else>
+    <view class="spread"><text class="muted">此顺序用于待办与时间线</text><button class="link" bindtap="resetOrder">恢复默认顺序</button></view>
+    <view class="sequence-row divided" wx:for="{{options}}" wx:key="id">
+      <text class="sequence-index">{{index + 1}}</text>
+      <text class="sequence-title">{{item.name}}</text>
+      <button class="soft" data-id="{{item.id}}" data-delta="-1" disabled="{{index === 0}}" bindtap="moveGame">上移</button>
+      <button class="soft" data-id="{{item.id}}" data-delta="1" disabled="{{index === options.length - 1}}" bindtap="moveGame">下移</button>
+    </view>
+  </block>
+  <view class="save-tray">
+    <view class="spread save-inner">
+      <text>已选 {{picked}} 款</text>
+      <button class="primary" bindtap="saveGames" disabled="{{!picked}}">{{standalone ? '保存选择' : '查看我的日程'}}</button>
+    </view>
+  </view>
+</view>

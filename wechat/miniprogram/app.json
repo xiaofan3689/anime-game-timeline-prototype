@@ -1,0 +1,40 @@
+{
+  "pages": [
+    "pages/today/index",
+    "pages/timeline/index",
+    "pages/versions/index",
+    "pages/calls/index",
+    "pages/me/index",
+    "pages/games/index",
+    "pages/detail/index",
+    "pages/reminders/index",
+    "pages/account/index",
+    "pages/sources/index",
+    "pages/feedback/index"
+  ],
+  "window": {
+    "navigationBarTitleText": "次元时刻",
+    "navigationBarBackgroundColor": "#171321",
+    "navigationBarTextStyle": "white",
+    "backgroundColor": "#171321",
+    "backgroundTextStyle": "light",
+    "pageOrientation": "auto"
+  },
+  "tabBar": {
+    "custom": true,
+    "color": "#c7b9d8",
+    "selectedColor": "#eadbf9",
+    "backgroundColor": "#211b2f",
+    "borderStyle": "black",
+    "list": [
+      { "pagePath": "pages/today/index", "text": "今日" },
+      { "pagePath": "pages/timeline/index", "text": "时间线" },
+      { "pagePath": "pages/versions/index", "text": "版本" },
+      { "pagePath": "pages/calls/index", "text": "来电" },
+      { "pagePath": "pages/me/index", "text": "我的" }
+    ]
+  },
+  "resizable": true,
+  "lazyCodeLoading": "requiredComponents",
+  "sitemapLocation": "sitemap.json"
+}

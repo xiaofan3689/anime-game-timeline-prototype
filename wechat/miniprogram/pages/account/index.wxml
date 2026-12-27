@@ -1,0 +1,69 @@
+<template name="rule">
+  <view class="rule">
+    <label wx:for="{{rules.controls}}" wx:key="key" class="setting">
+      <text>{{item.title}}<text wx:if="{{item.mixed}}" class="minor"> · 设置不一</text></text>
+      <switch color="#8861b6" checked="{{item.checked}}" data-key="{{item.key}}" bindchange="changeRule" />
+    </label>
+    <picker class="hours" mode="selector" range="{{rules.labels}}" value="{{rules.index}}" data-key="hours" bindchange="changeRule">
+      <view class="picker">活动结束 · {{rules.label}}</view>
+    </picker>
+  </view>
+</template>
+<view class="subpage stack">
+  <text class="heading">账号与提醒设置</text>
+  <view class="split account-split">
+    <view class="stack">
+      <view class="panel stack">
+        <block wx:if="{{!linked}}">
+          <text class="subheading">使用网站邮箱登录</text>
+          <text class="muted">验证后将开启邮件提醒和同步。已有账号会载入网站进度，新账号会保存当前选择。退出后可恢复本机进度。</text>
+          <label class="form-label">邮箱
+            <input class="field" placeholder-class="placeholder" placeholder="输入邮箱地址" type="text" value="{{email}}" disabled="{{working}}" bindinput="emailInput" maxlength="254" />
+          </label>
+          <view class="form-label">验证码</view>
+          <view class="code-field">
+            <input class="field" placeholder-class="placeholder" placeholder="6 位验证码" aria-label="邮箱验证码" type="number" maxlength="6" disabled="{{working}}" value="{{code}}" bindinput="codeInput" />
+            <button class="soft" disabled="{{working || seconds > 0 || !email}}" bindtap="sendCode">{{seconds ? seconds + ' 秒后重发' : '获取验证码'}}</button>
+          </view>
+          <button class="primary" loading="{{working}}" disabled="{{working || !email || code.length !== 6}}" bindtap="login">验证并登录</button>
+        </block>
+        <block wx:else>
+          <text class="subheading" user-select>{{accountName}}</text>
+          <view class="{{conflict || problem ? 'warning' : 'muted'}}">{{status}}</view>
+          <view class="actions" wx:if="{{conflict}}">
+            <button class="soft" data-use="cloud" bindtap="conflictChoice">使用云端进度</button>
+            <button class="soft" data-use="local" bindtap="conflictChoice">保留本机进度</button>
+          </view>
+          <button wx:elif="{{active}}" class="primary" loading="{{busy}}" disabled="{{busy || working}}" bindtap="sync">立即同步</button>
+          <text class="minor" wx:else>退出后重新验证邮箱，可以恢复邮件提醒和同步。</text>
+          <label class="setting">同步时间线筛选和视图
+            <switch color="#8861b6" checked="{{syncTimeline}}" bindchange="timelineSwitch" />
+          </label>
+          <view class="actions">
+            <button class="soft" disabled="{{working || busy}}" bindtap="logout">退出账号</button>
+            <button class="danger" wx:if="{{active}}" disabled="{{working || busy || conflict || pending}}" bindtap="stop">停止提醒</button>
+          </view>
+        </block>
+        <view class="warning" wx:if="{{error}}">{{error}}</view>
+      </view>
+    </view>
+    <view class="panel">
+      <view class="spread"><text class="subheading">邮件提醒</text><button class="link" data-page="games" bindtap="go">选择游戏</button></view>
+      <text class="minor" wx:if="{{!active}}">当前设置保存在本机，验证邮箱后可接收邮件。</text>
+      <block wx:if="{{chosen}}">
+        <label class="setting">统一设置<switch color="#8861b6" checked="{{unified}}" bindchange="unifiedSwitch" /></label>
+        <text class="minor">{{unified ? '每项修改应用到已选游戏，其他选项各自保留。' : '展开游戏，分别设置提醒。'}}</text>
+        <template wx:if="{{unified && rules}}" is="rule" data="{{rules:rules}}" />
+        <block wx:else>
+          <view wx:for="{{gameRows}}" wx:key="id" class="divided">
+            <button class="menu-line" data-id="{{item.id}}" bindtap="toggleRule">
+              <text>{{item.name}}</text><text class="rule-summary">{{expanded === item.id ? '收起' : (item.enabled ? '已开启' : '已关闭')}}</text>
+            </button>
+            <template wx:if="{{expanded === item.id && rules}}" is="rule" data="{{rules:rules}}" />
+          </view>
+        </block>
+      </block>
+      <view wx:else class="empty-text">选择游戏后可配置提醒。</view>
+    </view>
+  </view>
+</view>
