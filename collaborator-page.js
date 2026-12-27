@@ -68,6 +68,7 @@ $('estimate').onclick = () => {
   root.querySelector('[name=previewAt]').value = '';
   root.querySelector('[name=codesExpireAt]').value = '';
   root.querySelector('[name=preDownloadAt]').value = '';
+  root.querySelector('[name=previewRecapUrl]').value = '';
   dirty = true;
 };
 $('github-form').onsubmit=e=>{e.preventDefault();const form=e.currentTarget;run(async()=>{try{const b=await api('collaborator/github','POST',{forkRepo:form.elements.forkRepo.value.trim(),token:form.elements.token.value.trim()});message('GitHub 本人身份已验证：'+b.login);await connection()}finally{form.elements.token.value=''}})};

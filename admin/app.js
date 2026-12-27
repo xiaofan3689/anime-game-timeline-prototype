@@ -105,6 +105,7 @@ $("estimate-version").onclick = () => {
   fields.previewAt.value = "";
   fields.codesExpireAt.value = "";
   fields.preDownloadAt.value = "";
+  fields.previewRecapUrl.value = "";
   notice("已按公告时间加 42 天推算，请核对官方排期后保存");
 };
 
