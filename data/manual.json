@@ -1901,6 +1901,23 @@
       "endAt": "2027-03-01T00:00:00+08:00",
       "imageUrl": "/assets/games/1217.jpg",
       "sourceUrl": ""
+    },
+    {
+      "hidden": false,
+      "recurring": false,
+      "dailyCheckin": true,
+      "checkinTarget": 7,
+      "activityUrl": "",
+      "disabled": false,
+      "featured": true,
+      "id": "b507dc7c5bf3e69c6f96",
+      "gameId": "zzz",
+      "title": "「心意不可思议！」活动说明",
+      "category": "活动",
+      "startAt": "2026-12-14T12:00:00+08:00",
+      "endAt": "2027-01-04T03:59:00+08:00",
+      "imageUrl": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/12/14/4737584454254a4b09f54ca3cc1b33a0_1301133576985773167_transformed.png",
+      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/zzz"
     }
   ]
 }
