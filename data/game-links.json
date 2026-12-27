@@ -133,6 +133,13 @@
     "hyrz": {
       "cn": "https://hyrz.qq.com/"
     },
+    "kaleido": {
+      "name": "追逐卡蕾多",
+      "cn": "https://kaleidorider.qq.com",
+      "global": "https://kaleidorider.com",
+      "bilibili":"https://space.bilibili.com/3546882722761480",
+      "x": "https://x.com/KaleidoRIDER_EN"
+    },
     "shuilingmiao": {
       "cn": "https://www.shuilingmiao.com/",
       "bilibili":"https://space.bilibili.com/3707011178957484"
