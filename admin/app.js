@@ -92,7 +92,21 @@ window.addEventListener("beforeunload",e=>{if(state.dirty){e.preventDefault();e.
 $("retry").onclick=()=>{if(!state.dirty||confirm("重新加载将丢弃尚未提交的草稿，继续？")){state.dirty=false;$("publish").disabled=true;load()}};
 $("backup").onclick=()=>{if(!state.data){notice("数据尚未加载，无法导出");return}const link=document.createElement("a"),u=URL.createObjectURL(new Blob([JSON.stringify(state.data,null,2)],{type:"application/json"}));link.href=u;link.download="manual-backup.json";link.click();setTimeout(()=>URL.revokeObjectURL(u),1000)};
 
-$("estimate-version").onclick=()=>{const f=$("game-form");const start=f.elements.versionNoticeAt.value;if(!start){notice("请先填写版本公告时间");return}const t=Date.parse(start+":00+08:00");f.elements.nextVersionAt.value=new Date(t+42*86400000+8*3600000).toISOString().slice(0,16);f.elements.nextVersionEstimated.checked=true;notice("已按公告时间加 42 天推算，请核对官方排期后保存")};
+$("estimate-version").onclick = () => {
+  const fields = $("game-form").elements;
+  const start = fields.versionNoticeAt.value;
+  if (!start) {
+    notice("请先填写版本公告时间");
+    return;
+  }
+  const time = Date.parse(start + ":00+08:00");
+  fields.nextVersionAt.value = new Date(time + 42 * 86400000 + 8 * 3600000).toISOString().slice(0, 16);
+  fields.nextVersionEstimated.checked = true;
+  fields.previewAt.value = "";
+  fields.codesExpireAt.value = "";
+  fields.preDownloadAt.value = "";
+  notice("已按公告时间加 42 天推算，请核对官方排期后保存");
+};
 
 function manage(selected){
  $("manager").hidden=false;location.hash="manage";

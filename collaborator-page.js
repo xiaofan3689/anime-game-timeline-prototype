@@ -55,7 +55,21 @@ $('add-event').onclick=()=>{if(!state||!current)return;collect();state.events.pu
 $('save').onclick=()=>run(save);$('submit').onclick=()=>run(async()=>{if(dirty)await save();message($('submit-mode').value==='robot'?'正在创建管理员代提交 PR…':'正在创建本人署名 Commit 与 App PR…');const b=await api('collaborator/submit','POST',{revision,mode:$('submit-mode').value});await load();message('提案已提交：'+b.id+'。PR已创建，等待管理员审批。')});
 $('reload').onclick=()=>run(async()=>{if(!confirm('放弃当前草稿，重新读取主仓库最新数据？已提交提案不会删除。'))return;await api('collaborator/data','DELETE');await load();if(current&&!stale)message('已加载最新数据')});
 $('history-refresh').onclick=()=>run(async()=>{const b=await api('collaborator/data');history=b.items;drawHistory();message('处理结果已更新')});
-$('estimate').onclick=()=>{const root=$('game-fields'),notice=root.querySelector('[name=versionNoticeAt]').value;if(!notice){message('请先填写版本公告时间');return}root.querySelector('[name=nextVersionAt]').value=local(new Date(Date.parse(notice+':00+08:00')+42*86400000).toISOString());root.querySelector('[name=nextVersionEstimated]').checked=true;dirty=true};
+$('estimate').onclick = () => {
+  const root = $('game-fields');
+  const notice = root.querySelector('[name=versionNoticeAt]').value;
+  if (!notice) {
+    message('请先填写版本公告时间');
+    return;
+  }
+  const time = Date.parse(notice + ':00+08:00');
+  root.querySelector('[name=nextVersionAt]').value = local(new Date(time + 42 * 86400000).toISOString());
+  root.querySelector('[name=nextVersionEstimated]').checked = true;
+  root.querySelector('[name=previewAt]').value = '';
+  root.querySelector('[name=codesExpireAt]').value = '';
+  root.querySelector('[name=preDownloadAt]').value = '';
+  dirty = true;
+};
 $('github-form').onsubmit=e=>{e.preventDefault();const form=e.currentTarget;run(async()=>{try{const b=await api('collaborator/github','POST',{forkRepo:form.elements.forkRepo.value.trim(),token:form.elements.token.value.trim()});message('GitHub 本人身份已验证：'+b.login);await connection()}finally{form.elements.token.value=''}})};
 $('disconnect').onclick=()=>run(async()=>{await api('collaborator/github','DELETE');await connection();message('本站已删除保存的令牌；如需彻底撤销，请同时在 GitHub 删除该 PAT')});
 window.addEventListener('beforeunload',e=>{if(dirty){e.preventDefault();e.returnValue=''}});initialize().catch(e=>message(e.message));
