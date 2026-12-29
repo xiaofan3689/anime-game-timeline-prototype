@@ -137,7 +137,7 @@
     }
   ],
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T12:56:39+00:00",
+  "generatedAt": "2026-12-29T13:07:57+00:00",
   "games": [
     {
       "id": "ys",
@@ -7289,18 +7289,6 @@
       "imageUrl": "https://webcnstatic.yostar.net/ba_cn_web/prod/upload/news/Qq22o2JD.png"
     },
     {
-      "id": "e5fb3c320fcd05a8806e",
-      "gameId": "ba-cn",
-      "title": "【预告】掉落量2倍活动即将开启！",
-      "startAt": "2026-12-17T04:00:00+08:00",
-      "endAt": "2026-12-24T03:59:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://bluearchive-cn.com/news/2036",
-      "imageUrl": "https://webcnstatic.yostar.net/ba_cn_web/prod/upload/news/tg9sMgCQ.jpeg"
-    },
-    {
       "id": "09f7f97ca5c447657dce",
       "gameId": "gf2",
       "title": "「拓界征途·第三期」限时玩法",
@@ -8225,6 +8213,18 @@
       "imageUrl": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/12/25/f397c050fc7ab9b1db494afa8f2818bd_2962122372749582896_transformed.jpg"
     },
     {
+      "id": "7a780366552a1e0a5dd7",
+      "gameId": "end",
+      "title": "周年庆典月卡",
+      "startAt": "2026-12-27T04:00:00+08:00",
+      "endAt": "2027-02-01T04:00:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://fz.wiki/wiki/%E6%B4%BB%E5%8A%A8/%E5%91%A8%E5%B9%B4%E5%BA%86%E5%85%B8%E6%9C%88%E5%8D%A1",
+      "imageUrl": "https://assets.fz.wiki/27a62342d7861270/0330c9f94986f3de.png"
+    },
+    {
       "id": "e749a946f5ab3dffdfa9",
       "gameId": "czn",
       "title": "超时空流域 — 次元的黄昏",
@@ -8405,6 +8405,18 @@
       "imageUrl": "https://resource.starrailassistant.top/ba/activity/f5956638e4efd9023218dc1245ebace7302ebc47.webp"
     },
     {
+      "id": "e5fb3c320fcd05a8806e",
+      "gameId": "ba-cn",
+      "title": "【预告】掉落量2倍活动即将开启！",
+      "startAt": "2026-12-31T04:00:00+08:00",
+      "endAt": "2027-01-04T03:59:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://bluearchive-cn.com/news/2049",
+      "imageUrl": "https://webcnstatic.yostar.net/ba_cn_web/prod/upload/news/4vz3QZsj.jpeg"
+    },
+    {
       "id": "4f71f66c46793ddf9e6b",
       "gameId": "end",
       "title": "理智补给",
@@ -8463,6 +8475,42 @@
       "sourceName": "game-schedule",
       "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/pns",
       "imageUrl": "https://prod-alicdn-community.kurobbs.com/forum/5a30bf38a1764abc83a5af61b09706ca20261228.png"
+    },
+    {
+      "id": "f600b4a7fd468d4be3d5",
+      "gameId": "end",
+      "title": "苍白异动",
+      "startAt": "2026-12-31T12:00:00+08:00",
+      "endAt": "2027-01-07T06:00:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://fz.wiki/wiki/%E6%B4%BB%E5%8A%A8/%E8%8B%8D%E7%99%BD%E5%BC%82%E5%8A%A8%E7%AD%BE%E5%88%B0",
+      "imageUrl": "https://assets.fz.wiki/27a62342d7861270/6404442799890c22.png"
+    },
+    {
+      "id": "410a4fe74eb116835075",
+      "gameId": "ba-cn",
+      "title": "【预告】大决战：希罗尼穆斯 • 街区战",
+      "startAt": "2026-12-31T14:00:00+08:00",
+      "endAt": "2027-01-05T03:59:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://bluearchive-cn.com/news/2051",
+      "imageUrl": "https://webcnstatic.yostar.net/ba_cn_web/prod/upload/news/sDCyJtpm.png"
+    },
+    {
+      "id": "4f9843163eeb0382c9b5",
+      "gameId": "ba-cn",
+      "title": "【预告】限时活动：月华梦骚",
+      "startAt": "2026-12-31T14:00:00+08:00",
+      "endAt": "2027-01-07T13:59:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://bluearchive-cn.com/news/2058",
+      "imageUrl": "https://webcnstatic.yostar.net/ba_cn_web/prod/upload/news/crESC9gX.jpeg"
     },
     {
       "id": "dd86cff3dbc07e08410a",
