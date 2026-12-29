@@ -137,7 +137,7 @@
     }
   ],
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T03:09:10+00:00",
+  "generatedAt": "2026-12-29T12:56:39+00:00",
   "games": [
     {
       "id": "ys",
@@ -5883,7 +5883,7 @@
       "gameId": "end",
       "title": "烟火生缘",
       "startAt": "2026-11-25T06:00:00+08:00",
-      "endAt": "2031-12-28T13:24:00+08:00",
+      "endAt": "2031-12-29T02:57:00+08:00",
       "category": "活动",
       "sourceType": "community",
       "sourceName": "game-schedule",
@@ -7659,30 +7659,6 @@
       "sourceName": "SRA 社区整理",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/ba-global.json",
       "imageUrl": "https://resource.starrailassistant.top/ba/activity/3252455568efaeacbcd37149aa7efeb14fe27f22.png"
-    },
-    {
-      "id": "a441e65f59e45f657271",
-      "gameId": "ba-global",
-      "title": "悬赏通缉2倍",
-      "startAt": "2026-12-22T10:00:00+08:00",
-      "endAt": "2026-12-29T10:00:59+08:00",
-      "category": "多倍活动",
-      "sourceType": "community",
-      "sourceName": "SRA 社区整理",
-      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ba-global.json",
-      "imageUrl": "https://resource.starrailassistant.top/ba/activity/ca473c4bf911d6327b5f63fe8967a8a263cac5b0.webp"
-    },
-    {
-      "id": "da6fae4add71b37db39d",
-      "gameId": "ba-global",
-      "title": "综合战术考试(射击考试)",
-      "startAt": "2026-12-22T10:00:00+08:00",
-      "endAt": "2026-12-29T10:00:59+08:00",
-      "category": "战术测试",
-      "sourceType": "community",
-      "sourceName": "SRA 社区整理",
-      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ba-global.json",
-      "imageUrl": "https://resource.starrailassistant.top/ba/activity/d352b166ffd9c26c33853c3c9117092dc4982b49.webp"
     },
     {
       "id": "3726edbbf7fa9b88f4da",
