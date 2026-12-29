@@ -137,7 +137,7 @@
     }
   ],
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T13:07:57+00:00",
+  "generatedAt": "2026-12-29T13:12:01+00:00",
   "games": [
     {
       "id": "ys",
@@ -303,13 +303,23 @@
       "bannerUrl": "https://web.hycdn.cn/upload/image/20261124/818bac8b584d3949f589963dba7b635b.jpg",
       "versionNoticeAt": "2026-11-26T11:00:00+08:00",
       "nextVersionAt": "2027-01-07T11:00:00+08:00",
-      "nextVersionEstimated": true,
+      "nextVersionEstimated": false,
       "previewBannerUrl": "/assets/games/1228.webp",
       "previewUrl": "https://live.bilibili.com/h5/1921300321",
       "previewAt": "2026-12-29T19:30:00+08:00",
-      "codesExpireAt": "2026-11-24T23:50:00+08:00",
-      "previewCodes": [],
-      "codeGroups": [],
+      "codesExpireAt": "2027-01-04T04:04:00+08:00",
+      "previewCodes": [
+        "https://endfield.hypergryph.com/version_briefing/latest?source_from=bilibili",
+        "（上方链接登录领取）"
+      ],
+      "codeGroups": [
+        {
+          "codes": [
+            "ENDFIELDV2"
+          ],
+          "expiresAt": "2027-01-07T04:00:00+08:00"
+        }
+      ],
       "previousVersionAt": "2026-11-25T11:00:00+08:00",
       "updateReferenceAt": "2027-01-06T11:00:00+08:00",
       "preDownloadAt": null,
