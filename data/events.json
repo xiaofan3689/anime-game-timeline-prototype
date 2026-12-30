@@ -137,7 +137,7 @@
     }
   ],
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T13:12:01+00:00",
+  "generatedAt": "2026-12-30T12:08:48+00:00",
   "games": [
     {
       "id": "ys",
@@ -5893,7 +5893,7 @@
       "gameId": "end",
       "title": "烟火生缘",
       "startAt": "2026-11-25T06:00:00+08:00",
-      "endAt": "2031-12-29T02:57:00+08:00",
+      "endAt": "2031-12-30T01:24:00+08:00",
       "category": "活动",
       "sourceType": "community",
       "sourceName": "game-schedule",
@@ -7174,18 +7174,6 @@
       "imageUrl": "https://web.hycdn.cn/upload/image/20261207/400f5f0fd548ffd6d5f8b86753c4c9d5.jpg"
     },
     {
-      "id": "2710c81a456dbeb3fee7",
-      "gameId": "ak",
-      "title": "一、SideStory「未许之地」限时复刻开启",
-      "startAt": "2026-12-16T04:00:00+08:00",
-      "endAt": "2026-12-30T03:59:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/ak",
-      "imageUrl": "https://web.hycdn.cn/announce/images/20261207/400f5f0fd548ffd6d5f8b86753c4c9d5.jpg"
-    },
-    {
       "id": "24397026a8e3d8b75e03",
       "gameId": "ys",
       "title": "深境螺旋•霰烁之月",
@@ -8257,18 +8245,6 @@
       "sourceName": "SRA 社区整理",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/sr.json",
       "imageUrl": "https://i0.hdslb.com/bfs/article/839c3f2ba8ffc2b63b4cd209f8f989041340190821.jpg"
-    },
-    {
-      "id": "16ba9927f209c7f29348",
-      "gameId": "fgo",
-      "title": "【限时】「2027年新年福袋召唤（男女区别×职阶区别）」！",
-      "startAt": "2026-12-29T04:00:00+08:00",
-      "endAt": "2027-01-14T13:59:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://game.bilibili.com/fgo/news.html#!news/1/1/18779",
-      "imageUrl": "//i0.hdslb.com/bfs/game/7a849dc1b57e7491adbb6403199c9315fb1ed015.png"
     },
     {
       "id": "02bb4ac9a034ecb16d68",
