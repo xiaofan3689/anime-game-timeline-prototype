@@ -137,7 +137,7 @@
     }
   ],
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T01:14:59+00:00",
+  "generatedAt": "2026-12-31T12:37:42+00:00",
   "games": [
     {
       "id": "ys",
@@ -2655,6 +2655,18 @@
       "imageUrl": "https://www.cbjq.com/uploadfile/2026/0129/20260129114220342.jpg"
     },
     {
+      "id": "741f4034db126b5a79ca",
+      "gameId": "snowbreak",
+      "title": "角色共鸣【铭心指任】限时开放",
+      "startAt": "2026-01-29T04:00:00+08:00",
+      "endAt": "2026-03-12T04:00:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://www.cbjq.com/show-7131-348-1.html",
+      "imageUrl": "https://www.cbjq.com/uploadfile/2026/0129/20260129114018231.jpg"
+    },
+    {
       "id": "e9229b3d35ce44ebb658",
       "gameId": "ba-jp",
       "title": "【特别依赖、学园交流会】掉落量3倍",
@@ -2713,6 +2725,30 @@
       "sourceName": "game-schedule",
       "sourceUrl": "https://www.gamekee.com/ba/693320.html",
       "imageUrl": "//cdnimg-v2.gamekee.com/wiki2.0/images/w_1280/h_720/829/191981/2026/1/11/325350.png"
+    },
+    {
+      "id": "2a66091cb370baf7249e",
+      "gameId": "snowbreak",
+      "title": "武器共鸣【光影恒流】限时开放",
+      "startAt": "2026-02-12T10:00:00+08:00",
+      "endAt": "2026-03-12T04:00:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://www.cbjq.com/show-7131-353-1.html",
+      "imageUrl": "https://www.cbjq.com/uploadfile/2026/0212/20260212034703359.jpg"
+    },
+    {
+      "id": "3de5f162ea341d9f1af6",
+      "gameId": "snowbreak",
+      "title": "角色共鸣【高天之鹰】限时开放",
+      "startAt": "2026-02-12T10:00:00+08:00",
+      "endAt": "2026-03-12T04:00:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://www.cbjq.com/show-7131-352-1.html",
+      "imageUrl": "https://www.cbjq.com/uploadfile/2026/0212/20260212034549744.jpg"
     },
     {
       "id": "11e9a961de9b9a94ca20",
@@ -5857,7 +5893,7 @@
       "gameId": "end",
       "title": "烟火生缘",
       "startAt": "2026-11-25T06:00:00+08:00",
-      "endAt": "2031-12-30T12:03:00+08:00",
+      "endAt": "2031-12-31T01:05:00+08:00",
       "category": "活动",
       "sourceType": "community",
       "sourceName": "game-schedule",
