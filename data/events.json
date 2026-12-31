@@ -137,7 +137,7 @@
     }
   ],
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T12:08:48+00:00",
+  "generatedAt": "2026-12-31T01:14:59+00:00",
   "games": [
     {
       "id": "ys",
@@ -275,9 +275,9 @@
       "id": "ak",
       "name": "明日方舟",
       "iconUrl": "/assets/games/icon/ak.webp",
-      "version": "2026-12-16",
-      "versionName": "未许之地 限时复刻",
-      "bannerUrl": "https://web.hycdn.cn/upload/image/20261207/400f5f0fd548ffd6d5f8b86753c4c9d5.jpg",
+      "version": "2026-12-30",
+      "versionName": "跨年纪念限时活动",
+      "bannerUrl": "https://web.hycdn.cn/upload/image/20261218/a934683c7686100722113704bbc466fe.jpg",
       "versionNoticeAt": "2026-11-01T11:00:00+08:00",
       "nextVersionAt": "2026-12-13T11:00:00+08:00",
       "nextVersionEstimated": true,
@@ -356,7 +356,7 @@
       "iconUrl": "https://bluearchive.nexon.com/favicon.ico",
       "version": "2026-12",
       "versionName": "日服活动",
-      "bannerUrl": "https://resource.starrailassistant.top/ba/activity/7fab55068b9e0d390e7d0b21140660ebbe0a7651.png",
+      "bannerUrl": "https://resource.starrailassistant.top/ba/activity/68f759bc42febc2fbb0944007bbeb1c1db9617f6.png",
       "versionNoticeAt": null,
       "nextVersionAt": null,
       "nextVersionEstimated": false,
@@ -2655,18 +2655,6 @@
       "imageUrl": "https://www.cbjq.com/uploadfile/2026/0129/20260129114220342.jpg"
     },
     {
-      "id": "741f4034db126b5a79ca",
-      "gameId": "snowbreak",
-      "title": "角色共鸣【铭心指任】限时开放",
-      "startAt": "2026-01-29T04:00:00+08:00",
-      "endAt": "2026-03-12T04:00:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://www.cbjq.com/show-7131-348-1.html",
-      "imageUrl": "https://www.cbjq.com/uploadfile/2026/0129/20260129114018231.jpg"
-    },
-    {
       "id": "e9229b3d35ce44ebb658",
       "gameId": "ba-jp",
       "title": "【特别依赖、学园交流会】掉落量3倍",
@@ -2725,30 +2713,6 @@
       "sourceName": "game-schedule",
       "sourceUrl": "https://www.gamekee.com/ba/693320.html",
       "imageUrl": "//cdnimg-v2.gamekee.com/wiki2.0/images/w_1280/h_720/829/191981/2026/1/11/325350.png"
-    },
-    {
-      "id": "2a66091cb370baf7249e",
-      "gameId": "snowbreak",
-      "title": "武器共鸣【光影恒流】限时开放",
-      "startAt": "2026-02-12T10:00:00+08:00",
-      "endAt": "2026-03-12T04:00:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://www.cbjq.com/show-7131-353-1.html",
-      "imageUrl": "https://www.cbjq.com/uploadfile/2026/0212/20260212034703359.jpg"
-    },
-    {
-      "id": "3de5f162ea341d9f1af6",
-      "gameId": "snowbreak",
-      "title": "角色共鸣【高天之鹰】限时开放",
-      "startAt": "2026-02-12T10:00:00+08:00",
-      "endAt": "2026-03-12T04:00:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://www.cbjq.com/show-7131-352-1.html",
-      "imageUrl": "https://www.cbjq.com/uploadfile/2026/0212/20260212034549744.jpg"
     },
     {
       "id": "11e9a961de9b9a94ca20",
@@ -5893,7 +5857,7 @@
       "gameId": "end",
       "title": "烟火生缘",
       "startAt": "2026-11-25T06:00:00+08:00",
-      "endAt": "2031-12-30T01:24:00+08:00",
+      "endAt": "2031-12-30T12:03:00+08:00",
       "category": "活动",
       "sourceType": "community",
       "sourceName": "game-schedule",
@@ -7162,18 +7126,6 @@
       "imageUrl": "//cdnimg-v2.gamekee.com/wiki2.0/pro/829/images/w_1280/h_720/492704/2026/11/8/56405158mxejj2nx.webp"
     },
     {
-      "id": "8f61557e91eff2baad75",
-      "gameId": "ak",
-      "title": "SideStory「未许之地」限时复刻",
-      "startAt": "2026-12-16T04:00:00+08:00",
-      "endAt": "2026-12-30T03:59:59+08:00",
-      "category": "SideStory",
-      "sourceType": "community",
-      "sourceName": "SRA 社区整理",
-      "sourceUrl": "https://starrailassistant.top/api/v1/activity/ak.json",
-      "imageUrl": "https://web.hycdn.cn/upload/image/20261207/400f5f0fd548ffd6d5f8b86753c4c9d5.jpg"
-    },
-    {
       "id": "24397026a8e3d8b75e03",
       "gameId": "ys",
       "title": "深境螺旋•霰烁之月",
@@ -7824,7 +7776,7 @@
       "sourceType": "community",
       "sourceName": "SRA 社区整理",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/ba-jp.json",
-      "imageUrl": "https://resource.starrailassistant.top/ba/activity/d21525ec9d4923999a9f5ed306b62ec88a0a24c9.png"
+      "imageUrl": "https://resource.starrailassistant.top/ba/activity/c3debe590c9e400cba0ba9f818eee6c2e8167b97.png"
     },
     {
       "id": "89144f8c79def569bb40",
@@ -7897,18 +7849,6 @@
       "sourceName": "game-schedule",
       "sourceUrl": "https://fz.wiki/wiki/%E6%B4%BB%E5%8A%A8/%E5%88%86%E6%8B%A3%E5%90%A7%EF%BC%81%E7%AE%A1%E7%A4%BC%E5%91%98",
       "imageUrl": "https://assets.fz.wiki/27a62342d7861270/c93de57e61fd1022.png"
-    },
-    {
-      "id": "b984aa715a0ea6c6580e",
-      "gameId": "czn",
-      "title": "「特别战术训练200%」",
-      "startAt": "2026-12-23T13:00:00+08:00",
-      "endAt": "2026-12-30T02:00:00+08:00",
-      "category": "限时活动",
-      "sourceType": "community",
-      "sourceName": "SRA 社区整理",
-      "sourceUrl": "https://starrailassistant.top/api/v1/activity/czn.json",
-      "imageUrl": "https://vasd-cms.qq.com/vasd-cms/media/czn/1223公告/20261222_60997b27_38.png"
     },
     {
       "id": "d752fedcd30345a2270d",
@@ -8247,6 +8187,18 @@
       "imageUrl": "https://i0.hdslb.com/bfs/article/839c3f2ba8ffc2b63b4cd209f8f989041340190821.jpg"
     },
     {
+      "id": "16ba9927f209c7f29348",
+      "gameId": "fgo",
+      "title": "【限时】「2027年新年福袋召唤（男女区别×职阶区别）」！",
+      "startAt": "2026-12-29T04:00:00+08:00",
+      "endAt": "2027-01-14T13:59:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://game.bilibili.com/fgo/news.html#!news/1/1/18779",
+      "imageUrl": "//i0.hdslb.com/bfs/game/7a849dc1b57e7491adbb6403199c9315fb1ed015.png"
+    },
+    {
       "id": "02bb4ac9a034ecb16d68",
       "gameId": "fgo",
       "title": "【限时】「2027年新年纪念活动」举办！",
@@ -8377,6 +8329,42 @@
       "sourceName": "SRA 社区整理",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/ba-jp.json",
       "imageUrl": "https://resource.starrailassistant.top/ba/activity/4837557bafa769cf45f76b6348f6062301a3b00a.png"
+    },
+    {
+      "id": "3805fa95b7c8a2334e04",
+      "gameId": "zzz",
+      "title": "3.4版本限时频段（下期）",
+      "startAt": "2026-12-30T12:00:00+08:00",
+      "endAt": "2027-01-21T03:59:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/zzz",
+      "imageUrl": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/12/15/a664f7036846e4322b5e267053ff201c_4107943359289709929_transformed.png"
+    },
+    {
+      "id": "0d696e0a94f65d8771b0",
+      "gameId": "zzz",
+      "title": "「惊喜派送中」活动说明",
+      "startAt": "2026-12-30T12:15:00+08:00",
+      "endAt": "2027-01-12T03:59:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/zzz",
+      "imageUrl": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/12/30/bdedd0f44f8393ff18961b0f3ebe6e25_814052136001360915_transformed.jpg"
+    },
+    {
+      "id": "9871e48e5b40d0f92abb",
+      "gameId": "zzz",
+      "title": "「咔嚓！热点追踪！」活动说明",
+      "startAt": "2026-12-30T12:30:00+08:00",
+      "endAt": "2027-01-12T03:59:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/zzz",
+      "imageUrl": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/12/30/7f02cb108f8ff9975184019ce3e28c23_8543689119460447377_transformed.jpg"
     },
     {
       "id": "77780034c23b851d4523",
@@ -8796,7 +8784,7 @@
       "sourceType": "community",
       "sourceName": "SRA 社区整理",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/ba-jp.json",
-      "imageUrl": "https://resource.starrailassistant.top/ba/activity/7fab55068b9e0d390e7d0b21140660ebbe0a7651.png"
+      "imageUrl": "https://resource.starrailassistant.top/ba/activity/68f759bc42febc2fbb0944007bbeb1c1db9617f6.png"
     },
     {
       "id": "bf93ee7606b9ab3fadf0",
