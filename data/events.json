@@ -137,7 +137,7 @@
     }
   ],
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T01:31:38+00:00",
+  "generatedAt": "2027-01-01T13:04:35+00:00",
   "games": [
     {
       "id": "ys",
@@ -2711,6 +2711,18 @@
       "imageUrl": "https://www.cbjq.com/uploadfile/2026/0129/20260129114220342.jpg"
     },
     {
+      "id": "741f4034db126b5a79ca",
+      "gameId": "snowbreak",
+      "title": "角色共鸣【铭心指任】限时开放",
+      "startAt": "2026-01-29T04:00:00+08:00",
+      "endAt": "2026-03-12T04:00:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://www.cbjq.com/show-7131-348-1.html",
+      "imageUrl": "https://www.cbjq.com/uploadfile/2026/0129/20260129114018231.jpg"
+    },
+    {
       "id": "e9229b3d35ce44ebb658",
       "gameId": "ba-jp",
       "title": "【特别依赖、学园交流会】掉落量3倍",
@@ -2769,6 +2781,30 @@
       "sourceName": "game-schedule",
       "sourceUrl": "https://www.gamekee.com/ba/693320.html",
       "imageUrl": "//cdnimg-v2.gamekee.com/wiki2.0/images/w_1280/h_720/829/191981/2026/1/11/325350.png"
+    },
+    {
+      "id": "2a66091cb370baf7249e",
+      "gameId": "snowbreak",
+      "title": "武器共鸣【光影恒流】限时开放",
+      "startAt": "2026-02-12T10:00:00+08:00",
+      "endAt": "2026-03-12T04:00:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://www.cbjq.com/show-7131-353-1.html",
+      "imageUrl": "https://www.cbjq.com/uploadfile/2026/0212/20260212034703359.jpg"
+    },
+    {
+      "id": "3de5f162ea341d9f1af6",
+      "gameId": "snowbreak",
+      "title": "角色共鸣【高天之鹰】限时开放",
+      "startAt": "2026-02-12T10:00:00+08:00",
+      "endAt": "2026-03-12T04:00:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://www.cbjq.com/show-7131-352-1.html",
+      "imageUrl": "https://www.cbjq.com/uploadfile/2026/0212/20260212034549744.jpg"
     },
     {
       "id": "11e9a961de9b9a94ca20",
@@ -3333,6 +3369,18 @@
       "sourceName": "game-schedule",
       "sourceUrl": "https://www.gamekee.com/ba/702664.html",
       "imageUrl": "//cdnimg-v2.gamekee.com/wiki2.0/images/w_3628/h_2040/829/492704/2026/3/20/248747.webp"
+    },
+    {
+      "id": "cc21573121b59602d537",
+      "gameId": "snowbreak",
+      "title": "《尘白禁区》「暖风拂境」限时活动公告",
+      "startAt": "2026-05-08T04:00:00+08:00",
+      "endAt": "2026-06-19T04:00:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://www.cbjq.com/show-7131-354-1.html",
+      "imageUrl": "https://www.cbjq.com/uploadfile/2026/0507/20260507012543743.jpg"
     },
     {
       "id": "88e412825c4e966ac254",
@@ -5985,7 +6033,7 @@
       "gameId": "end",
       "title": "烟火生缘",
       "startAt": "2026-11-25T06:00:00+08:00",
-      "endAt": "2031-12-31T12:24:00+08:00",
+      "endAt": "2032-01-01T01:25:00+08:00",
       "category": "活动",
       "sourceType": "community",
       "sourceName": "game-schedule",
@@ -6582,18 +6630,6 @@
       "sourceName": "game-schedule",
       "sourceUrl": "https://www.gamekee.com/ba/730766.html",
       "imageUrl": "//cdnimg-v2.gamekee.com/wiki2.0/pro/829/images/w_1280/h_720/492704/2026/10/24/19270302mwuqat94.webp"
-    },
-    {
-      "id": "a26b1aedc2a909be21a3",
-      "gameId": "zzz",
-      "title": "已知问题及游戏优化说明",
-      "startAt": "2026-12-02T06:00:00+08:00",
-      "endAt": "2027-01-01T03:59:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/zzz",
-      "imageUrl": "https://sdk-webstatic.mihoyo.com/upload/ann/2025/12/30/d5ff609cfd2e21cef425170d044f4aca_4578138034465937229_transformed.png"
     },
     {
       "id": "477337a310384bd5d0b8",
@@ -8303,18 +8339,6 @@
       "imageUrl": ""
     },
     {
-      "id": "993c97befa78465fc20f",
-      "gameId": "zzz",
-      "title": "养成指南上新丨卡芙卡养成材料预告",
-      "startAt": "2026-12-26T10:00:00+08:00",
-      "endAt": "2026-12-31T23:59:00+08:00",
-      "category": "活动",
-      "sourceType": "community",
-      "sourceName": "game-schedule",
-      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/zzz",
-      "imageUrl": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/12/25/f397c050fc7ab9b1db494afa8f2818bd_2962122372749582896_transformed.jpg"
-    },
-    {
       "id": "7a780366552a1e0a5dd7",
       "gameId": "end",
       "title": "周年庆典月卡",
@@ -8985,6 +9009,18 @@
       "sourceName": "SRA 社区整理",
       "sourceUrl": "https://starrailassistant.top/api/v1/activity/ys.json",
       "imageUrl": ""
+    },
+    {
+      "id": "a26b1aedc2a909be21a3",
+      "gameId": "zzz",
+      "title": "已知问题及游戏优化说明",
+      "startAt": "2027-01-01T04:00:00+08:00",
+      "endAt": "2027-01-13T06:00:00+08:00",
+      "category": "活动",
+      "sourceType": "community",
+      "sourceName": "game-schedule",
+      "sourceUrl": "https://gebc.lee-sikaha.cloudns.ch/zzz",
+      "imageUrl": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/12/31/d5ff609cfd2e21cef425170d044f4aca_65903253220043945_transformed.png"
     },
     {
       "id": "234e2c5ac5b2d205d84b",
